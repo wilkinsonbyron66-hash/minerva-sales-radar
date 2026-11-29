@@ -1,4 +1,20 @@
 {
+ "adnoc": {
+  "checked": "2026-11-29T09:51:01Z",
+  "name": "ADNOC",
+  "v": 2
+ },
+ "aecom": {
+  "checked": "2026-11-29T09:51:01Z",
+  "contact_page": "https://aecom.com/contact-us/",
+  "email": "businessinquiry.anz@aecom.com",
+  "email_source": "https://aecom.com/contact-us/",
+  "name": "Aecom",
+  "phone": "+ 1 312-843-5091",
+  "phone_source": "https://aecom.com/contact-us/",
+  "v": 2,
+  "website": "http://www.aecom.com"
+ },
  "airport": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Airport",
@@ -616,6 +632,11 @@
   "name": "Rotana",
   "v": 2,
   "website": "https://rotana.net/"
+ },
+ "rtcc": {
+  "checked": "2026-11-29T09:51:01Z",
+  "name": "RTCC",
+  "v": 2
  },
  "saipem": {
   "checked": "2026-11-25T10:51:58Z",

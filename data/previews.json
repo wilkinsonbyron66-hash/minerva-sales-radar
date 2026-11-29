@@ -9,13 +9,6 @@
   "tries": 2,
   "v": 2
  },
- "03ee6a753d98": {
-  "d": 1,
-  "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
-  "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
-  "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
-  "v": 2
- },
  "109bdce83179": {
   "d": 1,
   "excerpt": "Fast-tracked, two-year contract builds on Mannai's FIFA World Cup Qatar 2022 technology legacy and marks a major milestone for Mannai Information Tech...",
@@ -67,6 +60,13 @@
   "snippet": "The project scope covers the design, procurement, construction, testing, commissioning and handover of a 33kV network. Altec Secures Major $96 M Power EPC Contract by Jadco in Saudi Arabia. Altec, ...",
   "thumb": "https://www.bing.com/th?id=ONUT.FQ8oI94pMza2fDYUoGBv1w&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.mepmiddleeast.com/business/contracts/altec-secures-epc-contract",
+  "v": 2
+ },
+ "2ed9e5d9a735": {
+  "d": 1,
+  "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
+  "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
+  "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
   "v": 2
  },
  "2fa13bc9f79b": {
@@ -164,12 +164,16 @@
   "tries": 2,
   "v": 2
  },
- "59995b843700": {
+ "58607a525266": {
   "b": 1,
-  "tries": 2,
+  "d": 1,
+  "excerpt": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
+  "image": "https://media.assettype.com/gulfnews%2F2025-08-28%2Fzn6s9ub2%2Ftj706or81k919papo.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+  "snippet": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
+  "url": "https://gulfnews.com/uae/abu-dhabi/adnoc-signs-lng-deal-with-gujarat-energy-to-supply-4-million-tonnes-over-10-years-1.500738434",
   "v": 2
  },
- "5f107850ce9e": {
+ "59995b843700": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -293,25 +297,11 @@
   "url": "https://www.arabnews.com/business/oman-signs-400m-gas-deal-with-energy-oman-exxonmobil-paving-way-for-multibillion-dollar-project-3012958",
   "v": 2
  },
- "989257e15b8d": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "",
-  "snippet": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
-  "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
-  "v": 2
- },
  "9eeea2430d14": {
   "d": 1,
   "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
   "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
   "url": "https://www.zawya.com/en/business/uae-realty-market/nakheel-awards-381mln-palm-jebel-ali-villa-contract-to-ginco-2559544",
-  "v": 2
- },
- "9fb383392779": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "a2f9c5c47b9c": {
@@ -334,6 +324,14 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
+  "v": 2
+ },
+ "a72601d7b11e": {
+  "b": 1,
+  "d": 1,
+  "snippet": "The 115-room Capella Dubai will debut as part of Dubai Peninsula, a 210-acre complex currently under development along the city's Jumeirah coastline.",
+  "thumb": "https://www.bing.com/th?id=ONUT.IqWb32eSAlApJY7AxD9cJA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.travelweekly.com/Travel-News/Hotel-News/capella-hotel-group-to-open-a-property-in-dubai-in-2030",
   "v": 2
  },
  "a82438c067e6": {
@@ -374,6 +372,15 @@
  "bb882615b6a3": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "bd04d49c8663": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "The destination will feature residential communities, hotels, commercial facilities and tourism attractions inspired by the region’s Khaleeji identity...",
+  "image": "",
+  "snippet": "The destination will feature residential communities, hotels, commercial facilities and tourism attractions inspired by the region’s Khaleeji ...",
+  "url": "https://www.zawya.com/en/business/construction/aecom-lands-project-management-contract-for-new-saudi-coastal-development-2385064",
   "v": 2
  },
  "c53819c701b3": {
@@ -438,7 +445,7 @@
  },
  "dfed0c518b2c": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "eb637c194a1d": {
@@ -461,6 +468,11 @@
   "snippet": "Petroleum Development Oman plans to build a gas-oil gravity drainage facility to handle increased oil output from the Al-Ghubar field in Qarn Alam, within its Block 6 concession area in the sultanate ...",
   "thumb": "https://www.bing.com/th?id=ONUT.v6ZzIzkg7FEpoa_ZjEC0_g&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.meed.com/pdo-awards-contract-for-al-ghubar-oil-field-project",
+  "v": 2
+ },
+ "f4dc7ce55e78": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "f6f6ed689d19": {
