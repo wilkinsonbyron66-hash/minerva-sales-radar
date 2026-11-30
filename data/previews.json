@@ -4,6 +4,15 @@
   "tries": 2,
   "v": 2
  },
+ "02d4ea680708": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "DXB welcomed 50.4 million passengers during the first nine months of 2026",
+  "image": "https://media.zawya.com/prod/images/gm_preview/03150da357ba-x4r08x8p1ka137mpn.jpg",
+  "snippet": "Dubai Airports continues to implement a comprehensive programme to upgrade facilities at Dubai International and Dubai World Central, including improvements to the Terminal 3 access bridge, upgrades ...",
+  "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578",
+  "v": 2
+ },
  "03dcdf6993f2": {
   "b": 1,
   "tries": 2,
@@ -37,6 +46,11 @@
   "url": "https://tradearabia.com/News/489739/Oman-signs-deals-to-boost-local-energy-manufacturing-supply-chains",
   "v": 2
  },
+ "193986024af1": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "1971261bac4f": {
   "d": 1,
   "tries": 1,
@@ -46,6 +60,13 @@
  "27b3dd212db5": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "2821acd9d349": {
+  "d": 1,
+  "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion",
+  "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-01-20/7w2m5w8q/al-maktoum2.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=99,0,1745,1163",
+  "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion",
   "v": 2
  },
  "2b4811f37af2": {
@@ -350,14 +371,9 @@
   "url": "https://www.constructionweekonline.com/projects-tenders/dubai-opens-110-metre-pedestrian-bridge-linking-metro-station-to-coca-cola-arena",
   "v": 2
  },
- "b09b47b602b4": {
+ "b5d11a2bd1eb": {
   "b": 1,
-  "d": 1,
-  "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion",
-  "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-01-20/7w2m5w8q/al-maktoum2.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=99,0,1745,1163",
-  "snippet": "Sheikh Hamdan made the announcement, bringing the total value of contracts awarded for the project to more than Dh80 billion ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.HrKvPsjjft8OmQJtqPHqOw&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion",
+  "tries": 1,
   "v": 2
  },
  "b8c5448cb68a": {
@@ -406,15 +422,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
-  "v": 2
- },
- "d4f0fe85b8ba": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Five contractors are competing for the design-and-build contract",
-  "image": "",
-  "snippet": "Oman's Muscat Municipality is evaluating bids for a design-and-build contract to develop and rehabilitate stormwater drainage infrastructure at multiple locations in Wilayat Seeb, Muscat Governorate.",
-  "url": "https://www.zawya.com/en/projects/construction/omans-muscat-municipality-expected-to-award-stormwater-drain-works-contract-in-q4-2026-1858414",
   "v": 2
  },
  "d55800b7c892": {
@@ -472,7 +479,7 @@
  },
  "f4dc7ce55e78": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "f6f6ed689d19": {

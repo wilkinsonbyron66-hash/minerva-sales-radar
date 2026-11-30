@@ -122,6 +122,11 @@
   "v": 2,
   "website": "https://www.c-quest.com/"
  },
+ "cannon artes": {
+  "checked": "2026-11-30T11:02:33Z",
+  "name": "CANNON Artes",
+  "v": 2
+ },
  "capella": {
   "checked": "2026-11-24T08:44:46Z",
   "email": "info@capella.ae",
@@ -164,6 +169,18 @@
   "checked": "2026-11-24T08:44:46Z",
   "name": "Ciel Dubai Marina",
   "v": 2
+ },
+ "cleveland clinic abu dhabi": {
+  "checked": "2026-11-30T11:02:33Z",
+  "contact_page": "https://www.clevelandclinicabudhabi.ae/en/contact-us",
+  "email": "support@clevelandclinicabudhabi.ae\\",
+  "email_source": "https://www.clevelandclinicabudhabi.ae/en/contact-us",
+  "guessed": true,
+  "name": "Cleveland Clinic Abu Dhabi",
+  "phone": "800 8 2223",
+  "phone_source": "https://www.clevelandclinicabudhabi.ae/",
+  "v": 2,
+  "website": "https://www.clevelandclinicabudhabi.ae/"
  },
  "critical communications market forecast": {
   "checked": "2026-11-24T08:44:46Z",
