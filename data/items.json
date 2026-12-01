@@ -1,8 +1,292 @@
 {
- "generated": "2026-11-30T11:02:33Z",
- "count": 75,
- "feeds_checked": 40,
+ "generated": "2026-12-01T18:37:49Z",
+ "count": 79,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "d30ddd898017",
+   "title": "Sofitel to Open World’s Largest Hotel Under Its Brand in Makkah With 1,141 Rooms",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnBEZ0VMYXRHaDV1MW1BdkctbGw3Q29uellINDJJOTVDVEY3a1hsZm54NkF3alFOMmtNU1BHb2FsZG1RZU1rcUdwaGtFMWZwYmVvM2h4UXJ2U1FMTVE1RFAwMjlGdkhidnlEU1ZGRFZ6ZHJ1RVZzUlhubm5qWFRXdzhUcTl4UkNsRnhBNDN0bDlUVHM0RVd4RlI4U2tVX1Y0SmJuRERvN2tKMkdqVDVLSHhVaXVERWRIUUQ3eEVR?oc=5",
+   "source": "Rus Tourism News",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-12-01T15:14:41Z",
+   "first_seen": "2026-11-24T07:45:27Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Sofitel",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Sofitel while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/",
+    "image": "https://www.rustourismnews.com/wp-content/uploads/2021/11/mecca.jpeg",
+    "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sofitel%20Pre-opening%20General%20Manager",
+    "website": "https://sofitel.accor.com",
+    "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
+   }
+  },
+  {
+   "id": "94651d19ddf8",
+   "title": "Saipem secures 650 million USD in offshore contracts with Aramco in the Kingdom of Saudi Arabia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFpzMzRXU0QxOTNuMW9YVHBTYUZkNl9MZmphZkQydElzNUNfMjdESkRhUm01N21wbHJOMVQ2WUtOZ2k4SGpqSVVXN3NfV1hkTVNhRU9JLVhNdWlZeG5HaUh4Z2VkZXVpTUY1b3V1THV0alNQcGtVX3hnMl9UMkNaLTAtNmhzeTJVcHJTLXAxYVA5a3NlMHVfd0Zpck5EMWViejhQbE9IVlM2QnBwOFJ1UnM2X0NaTjNQZ01tYWJvTTd4QWV6MTlnR0xCdVpka1VLYVAzNw?oc=5",
+   "source": "Cyprus Shipping News",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-01T03:32:47Z",
+   "first_seen": "2026-11-25T10:51:58Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Saipem",
+   "client": "Aramco",
+   "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 2,
+   "preview": {
+    "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom",
+    "excerpt": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
+    "website": "http://www.saipem.com",
+    "phone": "+966 )13 668 8617",
+    "phone_source": "https://www.saipem.com/en/offices-contacts",
+    "email": "organismodivigilanza@saipem.com",
+    "email_source": "https://www.saipem.com/en/offices-contacts",
+    "contact_page": "https://www.saipem.com/en/offices-contacts"
+   }
+  },
+  {
+   "id": "8400afa4dc07",
+   "title": "Dubai-founded luxury property group Jumeirah to open its first hotel in Lake Como",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LZW9teDdKcHlPWDNYbGFkbmZOZnpQR2pQQlBDcFBTRkp0Z1RaT19acnNWS2p0WEs4ejBKV3AzZnozak54Zm9IYWlhRnlaQVJnU0xaM0p1WXR6eGpSSHpybnUwNTh1TWoxQjJlX05jSQ?oc=5",
+   "source": "Karryon",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-11-30T23:56:25Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Jumeirah",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Jumeirah while they are still buying.",
+   "preview": {
+    "url": "https://karryon.com.au/luxury/jumeirah-lake-como-to-open-2027/",
+    "image": "https://karryon.com.au/wp-content/uploads/2026/12/Jumeirah-Lake-Como.jpg",
+    "excerpt": "Jumeirah Lake Como is a 40-suite luxury hotel in the village of Torno, with every suite opening to the water."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jumeirah%20Pre-opening%20General%20Manager",
+    "website": "http://www.jumeirah.com/",
+    "phone": "+971 4 364 7555",
+    "phone_source": "https://www.jumeirah.com/en",
+    "email": "info@jumeirah.com",
+    "email_source": "https://www.jumeirah.com/en/jumeirah-group/contact-us/faq",
+    "contact_page": "https://www.jumeirah.com/en/jumeirah-group/contact-us"
+   }
+  },
+  {
+   "id": "193b0f35e6d0",
+   "title": "Oman signs $443mln Muscat Expressway, mountain road contracts",
+   "link": "https://www.zawya.com/en/business/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2666849",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "Sarooj Construction Company will carry out the expressway expansion from the Al Qurum Natural Park intersection to Halban ...",
+   "published": "2026-11-30T20:56:00Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.zawya.com/en/business/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2666849",
+    "excerpt": "Sarooj Construction Company will carry out the expressway expansion from the Al Qurum Natural Park intersection to Halban"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager"
+   }
+  },
+  {
+   "id": "977c776f65b6",
+   "title": "Emirates crowned ‘world's best’ for inflight entertainment and groundbreaking connectivity innovation",
+   "link": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline ...",
+   "published": "2026-11-30T20:42:00Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "groundbreaking"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
+   "preview": {
+    "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
+    "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
+    "excerpt": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
+  {
+   "id": "7538e4db45ce",
+   "title": "Saudi World Cup Stadiums: Ministry Opens Contractor Prequalification for $22.7bn Construction Plan",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTJpRnBIRlpDSmViWFk2eTBIeHozV2c0RFVwN1o4cjBJZUY2Q2hJUm5lMUh4QVVxRTlMeXphMlk0NEFmOFotV2p2QzBzVTQ5YWl3Y1J5QmttN0c5aU1DdEVoMWg1dnRVa08zZUJWSWd2WWxiTklpMEo4OG9VeHVZdU9wbDM5ZjV0dTJzRWFhMFQzNDQ1STF1cWhwQV9vbC1vNXR3aU0wdW1YMUJtT2tWWVlFM282WExyTEM5NWpXQXp0REkyTno0Z2pEY0p3Y0U?oc=5",
+   "source": "Construction Review",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-11-30T18:07:24Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "tenders",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction",
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens",
+     "prequalification"
+    ]
+   },
+   "compliance": [],
+   "lead": "Ministry",
+   "client": "",
+   "why": "Tender in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Ask who handles communications packages.",
+   "contact": {
+    "ask_for": "Procurement / Tenders department (quote the tender reference)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ministry%20Procurement",
+    "website": "https://www.mvcr.cz/",
+    "phone": "+420-974-811-111",
+    "phone_source": "https://www.wikidata.org/wiki/Q11781499",
+    "email": "posta@mvcr.cz",
+    "email_source": "https://www.wikidata.org/wiki/Q11781499"
+   }
+  },
+  {
+   "id": "f1e7a901c222",
+   "title": "Duqm hospital opens OMR2 million emergency unit",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXlqRTRTQ2pSdVVJUXdaamgzWnBIY2xGS1VVbmpkMzQ3dUlZdERPYVFxY0Y2Z1dSODZ0a0s1bUZpdkNyV3d2UU5wR1d5eWpoOGg2WGNaZmN3SFJuTGJiR29SV1FDdFZTSFpZemFDNmhiM1pBM2t6dFBjQXRkRTVwbGdNWTZGYW1hQW5qRWV6NA?oc=5",
+   "source": "Times of Oman",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-11-30T15:56:00Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Duqm",
+   "client": "",
+   "why": "New project in Oman: hospital security, porters and facilities teams use radios. Reach Duqm while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duqm%20Facilities%20Manager",
+    "website": "http://www.omanairports.com/"
+   }
+  },
+  {
+   "id": "acf50e0584d4",
+   "title": "Bawan Unit Secures Further Order for Modular Units from Saudi Aramco",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejdYVFl4ZUV4bjlVMjdyaHBUSF8xQTJzdEQyOERldmg5X1NJTWhRUnFVOUgyc0F4TG93ckRTUDVybjZpWndpWS16M1N6OHlQeXptWXVENFlsam1oN0g4SUotOHBjUFdNUjduWkhhLXFBNW9XYXgxUzNDMVdheERCaEl6S2xudWV1Q2tlRE9kSkRzXzZnVkRzYmxTUXZRNWh6VE9KaWg5WmlaMVBzc1pXa2ZwVjZkVzhhOHF1X1RR?oc=5",
+   "source": "marketscreener.com",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-11-30T14:35:25Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Bawan Unit",
+   "client": "Saudi Aramco",
+   "why": "Bawan Unit just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bawan%20Unit%20Procurement%20Manager"
+   }
+  },
   {
    "id": "b5d11a2bd1eb",
    "title": "Cleveland Clinic Abu Dhabi breaks ground on Advanced Therapy Center, future home of the region’s first heavy-ion therapy facility",
@@ -66,9 +350,9 @@
    "client": "",
    "why": "the company just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578",
+    "excerpt": "DXB welcomed 50.4 million passengers during the first nine months of 2026",
     "image": "https://media.zawya.com/prod/images/gm_preview/03150da357ba-x4r08x8p1ka137mpn.jpg",
-    "excerpt": "DXB welcomed 50.4 million passengers during the first nine months of 2026"
+    "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578"
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager"
@@ -87,31 +371,30 @@
    "score": "medium",
    "country": "Saudi Arabia",
    "sectors": [
-    "hospitality",
     "construction"
    ],
    "matched": {
     "product": [],
     "trigger": [
-     "contract awarded"
+     "contract win"
     ]
    },
    "compliance": [],
    "lead": "RTCC",
    "client": "",
-   "why": "RTCC just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "why": "RTCC just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "image": "https://www.bing.com/th?id=ONUT.wJzjsWRmc7A8gC55FVX1iA&w=640&h=360&c=7&rs=1&pid=News",
    "direct_url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
+   "also": 1,
    "preview": {
     "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
     "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
     "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Pre-opening%20General%20Manager"
-   },
-   "also": 1
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Procurement%20Manager"
+   }
   },
   {
    "id": "2b4811f37af2",
@@ -140,7 +423,6 @@
    "lead": "Italian",
    "client": "Aramco",
    "why": "Italian just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "url": "https://www.arabianbusiness.com/business/energy/italian-company-wins-650m-aramco-contract",
     "image": "https://www.bing.com/th?id=ONUT.BRfKE6S0j76bwL5YhanLVQ&w=640&h=360&c=7&rs=1&pid=News",
@@ -214,48 +496,6 @@
    }
   },
   {
-   "id": "8a31683de365",
-   "title": "Saipem secures deals worth US$650M from Aramco",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmpTTVE1aFVrTlh3T3pQcFBRTlJmLUpvVF8tdWhQN1FVS1ZwQVZxRnZpWkQ4emlYeHB0SVdLNWIxaEp2QmltOTFkMG1WakpXcHQ2VWpxN0VELUcxN1NwLU01djlyN2NxRWhOeVJLd3hFTC10YjBKLXpTTExxcFFxeGFiUlpRc2F0R0prYUJxRWJjVjE3STN6NzN3?oc=5",
-   "source": "Riviera Maritime Media",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-11-27T12:02:06Z",
-   "first_seen": "2026-11-25T10:51:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Saipem",
-   "client": "Aramco",
-   "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 4,
-   "preview": {
-    "excerpt": "CRPOs were issued under a long-term agreement with the Saudi oil company",
-    "image": "https://dvzpv6x5302g1.cloudfront.net/AcuCustom/Sitename/DAM/191/Saipem_Milan_HQ_WhatsApp_Image_2024-04-16_at_12.18.111_0_Thumb.png",
-    "url": "https://www.rivieramm.com/news-content-hub/saipem-secures-deals-worth-us650m-from-aramco-90707"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
-    "website": "http://www.saipem.com",
-    "phone": "+966 )13 668 8617",
-    "phone_source": "https://www.saipem.com/en/offices-contacts",
-    "email": "organismodivigilanza@saipem.com",
-    "email_source": "https://www.saipem.com/en/offices-contacts",
-    "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
-  },
-  {
    "id": "f4dc7ce55e78",
    "title": "Dubai Awards $15.4 Billion of Al Maktoum Airport Contracts",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE94RFFiS0VhNlliV0IycW9PYTY4NVpSM2FZdDZDNklkRDRxVmcta0QzWmFtNGpqWTRRaXotZWg1VXNBSi1tSXkxTXYwVURpU0NoSVJ5YmxGeGMtUVhRWS1tbl9zQ3kzMnF4dElkeHpXNlJKbkx3Y1Y4WEVsa2JEQ3dEQVJ1alN4YmdBbUppWEFBWVlxdVJKdlBaRDc3bWJqeEpYcmV6a0o0d3FNTXZfRVFxT3pCcHpKMzJz?oc=5",
@@ -280,11 +520,11 @@
    "lead": "Al Maktoum Airport",
    "client": "",
    "why": "Al Maktoum Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "also": 2,
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Airport%20Operations%20Manager"
-   }
+   },
+   "also": 2
   },
   {
    "id": "9eeea2430d14",
@@ -460,11 +700,10 @@
    "lead": "Al Maktoum",
    "client": "",
    "why": "Al Maktoum just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "also": 2,
    "preview": {
-    "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion",
+    "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion",
     "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-01-20/7w2m5w8q/al-maktoum2.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=99,0,1745,1163",
-    "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion"
+    "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion"
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager",
@@ -496,7 +735,6 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "also": 2,
    "preview": {
     "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
     "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
@@ -512,7 +750,7 @@
    "id": "64d282ee88f5",
    "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
-   "source": "Powerline Magazine",
+   "source": "Power Magazine India",
    "feed": "GN: Oman contracts awarded",
    "summary": "",
    "published": "2026-11-25T05:28:50Z",
@@ -797,34 +1035,6 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "31e58f0d0b6c",
-   "title": "Saudi Arabia expected to award Makkah correctional facility contract in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkN5bjVBbGsxcWFqbzIxbko0UUpVUVhvUC03N0ZvOVg1bm5remUyRjlITC1vc0o0UEF4MnNtVm1vQVZ5SEFuZzltbUdQU1dJcXpJNmdyZDZJNFprRHVuRU1xYlJEbVZ6R21jcElqLW56NGlfNUhEeTVPa2daRGdfUDNxeXZ4VzBZWDAxczJET01fZWw2dDhfN3B0TE0zN0Q1QVdEQm54bk9MVldxdmx1RXRYRzVQOVhEZ3d4TjVn?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-20T07:18:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Saudi Arabia",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "expected to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
    }
   },
   {
@@ -1292,8 +1502,7 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=American%20Hospital%20Dubai%20Facilities%20Manager",
     "website": "https://patientportal.ahdubai.com/",
     "guessed": true
-   },
-   "also": 1
+   }
   },
   {
    "id": "46d7985584bd",
@@ -1647,7 +1856,7 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
     "website": "http://www.mcgillismusic.com"
    },
-   "also": 1
+   "also": 3
   },
   {
    "id": "627c61e4f3f4",
@@ -2364,6 +2573,35 @@
    }
   },
   {
+   "id": "45cbf8651f36",
+   "title": "Oman’s MDO awards $600 million Mazoon copper contract",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmRW44ZjZqcDZmQmNpYjJPd3h5bzJXWGE0SXpZMkZ5bUljWVJ2ZFFHaGhRdm9XRGd5NHQ5dWVMLU5jb1V6ekVFNEhYaV82ZWpIUzZTcW5fOEx4SVdyVUpyb2I0VG1Ecm8yYXI2aXRnRTRZazZEdm9SWHFLSDdibjA?oc=5",
+   "source": "Mining.com.au",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-11-04T08:00:00Z",
+   "first_seen": "2026-11-24T07:45:27Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "MDO",
+   "client": "",
+   "why": "MDO just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
+    "website": "http://www.mcgillismusic.com"
+   }
+  },
+  {
    "id": "39b04acc93fc",
    "title": "bp Oman awards five-year contract to Truckoman for warehousing and materials management services",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajd0d0VqTE1uMHlyYUtwb0NZSGJtNzZuYXFPN1dyY2VqVUpmRWRqMGx1dGlha2xmOVo1RHBVazVyWjg2SUoxSU56TFVSVnFUT1BXZU44US1ZNjF6Tkx4OUlpdU9sOFZkVldMd1NlSE9YUW5LTWZSYV84Qng3eUptX3hNc2lFbTJZdzYtS2xxZjVlNGl2T0xocGNhQnZFbnRpV3NNdnJYcDBKMFBnTHFwNGdwNHJPZ2FSWkwxSmo5MmpGdURjTVk1Z1N3cEIyVW1D?oc=5",
@@ -2425,35 +2663,6 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "45cbf8651f36",
-   "title": "Oman’s MDO awards $600 million Mazoon copper contract",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmRW44ZjZqcDZmQmNpYjJPd3h5bzJXWGE0SXpZMkZ5bUljWVJ2ZFFHaGhRdm9XRGd5NHQ5dWVMLU5jb1V6ekVFNEhYaV82ZWpIUzZTcW5fOEx4SVdyVUpyb2I0VG1Ecm8yYXI2aXRnRTRZazZEdm9SWHFLSDdibjA?oc=5",
-   "source": "Mining.com.au",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "MDO",
-   "client": "",
-   "why": "MDO just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
-    "website": "http://www.mcgillismusic.com"
    }
   },
   {
@@ -2542,7 +2751,7 @@
    "lead": "Capella Hotel Group",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Capella Hotel Group while they are still buying.",
-   "also": 2,
+   "also": 1,
    "preview": {
     "url": "https://www.travelweekly.com/Travel-News/Hotel-News/capella-hotel-group-to-open-a-property-in-dubai-in-2030",
     "image": "https://www.bing.com/th?id=ONUT.IqWb32eSAlApJY7AxD9cJA&w=640&h=360&c=7&rs=1&pid=News",
@@ -2551,66 +2760,6 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capella%20Hotel%20Group%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "789c38cc47da",
-   "title": "Saudi Arabia's GO Telecom awards $49.6mln AI data centre infrastructure contract",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktmMXdhZjQwcUx2NlNfYnAtQUlYU3BScl9Ob0hBQmp0eW5Gam04SndjUW5EaFlFLWhtU2kxQThFSE9BZk5DRzJwdl9uNUkxb21RZWlQRGpNWHhEVzNLcm1BSlM2amxvVWdxMDVWLXM3RmlVRU5LYzNvN3pJb1dIeFV6WEZKLTFyNFFkTXRlRVJ6cGdjLW1GejcxdG5UVk5zVm4yQXR2NG5PRTMwemxiTVJGSWZmbWxtRWN5ZA?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-01T07:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "GO Telecom",
-   "client": "",
-   "why": "GO Telecom just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=GO%20Telecom%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "00ed99b93e92",
-   "title": "Cenomi Centers Awards $220 Million Madinah Downtown Mall and Office Contract to Lynx Contracting",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0ltS2lZR0hfUnpkUmJOQm0ta2dhWnJUQ3V1bTVJU2lUVmxYWUxRaGxUUzJ5WXVYeXhaR0xiQm4xN3FuNlY2YU1jWS1ZT01IWDJsaWw1Nm5wX1NfMTMwSWJXdU81YTFIR1dFRWtxSG9reVJlOHZCcU1sTi1nRk5qZzJSWkVMdXVZZHRrc0FCRXdRUHNFbnI3ZlZqaGExeFY0eVI3eld6S0dwWG4tM3puQXdwbm1OUQ?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-11-01T07:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "retail"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Cenomi Centers",
-   "client": "",
-   "why": "Cenomi Centers just won work in Saudi Arabia: mall security, facilities and car-park teams use radios and bodycams. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Facilities Manager or Security Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Cenomi%20Centers%20Facilities%20Manager"
    }
   }
  ]

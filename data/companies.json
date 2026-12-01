@@ -86,6 +86,11 @@
   "name": "Ashoka Buildcon",
   "v": 2
  },
+ "bawan unit": {
+  "checked": "2026-12-01T18:37:49Z",
+  "name": "Bawan Unit",
+  "v": 2
+ },
  "bein media group": {
   "checked": "2026-11-24T08:44:46Z",
   "contact_page": "https://www.beinmediagroup.com/contact/",
@@ -210,6 +215,12 @@
   "phone_source": "https://dubaiairports.ae/contact-information",
   "v": 2,
   "website": "https://www.dubaiairports.ae/en"
+ },
+ "duqm": {
+  "checked": "2026-12-01T18:37:49Z",
+  "name": "Duqm",
+  "v": 2,
+  "website": "http://www.omanairports.com/"
  },
  "edecs group": {
   "checked": "2026-11-24T10:35:58Z",
@@ -471,6 +482,16 @@
   "v": 2,
   "website": "https://mered.ae/"
  },
+ "ministry": {
+  "checked": "2026-12-01T18:37:49Z",
+  "email": "posta@mvcr.cz",
+  "email_source": "https://www.wikidata.org/wiki/Q11781499",
+  "name": "Ministry",
+  "phone": "+420-974-811-111",
+  "phone_source": "https://www.wikidata.org/wiki/Q11781499",
+  "v": 2,
+  "website": "https://www.mvcr.cz/"
+ },
  "motorola solutions": {
   "checked": "2026-11-24T08:44:46Z",
   "contact_page": "https://support.motorolasolutions.com/s/contact-us?language=en_US&region=NA",
@@ -704,6 +725,13 @@
   "checked": "2026-11-24T08:44:46Z",
   "name": "SLB",
   "v": 2
+ },
+ "sofitel": {
+  "checked": "2026-12-01T18:37:49Z",
+  "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA",
+  "name": "Sofitel",
+  "v": 2,
+  "website": "https://sofitel.accor.com"
  },
  "tivoli": {
   "checked": "2026-11-24T11:25:41Z",

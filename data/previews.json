@@ -1,9 +1,4 @@
 {
- "00ed99b93e92": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "02d4ea680708": {
   "b": 1,
   "d": 1,
@@ -48,7 +43,14 @@
  },
  "193986024af1": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
+  "v": 2
+ },
+ "193b0f35e6d0": {
+  "d": 1,
+  "excerpt": "Sarooj Construction Company will carry out the expressway expansion from the Al Qurum Natural Park intersection to Halban",
+  "image": "",
+  "url": "https://www.zawya.com/en/business/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2666849",
   "v": 2
  },
  "1971261bac4f": {
@@ -98,11 +100,6 @@
   "snippet": "Saij Mountain Lodge by Mantis is among new hospitality developments planned in the emirate, which aims to double its hotel room capacity by 2030 ...",
   "thumb": "https://www.bing.com/th?id=ONUT.5WGZgNcS_sqy_HbQzzVrjw&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-open-saij-mountain-lodge-by-mantis-jebel-jais-2026-end",
-  "v": 2
- },
- "31e58f0d0b6c": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "337c3d1bdc70": {
@@ -242,6 +239,11 @@
   "tries": 2,
   "v": 2
  },
+ "7538e4db45ce": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "75d75e9faabd": {
   "b": 1,
   "tries": 2,
@@ -256,11 +258,6 @@
   "url": "https://markets.financialcontent.com/prnews.pressrelease/article/marketersmedia-2026-11-4-xinran-group-leads-delegation-to-adipec-2026-in-abu-dhabi-secures-multiple-contracts-for-oil-and-gas-compressor-projects",
   "v": 2
  },
- "789c38cc47da": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "7c4e8e325be7": {
   "b": 1,
   "tries": 2,
@@ -270,6 +267,16 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
+  "v": 2
+ },
+ "8400afa4dc07": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Jumeirah Lake Como is a 40-suite luxury hotel in the village of Torno, with every suite opening to the water.",
+  "image": "https://karryon.com.au/wp-content/uploads/2026/12/Jumeirah-Lake-Como.jpg",
+  "snippet": "Jumeirah Lake Como is a 40-suite hotel in the village of Torno, with every suite opening to the water. The all-suite waterfront property is set to open in spring 2027, the group’s first property on ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.wKj0WYdwDYtF2JLAUCea5g&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://karryon.com.au/luxury/jumeirah-lake-como-to-open-2027/",
   "v": 2
  },
  "880654255e65": {
@@ -291,25 +298,31 @@
   "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
   "v": 2
  },
- "8a31683de365": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "CRPOs were issued under a long-term agreement with the Saudi oil company",
-  "image": "https://dvzpv6x5302g1.cloudfront.net/AcuCustom/Sitename/DAM/191/Saipem_Milan_HQ_WhatsApp_Image_2024-04-16_at_12.18.111_0_Thumb.png",
-  "snippet": "For offshore operations under CRPO 170, Saipem will utilize construction vessels that are currently deployed in the region. Fabrication work will be executed at Saipem’s Saudi Fabrication Yard, Saipem ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.S6BiopPUpmysKxzMry2aEg&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.rivieramm.com/news-content-hub/saipem-secures-deals-worth-us650m-from-aramco-90707",
-  "v": 2
- },
  "8e514c870cb6": {
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
   "v": 2
  },
+ "94651d19ddf8": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "",
+  "image": "",
+  "snippet": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ...",
+  "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom",
+  "v": 2
+ },
  "9744a416a7e7": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "977c776f65b6": {
+  "d": 1,
+  "excerpt": "",
+  "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
+  "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
   "v": 2
  },
  "983390b635ed": {
@@ -365,6 +378,11 @@
   "tries": 2,
   "v": 2
  },
+ "acf50e0584d4": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "afc562ea47e8": {
   "d": 1,
   "tries": 1,
@@ -373,7 +391,7 @@
  },
  "b5d11a2bd1eb": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "b8c5448cb68a": {
@@ -424,6 +442,16 @@
   "url": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
   "v": 2
  },
+ "d30ddd898017": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
+  "image": "https://www.rustourismnews.com/wp-content/uploads/2021/11/mecca.jpeg",
+  "snippet": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
+  "thumb": "https://www.bing.com/th?id=ONUT.jpQyqy0rL_y8MunYf4YnsA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/",
+  "v": 2
+ },
  "d55800b7c892": {
   "d": 1,
   "excerpt": "Financial services licensing expected in early 2027",
@@ -465,6 +493,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/analysis/saadiyat-records-aed18-69bn-in-sales-ahead-of-guggenheim-abu-dhabi-opening",
+  "v": 2
+ },
+ "f1e7a901c222": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "f23ccedc70a9": {
