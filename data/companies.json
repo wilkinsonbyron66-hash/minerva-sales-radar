@@ -222,6 +222,17 @@
   "v": 2,
   "website": "http://www.omanairports.com/"
  },
+ "east pipes": {
+  "checked": "2026-12-02T23:53:10Z",
+  "email": "sales@eastpipes.com",
+  "email_source": "https://www.eastpipes.com/",
+  "guessed": true,
+  "name": "East Pipes",
+  "phone": "+966 13 8616801",
+  "phone_source": "https://www.eastpipes.com/",
+  "v": 2,
+  "website": "https://www.eastpipes.com/"
+ },
  "edecs group": {
   "checked": "2026-11-24T10:35:58Z",
   "contact_page": "https://www.edecs.com/contact-us",
@@ -273,6 +284,12 @@
   "name": "Ennismore",
   "v": 2,
   "website": "https://ennismore.com/"
+ },
+ "etihad rail": {
+  "checked": "2026-12-02T23:53:10Z",
+  "name": "Etihad Rail",
+  "v": 2,
+  "website": "https://www.etihadrail.ae/"
  },
  "fujairah international airport": {
   "checked": "2026-11-24T08:44:46Z",
@@ -378,6 +395,11 @@
   "phone_source": "https://www.jumeirah.com/en",
   "v": 2,
   "website": "http://www.jumeirah.com/"
+ },
+ "jumeirah al qasr": {
+  "checked": "2026-12-02T23:53:10Z",
+  "name": "Jumeirah Al Qasr",
+  "v": 2
  },
  "kahramaa": {
   "checked": "2026-11-27T10:30:59Z",
@@ -551,6 +573,11 @@
  "oil": {
   "checked": "2026-11-24T11:25:41Z",
   "name": "Oil",
+  "v": 2
+ },
+ "oppenheim group": {
+  "checked": "2026-12-02T23:53:10Z",
+  "name": "Oppenheim Group",
   "v": 2
  },
  "overweight": {
@@ -763,6 +790,20 @@
  "warwick al baha": {
   "checked": "2026-11-24T11:25:41Z",
   "name": "Warwick Al Baha",
+  "v": 2
+ },
+ "weatherford": {
+  "checked": "2026-12-02T23:53:10Z",
+  "contact_page": "https://www.weatherford.com/about-us/contact-us/",
+  "name": "Weatherford",
+  "phone": "9 714 312 5000",
+  "phone_source": "https://www.weatherford.com/about-us/locations/",
+  "v": 2,
+  "website": "https://www.weatherford.com"
+ },
+ "welspun corp associate epic": {
+  "checked": "2026-12-02T23:53:10Z",
+  "name": "Welspun Corp Associate EPIC",
   "v": 2
  },
  "wison": {

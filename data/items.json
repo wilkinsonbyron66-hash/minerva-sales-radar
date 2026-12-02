@@ -1,15 +1,151 @@
 {
- "generated": "2026-12-01T18:37:49Z",
- "count": 79,
- "feeds_checked": 42,
+ "generated": "2026-12-02T23:53:10Z",
+ "count": 87,
+ "feeds_checked": 43,
  "items": [
+  {
+   "id": "353ff4e9c4d5",
+   "title": "East Pipes Secures Multiple Aramco Contracts Worth INR 1,140 Crore",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tVmt6MG1HNFdTanU5czBaTExFRDRBU0Y5bzZBNk50Y2JucW1mRk5QUGthVkMtVDMyS1M4RU80WTZIXzJOTlNfbmloMmVxbTkxZHVkM3gycV8?oc=5",
+   "source": "Tube & Pipe India",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-02T10:24:37Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "East Pipes",
+   "client": "Aramco",
+   "why": "East Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=East%20Pipes%20Procurement%20Manager",
+    "website": "https://www.eastpipes.com/",
+    "guessed": true,
+    "phone": "+966 13 8616801",
+    "phone_source": "https://www.eastpipes.com/",
+    "email": "sales@eastpipes.com",
+    "email_source": "https://www.eastpipes.com/"
+   }
+  },
+  {
+   "id": "d3d4bc6d6499",
+   "title": "East Pipes secures $124 million in steel pipe contracts from Aramco",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkFGbm9vUGhOV2NRQjVkU3l2UldBeTh2c1FNRm1MbTJBMVZReEZpeEdSQXhNY1dQR3d6bndWVXpfLW9aa2MyUU5Vamp0elhZYk10eUZOTzkzRV9SalhXMDNiX2VjXzNzNHdqdHlTTlNfeXI4ZG45aTdlZDhqcDhUVFBCSmItdF92bnhUSWhrMzhxdm94cjZTeDBxNm50cWpMdWFmcnkyOHViZDY5ZnVJUHExREJXcHQ1ZDJxYTdNQV9wNXZvUC1F?oc=5",
+   "source": "SteelOrbis",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-02T08:21:54Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "East Pipes",
+   "client": "Aramco",
+   "why": "East Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=East%20Pipes%20Procurement%20Manager",
+    "website": "https://www.eastpipes.com/",
+    "guessed": true,
+    "phone": "+966 13 8616801",
+    "phone_source": "https://www.eastpipes.com/",
+    "email": "sales@eastpipes.com",
+    "email_source": "https://www.eastpipes.com/"
+   }
+  },
+  {
+   "id": "f8273b8cbbf2",
+   "title": "Welspun Corp Associate EPIC Secures Aramco Contracts Worth Over ₹1,140 Crore",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEphODZFYU51djlGUGEwNmhnT1liQnV1a0RXZlhxdkNrSjVZVmNGY2F2dU9CcnNyZWNVY3VFS3h5bjU2cnh4RU9hUVZkQzJua0tFRlNLZllueXJDdUh1YW9HQ1dNU3hxcGtnenpKc21vSHV4T3hBWE5ValJMeU1rcFBOamVqS3pSNnMzZHBTUDZoR25wN0YxMnRiREZwRnNsdVpJ?oc=5",
+   "source": "Sahi",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-02T00:47:11Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Welspun Corp Associate EPIC",
+   "client": "Aramco",
+   "why": "Welspun Corp Associate EPIC just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Welspun%20Corp%20Associate%20EPIC%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "71fd3ebd32bd",
+   "title": "Weatherford Wins Multi-Year ADNOC Contract Extensions in UAE - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0c0ZEdKZlJTR2VzdHAyOXJQV05HSnRPSkZjQXhwZThaWmRINkg0aHFJdWVTbW11cEJxTTk2b2NZY29PQ3MtSFlwa2NRejEwT1A4c0o0NmFfb3JZZ1Y4d2wtWE9kNHF3WHZzbHVkTEFaT3JoWkNNN3g5V1REOWdsVElzSzBFbzBvMzBma3MxYWJfVXdyX3Judw?oc=5",
+   "source": "IndexBox",
+   "feed": "GN: UAE oil & gas contracts",
+   "summary": "",
+   "published": "2026-12-01T21:00:52Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Weatherford",
+   "client": "ADNOC",
+   "why": "Weatherford just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Weatherford%20Procurement%20Manager",
+    "website": "https://www.weatherford.com",
+    "phone": "9 714 312 5000",
+    "phone_source": "https://www.weatherford.com/about-us/locations/",
+    "contact_page": "https://www.weatherford.com/about-us/contact-us/"
+   }
+  },
   {
    "id": "d30ddd898017",
    "title": "Sofitel to Open World’s Largest Hotel Under Its Brand in Makkah With 1,141 Rooms",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnBEZ0VMYXRHaDV1MW1BdkctbGw3Q29uellINDJJOTVDVEY3a1hsZm54NkF3alFOMmtNU1BHb2FsZG1RZU1rcUdwaGtFMWZwYmVvM2h4UXJ2U1FMTVE1RFAwMjlGdkhidnlEU1ZGRFZ6ZHJ1RVZzUlhubm5qWFRXdzhUcTl4UkNsRnhBNDN0bDlUVHM0RVd4RlI4U2tVX1Y0SmJuRERvN2tKMkdqVDVLSHhVaXVERWRIUUQ3eEVR?oc=5",
    "source": "Rus Tourism News",
    "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
+   "summary": "The 1,141-room Sofitel Jabal Omar Makkah will become the French hospitality brand's largest property worldwide when it opens in Saudi Arabia",
    "published": "2026-12-01T15:14:41Z",
    "first_seen": "2026-11-24T07:45:27Z",
    "section": "awards",
@@ -28,17 +164,115 @@
    "lead": "Sofitel",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Sofitel while they are still buying.",
-   "also": 1,
    "preview": {
-    "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/",
+    "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
     "image": "https://www.rustourismnews.com/wp-content/uploads/2021/11/mecca.jpeg",
-    "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers."
+    "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sofitel%20Pre-opening%20General%20Manager",
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
+   },
+   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah",
+   "also": 1
+  },
+  {
+   "id": "a9279a61449a",
+   "title": "Saudi Energy Inks $27.4 Billions of Deals at Localization Forum",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXdHLVczYVRSSkRmNzI4RE9TNkl2RU1CZVR1dFgwWWxqbmplX3Y1QXB3MXcxVjdCR1llWmhxaUpuV3dSNmVnSm5pemV3MG5hcGlmMExSNEFZWFNqemQ1cVpJXzB0M3BmQ1BOWWhRcmdKWTVDSjZZeWtYZ3ZWbkJXalBxWk91dko4NnktOVFjZEZ1MHN6U0RBZm45UTNlTWRNQk9JelktYVZnYkpTbXdvakRZMDBHZFVZNE9Tbg?oc=5",
+   "source": "SaudiGulf Projects",
+   "feed": "GN: Utilities projects",
+   "summary": "",
+   "published": "2026-12-01T14:22:15Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Saudi Arabia",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "inks"
+    ]
+   },
+   "compliance": [],
+   "lead": "Energy",
+   "client": "",
+   "why": "Energy just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Energy%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "4ac313ad50c1",
+   "title": "Oman signs $443mln Muscat Expressway, mountain road contracts",
+   "link": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "Oman's Ministry of Transport, Communications and Information Technology has awarded two road contracts worth a combined RO170.5 million ($443 million) to Sarooj Construction and Ruqn Al Handasa ...",
+   "published": "2026-12-01T14:07:00Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction",
+    "transport"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
+    "excerpt": "The project is scheduled to take 36 months"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager"
+   }
+  },
+  {
+   "id": "ca85e3499ae6",
+   "title": "The Oppenheim Group UAE visits Wynn Al Marjan Island ahead of 2027 opening",
+   "link": "https://www.constructionweekonline.com/business/insights/the-oppenheim-group-uae-visits-wynn-al-marjan-island-ahead-of-2027-opening",
+   "source": "Construction Week (direct RSS)",
+   "feed": "Construction Week (direct RSS)",
+   "summary": "Ainsley Duncombe, Associate Director at The Oppenheim Group UAE, shared highlights from an exclusive site tour of the upcoming Ras Al Khaimah resort, which is targeting a September 2027 opening",
+   "published": "2026-12-01T05:38:26Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "Oppenheim Group",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Oppenheim Group while they are still buying.",
+   "preview": {
+    "url": "https://www.constructionweekonline.com/business/insights/the-oppenheim-group-uae-visits-wynn-al-marjan-island-ahead-of-2027-opening",
+    "excerpt": "Ainsley Duncombe, Associate Director at The Oppenheim Group UAE, shared highlights from an exclusive site tour of the upcoming Ras Al Khaimah resort, which is targeting a September 2027 opening"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -66,10 +300,9 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 2,
    "preview": {
-    "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom",
-    "excerpt": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ..."
+    "excerpt": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ...",
+    "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
@@ -80,7 +313,8 @@
     "email": "organismodivigilanza@saipem.com",
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8400afa4dc07",
@@ -108,9 +342,9 @@
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Jumeirah while they are still buying.",
    "preview": {
-    "url": "https://karryon.com.au/luxury/jumeirah-lake-como-to-open-2027/",
+    "excerpt": "Jumeirah Lake Como is a 40-suite luxury hotel in the village of Torno, with every suite opening to the water.",
     "image": "https://karryon.com.au/wp-content/uploads/2026/12/Jumeirah-Lake-Como.jpg",
-    "excerpt": "Jumeirah Lake Como is a 40-suite luxury hotel in the village of Torno, with every suite opening to the water."
+    "url": "https://karryon.com.au/luxury/jumeirah-lake-como-to-open-2027/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -121,40 +355,6 @@
     "email": "info@jumeirah.com",
     "email_source": "https://www.jumeirah.com/en/jumeirah-group/contact-us/faq",
     "contact_page": "https://www.jumeirah.com/en/jumeirah-group/contact-us"
-   }
-  },
-  {
-   "id": "193b0f35e6d0",
-   "title": "Oman signs $443mln Muscat Expressway, mountain road contracts",
-   "link": "https://www.zawya.com/en/business/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2666849",
-   "source": "ZAWYA",
-   "feed": "Bing: Zawya: contracts",
-   "summary": "Sarooj Construction Company will carry out the expressway expansion from the Al Qurum Natural Park intersection to Halban ...",
-   "published": "2026-11-30T20:56:00Z",
-   "first_seen": "2026-12-01T18:37:49Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 1,
-   "preview": {
-    "url": "https://www.zawya.com/en/business/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2666849",
-    "excerpt": "Sarooj Construction Company will carry out the expressway expansion from the Al Qurum Natural Park intersection to Halban"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager"
    }
   },
   {
@@ -181,9 +381,9 @@
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
+    "excerpt": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline…",
     "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
-    "excerpt": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline…"
+    "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
@@ -322,6 +522,41 @@
     "email": "support@clevelandclinicabudhabi.ae\\",
     "email_source": "https://www.clevelandclinicabudhabi.ae/en/contact-us",
     "contact_page": "https://www.clevelandclinicabudhabi.ae/en/contact-us"
+   }
+  },
+  {
+   "id": "7239d9f09c60",
+   "title": "Etihad Rail to open two new passenger stations in Abu Dhabi today",
+   "link": "https://www.constructionweekonline.com/news/etihad-rail-to-open-two-new-passenger-stations-in-abu-dhabi-today",
+   "source": "Construction Week (direct RSS)",
+   "feed": "Construction Week (direct RSS)",
+   "summary": "Madinat Zayed and Liwa stations begin welcoming passengers today, expanding Etihad Rail’s operational network to six stations across the UAE",
+   "published": "2026-11-30T05:24:55Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "transport"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Etihad Rail",
+   "client": "",
+   "why": "New project in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Reach Etihad Rail while they are still buying.",
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/etihad-rail-to-open-two-new-passenger-stations-in-abu-dhabi-today",
+    "excerpt": "Madinat Zayed and Liwa stations begin welcoming passengers today, expanding Etihad Rail’s operational network to six stations across the UAE"
+   },
+   "contact": {
+    "ask_for": "Operations Manager or Procurement Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Etihad%20Rail%20Operations%20Manager",
+    "website": "https://www.etihadrail.ae/"
    }
   },
   {
@@ -524,7 +759,7 @@
     "ask_for": "Operations Manager or Procurement Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Airport%20Operations%20Manager"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "9eeea2430d14",
@@ -747,6 +982,40 @@
    }
   },
   {
+   "id": "1f05f3c4a101",
+   "title": "Jumeirah Al Qasr to open Provençal restaurant Villa Marie in December",
+   "link": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "Head chef Giovanni Amato will serve French classics and sharing dishes at the restaurant, which has two bars and a 50-seat private dining room",
+   "published": "2026-11-25T05:51:00Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Jumeirah Al Qasr",
+   "client": "",
+   "why": "New project in the region: hotel ops, security and housekeeping teams run on two-way radios. Reach Jumeirah Al Qasr while they are still buying.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
+    "excerpt": "Head chef Giovanni Amato will serve French classics and sharing dishes at the restaurant, which has two bars and a 50-seat private dining room"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jumeirah%20Al%20Qasr%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
    "id": "64d282ee88f5",
    "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
@@ -815,14 +1084,48 @@
    }
   },
   {
+   "id": "866fa57f882c",
+   "title": "BEYOND Developments announces AED 80bn YARDLANDS masterplan",
+   "link": "https://www.constructionweekonline.com/projects-tenders/beyond-developments-announces-aed-80bn-yardlands-masterplan",
+   "source": "Construction Week (direct RSS)",
+   "feed": "Construction Week (direct RSS)",
+   "summary": "BEYOND Developments unveils YARDLANDS, its largest masterplan to date, set to welcome an estimated 300,000 residents and visitors annually",
+   "published": "2026-11-24T11:25:25Z",
+   "first_seen": "2026-11-24T07:49:29Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "masterplan"
+    ]
+   },
+   "compliance": [],
+   "lead": "BEYOND Developments",
+   "client": "",
+   "why": "New project in the region: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach BEYOND Developments while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/projects-tenders/beyond-developments-announces-aed-80bn-yardlands-masterplan",
+    "excerpt": "BEYOND Developments unveils YARDLANDS, its largest masterplan to date, set to welcome an estimated 300,000 residents and visitors annually"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEYOND%20Developments%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "a4d4a2cde9c6",
    "title": "The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast",
    "link": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-   "source": "Hotelier Middle East",
-   "feed": "Bing: Hotelier ME: openings",
-   "summary": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests. The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast. Amaala, hotel, ...",
-   "image": "https://www.bing.com/th?id=ONUT.mfDp4JEP5mUE64N1EeZRmw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-24T04:43:00Z",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests",
+   "published": "2026-11-24T05:43:32Z",
    "first_seen": "2026-11-24T07:45:27Z",
    "section": "awards",
    "score": "medium",
@@ -840,10 +1143,10 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-    "image": "https://www.bing.com/th?id=ONUT.mfDp4JEP5mUE64N1EeZRmw&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests. The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast. Amaala, hotel…"
+    "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -1145,12 +1448,12 @@
    }
   },
   {
-   "id": "d9052ca3935b",
+   "id": "6a83b7f73eb8",
    "title": "C-Quest appointed Cost Consultant for Gulf Coast Development’s new destination in Khafji Governorate",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWHVRSUxaWjR4MkhfSmlPUDR2QXhmMGV5bUVSelJUWS00ZEI5elpqaURxd0lreW91VzBpVkwyNVZ0TDVyYU5PcDZLS3NLY2tmZU9XOGlKR2hkR1BWSEtTdGYtaGx1ZE9WV1l6cGZXelFOMHVnNDIxcHFnRE5IR1lIbXJXZmJ4cG5tX3VXVmt6c0pkTGlsMG1MU2Y4WDNfSUlVZGIwU2dVNFpzYklpek05VU9fUFpxMlB2U1NJeXdKVTVhS0RBMXZSNk9hamJER2NLY05od3dPVU5TRGc1RW9uUm9KQ0VkMlRaSU1Md3RITQ?oc=5",
-   "source": "Construction Week Online",
-   "feed": "GN via Construction Week: awards",
-   "summary": "",
+   "link": "https://www.constructionweekonline.com/people/appointments/c-quest-appointed-cost-consultant-for-gulf-coast-developments-new-destination-in-khafji-governorate",
+   "source": "Construction Week (direct RSS)",
+   "feed": "Construction Week (direct RSS)",
+   "summary": "C-Quest joins PIF-backed Khafji project as Phase 1 starts, with 2030 completion targeted for the first of three phases",
    "published": "2026-11-19T07:05:07Z",
    "first_seen": "2026-11-24T10:43:07Z",
    "section": "awards",
@@ -1167,9 +1470,10 @@
    "lead": "C-Quest",
    "client": "",
    "why": "C-Quest just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/people/appointments/c-quest-appointed-cost-consultant-for-gulf-coast-developments-new-destination-in-khafji-governorate",
-    "excerpt": "C-Quest joins PIF-backed Khafji project as Phase 1 starts, with 2030 completion targeted for the first of three phases ..."
+    "excerpt": "C-Quest joins PIF-backed Khafji project as Phase 1 starts, with 2030 completion targeted for the first of three phases"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
@@ -1245,6 +1549,7 @@
    "lead": "Global Partners",
    "client": "",
    "why": "Global Partners just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "excerpt": "Dutch Foundation & Concrete Processing appointed to deliver enabling works across the entire AED 3 billion master-planned community in DHCC Phase 2",
     "image": "https://media.zawya.com/prod/images/gm_preview/adcb41535d82-mirage-dcg-003-masterplan-aerial-copyright-plomp-large.jpeg",
@@ -1355,7 +1660,7 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)"
    },
-   "also": 2
+   "also": 3
   },
   {
    "id": "d225ef9c8bbc",
@@ -1464,6 +1769,37 @@
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
+   }
+  },
+  {
+   "id": "cebd276fb36a",
+   "title": "Dubai’s Las Vegas-style MGM Island reveals new opening date",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IM2hDOUFZODhDRTdUaTVIQkVpU0MwRGl3VW1Yb21GVm9pN055X1RlUG5JdHJCLUFiTVpKSVBlbTNhbUFsQ0hteXVWN25zSnNIR2hHOFVXdExINzNvOXdZclN1MnpISGNXVUE?oc=5",
+   "source": "Time Out Dubai",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-02T23:53:10Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
+   "preview": {
+    "url": "https://www.timeoutdubai.com/news/mgm-dubai-island-project",
+    "excerpt": "MGM Dubai, a massive island resort based off the coast of Umm Suqeim Beach, will bring together three of the world's biggest hotel brands in one space."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
    }
   },
   {
@@ -1856,7 +2192,7 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
     "website": "http://www.mcgillismusic.com"
    },
-   "also": 3
+   "also": 2
   },
   {
    "id": "627c61e4f3f4",
@@ -2008,38 +2344,6 @@
     "email": "office@mered.ae",
     "email_source": "https://mered.ae/",
     "contact_page": "https://mered.ae/contacts"
-   }
-  },
-  {
-   "id": "1971261bac4f",
-   "title": "BEYOND Developments launches SHIONE at SIORA on Dubai Islands",
-   "link": "https://www.constructionweekonline.com/projects-tenders/beyond-developments-launches-shione-at-siora-on-dubai-islands",
-   "source": "Construction Week (direct RSS)",
-   "feed": "Construction Week (direct RSS)",
-   "summary": "With SHIONE, BEYOND Developments continues to shape SIORA as one of Dubai's most considered waterfront communities",
-   "published": "2026-11-11T08:30:41Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "low",
-   "country": "UAE",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "project launch"
-    ]
-   },
-   "compliance": [],
-   "lead": "BEYOND Developments",
-   "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach BEYOND Developments while they are still buying.",
-   "preview": {
-    "url": "https://www.constructionweekonline.com/projects-tenders/beyond-developments-launches-shione-at-siora-on-dubai-islands",
-    "excerpt": "With SHIONE, BEYOND Developments continues to shape SIORA as one of Dubai's most considered waterfront communities"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEYOND%20Developments%20Procurement%20Manager"
    }
   },
   {
@@ -2399,6 +2703,7 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
+   "also": 2,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
     "excerpt": "Opening on November 23, the 61-suite property will feature a spa and longevity clinic, private residences and ROKA restaurant"
@@ -2407,8 +2712,7 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
     "website": "https://www.sixsenses.com"
-   },
-   "also": 2
+   }
   },
   {
    "id": "b8c5448cb68a",
@@ -2417,7 +2721,7 @@
    "source": "Zawya",
    "feed": "GN via Zawya: contracts",
    "summary": "",
-   "published": "2026-11-05T12:43:00Z",
+   "published": "2026-11-05T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
    "score": "medium",
@@ -2573,6 +2877,37 @@
    }
   },
   {
+   "id": "d20708085cd4",
+   "title": "55 incredible hotels opening soon in the UAE",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01QUthTkgxeGdKUWNXZGhWdHhvdC1HbEhzZm5TSHZtS05UNHhCQ1B3VGR0Q3dYVU1BVFFab3MxM19TWUFPQUE5WHZwWEtucGtER192bW91aEt4WmtNZnNhVDUyYXZpUkhV?oc=5",
+   "source": "What's On",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-11-04T08:00:00Z",
+   "first_seen": "2026-11-24T07:49:29Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
+   "preview": {
+    "excerpt": "There’s an exciting line-up of new properties set to open in the UAE in the coming years. Among them are a seriously wow-worthy array of luxury hotels, complete with a range of exciting dining ...",
+    "url": "https://www.msn.com/en-ae/lifestyle/other/55-incredible-hotels-opening-soon-in-the-uae/ar-AA1WSaC6"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
+  {
    "id": "45cbf8651f36",
    "title": "Oman’s MDO awards $600 million Mazoon copper contract",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmRW44ZjZqcDZmQmNpYjJPd3h5bzJXWGE0SXpZMkZ5bUljWVJ2ZFFHaGhRdm9XRGd5NHQ5dWVMLU5jb1V6ekVFNEhYaV82ZWpIUzZTcW5fOEx4SVdyVUpyb2I0VG1Ecm8yYXI2aXRnRTRZazZEdm9SWHFLSDdibjA?oc=5",
@@ -2635,37 +2970,6 @@
    }
   },
   {
-   "id": "d20708085cd4",
-   "title": "55 incredible hotels opening soon in the UAE",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01QUthTkgxeGdKUWNXZGhWdHhvdC1HbEhzZm5TSHZtS05UNHhCQ1B3VGR0Q3dYVU1BVFFab3MxM19TWUFPQUE5WHZwWEtucGtER192bW91aEt4WmtNZnNhVDUyYXZpUkhV?oc=5",
-   "source": "What's On",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "low",
-   "country": "UAE",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opening"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
-   "preview": {
-    "excerpt": "There’s an exciting line-up of new properties set to open in the UAE in the coming years. Among them are a seriously wow-worthy array of luxury hotels, complete with a range of exciting dining ...",
-    "url": "https://www.msn.com/en-ae/lifestyle/other/55-incredible-hotels-opening-soon-in-the-uae/ar-AA1WSaC6"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
    "id": "88b1854d5847",
    "title": "LPM-Sur-Mer beach venue to open at Dubai’s Jumeirah Beach Hotel in November",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3dRaVRKdEgteWVEY3BKeFFXc0Y0UHJfSk9QNzZyMFBXY0tpaWZSUGZtZ2pBUm16My1TTXJjNFdBX2thczA0X2VTM2hsNXFFc1dBMkdaVkFOS2NDTmt2YU1tMWM3MVIwODR4YkZ0ZlA1VnNjQnJkWFBJa1FHU1VJOXVwZjdnS0pnMl9aSk1uanBSZS14OGNYZ0JucHBjME1Fa3d1QUVISUNqc09VNVdsTmlBcw?oc=5",
@@ -2724,42 +3028,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations / Maintenance Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=CANNON%20Artes%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "a72601d7b11e",
-   "title": "Capella Hotel Group to Open Capella Dubai in 2030",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzhPX0F1WXJ1QS02Y0FqR0VySkYyUFNZdHM4Ymt0aGFNekc4RVhjS2ppSER0dDQtZmhIZkd2U0gwZlBuREZFYzVUc0V5djZiNUZkaFZtQjE2cnVwRENMWmdCZFhYR0l6dEZXSEtreHpLSlRncFhMOWljM095LUU2SFVvVkFybHEtZjRJ?oc=5",
-   "source": "Hotel Online",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-02T08:00:00Z",
-   "first_seen": "2026-11-29T09:51:01Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Capella Hotel Group",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Capella Hotel Group while they are still buying.",
-   "also": 1,
-   "preview": {
-    "url": "https://www.travelweekly.com/Travel-News/Hotel-News/capella-hotel-group-to-open-a-property-in-dubai-in-2030",
-    "image": "https://www.bing.com/th?id=ONUT.IqWb32eSAlApJY7AxD9cJA&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "The 115-room Capella Dubai will debut as part of Dubai Peninsula, a 210-acre complex currently under development along the city's Jumeirah coastline."
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capella%20Hotel%20Group%20Pre-opening%20General%20Manager"
    }
   }
  ]
