@@ -1,8 +1,43 @@
 {
- "generated": "2026-12-02T23:53:10Z",
+ "generated": "2026-12-04T02:50:59Z",
  "count": 87,
- "feeds_checked": 43,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "0cd2d5f4dd01",
+   "title": "Woodside, Petrosen and Ministry of Energy Sign Memorandum of Understanding (MoU) to Advance Sangomar Phase 2 at MSGBC Oil, Gas & Power 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNLV8zTTc3TlR6NzVUUFZ6T05ucVR0VW9yLTRxOTkzc09MZmZiMnoxX3gwdHh2TE9HOEk4aXFId0R6TEotUkdEYTZnaHlneGFJc3U1VlhfRFBPdXpaeEQyejQ1RmdrZ09TWnAyRUhLLWtabXRiX2E1MFY0Y29kWEpBZGJycFQ2Yzc4RzdqOXNOdUZIbmRqSDN1X0FEX3puWkFpLWZpQlVoaVRPV2E1UUZNcHVka3doRkswVWM2ZEN3T3c0bkFiX09Dai12SFNjamxDUW9TRXdmNlF5X1ZkakpFZW9xYXJIZ05ZSXg5b3pKQUNnbW1BOS1wSzNGY2N1LVhTUWJheWFpeVB6N1NnSmNzTUtYNmNiTDZBS3ZfTGtZMkUtWnpST25ZZFpR?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-12-03T11:51:00Z",
+   "first_seen": "2026-12-04T02:50:59Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "phase 2"
+    ]
+   },
+   "compliance": [],
+   "lead": "Energy",
+   "client": "",
+   "why": "New project in the region: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Energy while they are still buying.",
+   "preview": {
+    "url": "https://www.zawya.com/en/press-release/africa-press-releases/woodside-petrosen-and-ministry-of-energy-sign-memorandum-of-understanding-mou-to-advance-sangomar-phase-2-at-msgbc-oil-gas-power-2026-2749734",
+    "image": "https://www.africa-newsroom.com/files/large/850ee4e6e239e23",
+    "excerpt": "Woodside Energy, Senegal’s national oil company Petrosen and the Ministry of Energy and Petroleum have signed an MoU to advance Phase 2 of the Sangomar oil field development. The agreement was ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Energy%20Procurement%20Manager"
+   }
+  },
   {
    "id": "353ff4e9c4d5",
    "title": "East Pipes Secures Multiple Aramco Contracts Worth INR 1,140 Crore",
@@ -175,8 +210,7 @@
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
    },
-   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah",
-   "also": 1
+   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah"
   },
   {
    "id": "a9279a61449a",
@@ -234,8 +268,8 @@
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "also": 1,
    "preview": {
-    "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
-    "excerpt": "The project is scheduled to take 36 months"
+    "excerpt": "The project is scheduled to take 36 months",
+    "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
@@ -300,6 +334,7 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 3,
    "preview": {
     "excerpt": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ...",
     "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom"
@@ -313,8 +348,7 @@
     "email": "organismodivigilanza@saipem.com",
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
-   },
-   "also": 1
+   }
   },
   {
    "id": "8400afa4dc07",
@@ -364,6 +398,7 @@
    "source": "ZAWYA",
    "feed": "Bing: Zawya: contracts",
    "summary": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline ...",
+   "image": "https://www.bing.com/th?id=ONUT.hyC8_J4oSBuvgVMm8QldhQ&w=640&h=360&c=7&rs=1&pid=News",
    "published": "2026-11-30T20:42:00Z",
    "first_seen": "2026-12-01T18:37:49Z",
    "section": "awards",
@@ -380,6 +415,7 @@
    "lead": "",
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
+   "also": 1,
    "preview": {
     "excerpt": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline…",
     "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
@@ -564,7 +600,7 @@
    "title": "Dubai awards $21.8bln in airport contracts as UAE aviation expands",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWJmYm5hZE01MHEzOUlScGNfM3lpdjZqMlZSVWxOTUU1RS01dFR5Q2Q5anM0SmxVQkg1N2NvZEFqRTE5QkJOcVVnREZPT2FuV0pndmF2aXR1UjRTUk80WkpJR3dVMzhFNVd1YWcyLV8zTkZURnZqTVo4N3Y5UmRWNWp1djZUY2sybXJkTXdiUnNkaW5NNnZjUW81TlRHRXZibGpUY3FITGVHdHJDUUJpRUpDYlZoRGI5TEE4dg?oc=5",
    "source": "Zawya",
-   "feed": "GN: Metro, rail, airport contracts",
+   "feed": "GN via Zawya: contracts",
    "summary": "",
    "published": "2026-11-30T03:35:37Z",
    "first_seen": "2026-11-30T11:02:33Z",
@@ -606,30 +642,31 @@
    "score": "medium",
    "country": "Saudi Arabia",
    "sectors": [
+    "hospitality",
     "construction"
    ],
    "matched": {
     "product": [],
     "trigger": [
-     "contract win"
+     "contract awarded"
     ]
    },
    "compliance": [],
    "lead": "RTCC",
    "client": "",
-   "why": "RTCC just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "why": "RTCC just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
    "image": "https://www.bing.com/th?id=ONUT.wJzjsWRmc7A8gC55FVX1iA&w=640&h=360&c=7&rs=1&pid=News",
    "direct_url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
-   "also": 1,
    "preview": {
     "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
     "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
     "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Procurement%20Manager"
-   }
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Pre-opening%20General%20Manager"
+   },
+   "also": 1
   },
   {
    "id": "2b4811f37af2",
@@ -666,7 +703,8 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Italian%20Procurement%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "dfed0c518b2c",
@@ -768,7 +806,7 @@
    "source": "ZAWYA",
    "feed": "Bing: Zawya: contracts",
    "summary": "DUBAI - Nakheel, a member of Dubai Holding Real Estate, has awarded Ginco General Contracting LLC a main construction contract worth over AED 1.4 billion to deliver 176 villas across four fronds of ...",
-   "image": "https://www.bing.com/th?id=ONUT.vu6ihHgQ6Oe4zGuNgPOO1A&w=640&h=360&c=7&rs=1&pid=News",
+   "image": "https://www.bing.com/th?id=ONUT.COFVlJS4kNwTYS7E7u93RA&w=640&h=360&c=7&rs=1&pid=News",
    "published": "2026-11-26T20:22:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
@@ -787,7 +825,7 @@
    "lead": "Ginco",
    "client": "Nakheel",
    "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 5,
+   "also": 2,
    "preview": {
     "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
     "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
@@ -843,7 +881,7 @@
    "source": "Khaleej Times",
    "feed": "Bing: Hospital projects",
    "summary": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing ...",
-   "image": "https://www.bing.com/th?id=ONUT.KIVKScU3r4vqb6DVOxFeRA&w=640&h=360&c=7&rs=1&pid=News",
+   "image": "https://www.bing.com/th?id=ONUT.ReGbBK0FXp96FE2aUHElzw&w=640&h=360&c=7&rs=1&pid=News",
    "published": "2026-11-26T05:22:00Z",
    "first_seen": "2026-11-27T10:30:59Z",
    "section": "awards",
@@ -943,7 +981,8 @@
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Operations%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "f6f6ed689d19",
@@ -1108,7 +1147,6 @@
    "lead": "BEYOND Developments",
    "client": "",
    "why": "New project in the region: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach BEYOND Developments while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/projects-tenders/beyond-developments-announces-aed-80bn-yardlands-masterplan",
     "excerpt": "BEYOND Developments unveils YARDLANDS, its largest masterplan to date, set to welcome an estimated 300,000 residents and visitors annually"
@@ -1143,7 +1181,6 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
     "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
@@ -1235,7 +1272,7 @@
     "email_source": "https://www.gasarabian.com/",
     "contact_page": "https://www.gasarabian.com/contact-us.html"
    },
-   "also": 1
+   "also": 3
   },
   {
    "id": "7c6ee651e477",
@@ -1312,7 +1349,7 @@
    "source": "Hotel & Catering",
    "feed": "GN: Hotel openings UAE",
    "summary": "",
-   "published": "2026-11-20T08:26:01Z",
+   "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
    "score": "medium",
@@ -1470,7 +1507,6 @@
    "lead": "C-Quest",
    "client": "",
    "why": "C-Quest just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/people/appointments/c-quest-appointed-cost-consultant-for-gulf-coast-developments-new-destination-in-khafji-governorate",
     "excerpt": "C-Quest joins PIF-backed Khafji project as Phase 1 starts, with 2030 completion targeted for the first of three phases"
@@ -1549,7 +1585,6 @@
    "lead": "Global Partners",
    "client": "",
    "why": "Global Partners just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "Dutch Foundation & Concrete Processing appointed to deliver enabling works across the entire AED 3 billion master-planned community in DHCC Phase 2",
     "image": "https://media.zawya.com/prod/images/gm_preview/adcb41535d82-mirage-dcg-003-masterplan-aerial-copyright-plomp-large.jpeg",
@@ -1735,6 +1770,35 @@
     "email": "businessinquiry.anz@aecom.com",
     "email_source": "https://aecom.com/contact-us/",
     "contact_page": "https://aecom.com/contact-us/"
+   }
+  },
+  {
+   "id": "706cd586509c",
+   "title": "Rivals challenge €24m EU security contract in Somalia: report",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTJpTnlPZmlEYTZqNDViXzJab1hjVGdxZUFVOWlENDRHSnpIOEExbUE0aWl4a2ZVX25aZnQyWnlRd21BYW1JdmNXRU9iTVNTbU9uSVUyRlJJTzRJZkczRkFJMlpXc1hacXBQVVJaNldnZjhUVS14NmxpeDhERXdNTDRUOExnU3BXeVgybERwdC15cVdQY3U1a2hkWW5BMUd3LXMxRnZNRHA0QQ?oc=5",
+   "source": "Somalia Today",
+   "feed": "GN: Security services contracts",
+   "summary": "",
+   "published": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-04T02:50:59Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "security"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "security contract"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in the region: guards need radios and body cameras on day one. Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Operations Manager or Procurement Manager"
    }
   },
   {
@@ -2192,7 +2256,7 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
     "website": "http://www.mcgillismusic.com"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "627c61e4f3f4",
@@ -2703,7 +2767,6 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "also": 2,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
     "excerpt": "Opening on November 23, the 61-suite property will feature a spa and longevity clinic, private residences and ROKA restaurant"
@@ -2712,7 +2775,8 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
     "website": "https://www.sixsenses.com"
-   }
+   },
+   "also": 2
   },
   {
    "id": "b8c5448cb68a",
@@ -2967,67 +3031,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Truckoman%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "88b1854d5847",
-   "title": "LPM-Sur-Mer beach venue to open at Dubai’s Jumeirah Beach Hotel in November",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3dRaVRKdEgteWVEY3BKeFFXc0Y0UHJfSk9QNzZyMFBXY0tpaWZSUGZtZ2pBUm16My1TTXJjNFdBX2thczA0X2VTM2hsNXFFc1dBMkdaVkFOS2NDTmt2YU1tMWM3MVIwODR4YkZ0ZlA1VnNjQnJkWFBJa1FHU1VJOXVwZjdnS0pnMl9aSk1uanBSZS14OGNYZ0JucHBjME1Fa3d1QUVISUNqc09VNVdsTmlBcw?oc=5",
-   "source": "Caterer Middle East",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-03T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality",
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "LPM-Sur-Mer",
-   "client": "Jumeirah",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach LPM-Sur-Mer while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=LPM-Sur-Mer%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "193986024af1",
-   "title": "CANNON Artes Wins Water Treatment Contract for 3GW Shuqaiq Power Plant in Saudi Arabia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWw1c2dmWndRXzNqMjhwY19jTmg5T3RXRUJUamdKT0JsMVRrU0RwSmNkM1hZVlRxUkVSMk9sMGRZY1VTSWUxY0xSNnV1VFVUdjh6ZnBrdnYtUGNhd3AyTWk2cER6MmhVamN6cENxY2tkRVdLUkZYVWowOWl4MUhveXBEV2xNN2paR04zNElmZ3poT0RBRm5iQnFWODBROGVhWlNyOXZSYWlSS0pPVkRmQUtHTklxeTR3?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Utilities projects",
-   "summary": "",
-   "published": "2026-11-03T08:00:00Z",
-   "first_seen": "2026-11-30T11:02:33Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "utilities"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "CANNON Artes",
-   "client": "",
-   "why": "CANNON Artes just won work in Saudi Arabia: field crews and plants need radio coverage and wireless backhaul. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations / Maintenance Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=CANNON%20Artes%20Procurement%20Manager"
    }
   }
  ]
