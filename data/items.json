@@ -1,8 +1,150 @@
 {
- "generated": "2026-12-04T02:50:59Z",
- "count": 87,
- "feeds_checked": 42,
+ "generated": "2026-12-05T10:11:37Z",
+ "count": 85,
+ "feeds_checked": 41,
  "items": [
+  {
+   "id": "579ead2e5132",
+   "title": "MYSTIC MIST – HOUSE OF RITUALS OPENS IN DOWNTOWN DUBAI, BRINGING A NEW RHYTHM TO THE CITY’S DINING SCENE",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS25iZDF1OU1xM2VxU2hUbTRBZGlGejJreHZWN0N5RDZiM2F4dm5oZkRveS1nMDlSbW5reDBKWXFka1hKVktBdlAzQ2dUbnNETmZDQ2NiNFNhWUZQeGtYU0p4NUxmMnU0cW9LLUEwYnJqcFpfT04tRlcydzNEamJJNFhQcllBN0JOcHo4NkwwM25aa05MY1llWGtJV0hxV2hnQUJrZGxkRk9yejc0ajJ3eENBUjJxcjYxOTF3Mjg4Z1VETmREVjFzb2hNbm4wLTg?oc=5",
+   "source": "Hotel & Catering",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-04T15:43:11Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "MYSTIC MIST – HOUSE OF RITUALS",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "preview": {
+    "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene",
+    "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
+    "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "be3c33cda6a6",
+   "title": "UAE Business: Nedaa to showcase evolution of mission-critical communications at GITEX Global",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PNUs3ZHlxam16YUdOYkFZcVdodUdVQ1MyNmpNaFdBRTJiWUVIbEIzTnBSTGlJUEYxMFFOS3pyby1XM21WNzA4cC1zQ3FtTlk5c2ZB?oc=5",
+   "source": "Gulf Daily News (Bahrain)",
+   "feed": "GN: Radio communication system",
+   "summary": "",
+   "published": "2026-12-04T11:35:31Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [
+     "critical communications",
+     "mission-critical communications"
+    ],
+    "trigger": []
+   },
+   "compliance": [],
+   "lead": "GITEX Global",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach GITEX Global while they are still buying.",
+   "preview": {
+    "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
+    "image": "https://www.gdnonline.com/gdnimages/20261204\\TA_20261204143218.jpg",
+    "excerpt": "rofessional Communication Corporation – Nedaa, the sole and exclusive security"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=GITEX%20Global%20Procurement%20Manager",
+    "website": "https://www.gitex.com/",
+    "guessed": true,
+    "contact_page": "https://mktg.gitex.com/2026-press-enquiry"
+   }
+  },
+  {
+   "id": "a08cb24bf560",
+   "title": "Major Boost in UAE EPC Activity Driven by ADNOC Offshore Awards",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVdicmxsUTFWaWZYR3lKVXdfTkJqNUhDTV9lbV9YVXFaSWdEZ1BIVWdVNENrelZTeHNEMTlZbWFidmZxSFFrOFpfck8xckdkZUJqaXlONDlCNjhmOU1laHVBTnp1ZzNBRUl4YU5DeEhQd3V6bHpENnBCSGhQV2xPUzlpOThwZTJaTEZ5WS14ODNfeS1kOVZr?oc=5",
+   "source": "UPPERNEWS",
+   "feed": "GN: UAE oil & gas contracts",
+   "summary": "",
+   "published": "2026-12-04T04:19:15Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "oil & gas",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "EPC"
+    ]
+   },
+   "compliance": [],
+   "lead": "UAE EPC Activity Driven by ADNOC Offshore",
+   "client": "",
+   "why": "UAE EPC Activity Driven by ADNOC Offshore just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/",
+    "image": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UAE%20EPC%20Activity%20Driven%20by%20ADNOC%20Offshore%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "4703bfaf1aa1",
+   "title": "VinFuture 2026 Honors Four Groundbreaking Scientific Achievements for Humanity’s Prosperous Future",
+   "link": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "The 2026 VinFuture Special Prize for Innovators with Outstanding Achievements in Emerging Fields was awarded to Prof. Jeffrey I. Gordon for revealing the key role of the human gut microbiome in health ...",
+   "image": "https://www.bing.com/th?id=ONUT.QkuVS2m3Gk5qO63eM7jHAg&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-04T00:31:00Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "groundbreaking"
+    ]
+   },
+   "compliance": [],
+   "lead": "Humanity",
+   "client": "",
+   "why": "New project in the region: a new site will need communications. Reach Humanity while they are still buying.",
+   "preview": {
+    "url": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414",
+    "image": "https://images.media-outreach.com/release.php/Thumb/1600x1067/849375/849375-WID06302-jpg-1600x1067.jpeg",
+    "excerpt": "The 2026 VinFuture Special Prize for Innovators with Outstanding Achievements in Emerging Fields was awarded to Prof. Jeffrey I. Gordon for revealing the key role of the human gut microbiome in…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Humanity%20Procurement%20Manager"
+   }
+  },
   {
    "id": "0cd2d5f4dd01",
    "title": "Woodside, Petrosen and Ministry of Energy Sign Memorandum of Understanding (MoU) to Advance Sangomar Phase 2 at MSGBC Oil, Gas & Power 2026",
@@ -29,9 +171,9 @@
    "client": "",
    "why": "New project in the region: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Energy while they are still buying.",
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/africa-press-releases/woodside-petrosen-and-ministry-of-energy-sign-memorandum-of-understanding-mou-to-advance-sangomar-phase-2-at-msgbc-oil-gas-power-2026-2749734",
+    "excerpt": "Woodside Energy, Senegal’s national oil company Petrosen and the Ministry of Energy and Petroleum have signed an MoU to advance Phase 2 of the Sangomar oil field development. The agreement was ...",
     "image": "https://www.africa-newsroom.com/files/large/850ee4e6e239e23",
-    "excerpt": "Woodside Energy, Senegal’s national oil company Petrosen and the Ministry of Energy and Petroleum have signed an MoU to advance Phase 2 of the Sangomar oil field development. The agreement was ..."
+    "url": "https://www.zawya.com/en/press-release/africa-press-releases/woodside-petrosen-and-ministry-of-energy-sign-memorandum-of-understanding-mou-to-advance-sangomar-phase-2-at-msgbc-oil-gas-power-2026-2749734"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
@@ -138,6 +280,44 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Welspun%20Corp%20Associate%20EPIC%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "a0ef6a2bd2da",
+   "title": "Saipem Wins $650 Million Offshore EPCI Contracts from Aramco in Saudi Arabia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDluSmJ5cTZJWm9fMFZKcEk1S3FqcFpqQm9vZ2xvU3JzTWlZS0phQmRnVnBGMVdQSlpUeHEwS3AyY1pLMzJ6M3Z5eTVNR1BUdW4wY2JaOERjZEhaY1Q4MnNnZmExODE4V0tBNEloSVdxM0dyT2QzQkRJN3Z4S3dEVzB6RFN5Z3Z2RUh5dm1ER1V2c01EeUgwNkNOU2dxZ01NbDFKS2tWYmNyeER5azZlMnQ3VXg?oc=5",
+   "source": "https://megaproject.com/",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-02T00:26:59Z",
+   "first_seen": "2026-11-25T10:51:58Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Saipem",
+   "client": "Aramco",
+   "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 3,
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
+    "website": "http://www.saipem.com",
+    "phone": "+966 )13 668 8617",
+    "phone_source": "https://www.saipem.com/en/offices-contacts",
+    "email": "organismodivigilanza@saipem.com",
+    "email_source": "https://www.saipem.com/en/offices-contacts",
+    "contact_page": "https://www.saipem.com/en/offices-contacts"
    }
   },
   {
@@ -266,7 +446,6 @@
    "lead": "",
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "The project is scheduled to take 36 months",
     "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
@@ -307,47 +486,6 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "94651d19ddf8",
-   "title": "Saipem secures 650 million USD in offshore contracts with Aramco in the Kingdom of Saudi Arabia",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFpzMzRXU0QxOTNuMW9YVHBTYUZkNl9MZmphZkQydElzNUNfMjdESkRhUm01N21wbHJOMVQ2WUtOZ2k4SGpqSVVXN3NfV1hkTVNhRU9JLVhNdWlZeG5HaUh4Z2VkZXVpTUY1b3V1THV0alNQcGtVX3hnMl9UMkNaLTAtNmhzeTJVcHJTLXAxYVA5a3NlMHVfd0Zpck5EMWViejhQbE9IVlM2QnBwOFJ1UnM2X0NaTjNQZ01tYWJvTTd4QWV6MTlnR0xCdVpka1VLYVAzNw?oc=5",
-   "source": "Cyprus Shipping News",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-12-01T03:32:47Z",
-   "first_seen": "2026-11-25T10:51:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Saipem",
-   "client": "Aramco",
-   "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 3,
-   "preview": {
-    "excerpt": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ...",
-    "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
-    "website": "http://www.saipem.com",
-    "phone": "+966 )13 668 8617",
-    "phone_source": "https://www.saipem.com/en/offices-contacts",
-    "email": "organismodivigilanza@saipem.com",
-    "email_source": "https://www.saipem.com/en/offices-contacts",
-    "contact_page": "https://www.saipem.com/en/offices-contacts"
    }
   },
   {
@@ -415,7 +553,6 @@
    "lead": "",
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
-   "also": 1,
    "preview": {
     "excerpt": "Emirates is undertaking a retrofit programme representing a planned investment of more than US$7 billion, bringing its latest cabin products to more customers across its global network. The airline…",
     "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
@@ -695,6 +832,7 @@
    "lead": "Italian",
    "client": "Aramco",
    "why": "Italian just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "url": "https://www.arabianbusiness.com/business/energy/italian-company-wins-650m-aramco-contract",
     "image": "https://www.bing.com/th?id=ONUT.BRfKE6S0j76bwL5YhanLVQ&w=640&h=360&c=7&rs=1&pid=News",
@@ -703,8 +841,7 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Italian%20Procurement%20Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "dfed0c518b2c",
@@ -825,7 +962,7 @@
    "lead": "Ginco",
    "client": "Nakheel",
    "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 2,
+   "also": 3,
    "preview": {
     "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
     "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
@@ -1058,7 +1195,7 @@
    "id": "64d282ee88f5",
    "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
-   "source": "Power Magazine India",
+   "source": "Powerline Magazine",
    "feed": "GN: Oman contracts awarded",
    "summary": "",
    "published": "2026-11-25T05:28:50Z",
@@ -1352,11 +1489,9 @@
    "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
-   "score": "medium",
+   "score": "low",
    "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
+   "sectors": [],
    "matched": {
     "product": [],
     "trigger": [
@@ -1366,15 +1501,15 @@
    "compliance": [],
    "lead": "ROCAMBOLESCO",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach ROCAMBOLESCO while they are still buying.",
+   "why": "New project in UAE: a new site will need communications. Reach ROCAMBOLESCO while they are still buying.",
    "preview": {
     "excerpt": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/11/Piano-Room-Interiors-5-1-1-1024x678-1.jpg",
     "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Procurement%20Manager"
    }
   },
   {
@@ -1598,7 +1733,8 @@
     "phone_source": "https://www.gppac.net/",
     "email": "info@gppac.net",
     "email_source": "https://www.gppac.net/"
-   }
+   },
+   "also": 1
   },
   {
    "id": "9744a416a7e7",
@@ -1722,7 +1858,6 @@
    "lead": "Capella",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Capella while they are still buying.",
-   "also": 1,
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capella%20Pre-opening%20General%20Manager",
@@ -1799,6 +1934,42 @@
    "why": "New project in the region: guards need radios and body cameras on day one. Reach the company while they are still buying.",
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager"
+   }
+  },
+  {
+   "id": "318d3010c196",
+   "title": "India awards 2027 US LPG import deal to Saudi Aramco, Chevron, Totsa and Vitol for 2.75 million tonnes",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORFNvUVVJRmpEQlBQdjlNdW85eUNDd3hUN2dGRWROcTQxbHUteEN4eHhBc2o1MTVjdVZEYVhidWJESktoajVIaldCQjVTcVFfWTRZa3dwVm0zVlp0S25PNDMwbkJ2WS1nTlJfSkEzZEVlR3FlWHl4Wkd0Ml93aEljYmNYUGhNRGVfNlNGNUtYWWwzMW85WUJZYk40WHU0MjdKM1h5dnBDSi0zOFBfS2F5WXdtOThGdkp2UVcwZE0xcjdONTBtVE1RbXZwYmhlelN6ZG5PbFFyLTFUQXlxXzUtMHNKUVJaOEtvalhlQUwzQ1FCbk9HSEF6VXp5Mm5tU3AzQVlRYkx1QzFrUdIBjwJBVV95cUxPM253MmJ4Vzg1T0EzcTdlTmltZEZCSGI5YWhIaUlVYUFmZmRiSVdJb1ZJR3k3MFNiQ2xsa3JFYm5OT1Z5NHI2UkNlV1ZMWlNwbExSS0k2NnJyUjN4d2xHNUNuS1JpTlM3d0dKUzdma3lfQy1RdFlsdEFTODEwdmRpSzZsbWZJZ3FIRkdFdUQ3Smt6azBsSDdnWlBBbl9UT2t6eERBQzQ1NEh4TXpKWkVCejdGUGk3OUpDZjF1WmNULXAyZ0Y1QWpQUFpJRUhyN2JKTlZUU3lBcllxYVJjam53Q3kxMzNUTm5zOUJiZ2kxMnhFQ1RuQXlFeHpLLTA2cHlWMExVNkNyYnpnOWxCOC1Z?oc=5",
+   "source": "The Economic Times",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Aramco",
+   "client": "India",
+   "why": "Aramco just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes/articleshow/135925435.cms",
+    "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-160488,resizemode-75,msid-135925435/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes.jpg",
+    "excerpt": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Procurement%20Manager",
+    "website": "https://www.aramco.com//"
    }
   },
   {
@@ -2248,15 +2419,12 @@
     ]
    },
    "compliance": [],
-   "lead": "MDO",
+   "lead": "",
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
-    "website": "http://www.mcgillismusic.com"
-   },
-   "also": 1
+    "ask_for": "Procurement Manager or Project Manager"
+   }
   },
   {
    "id": "627c61e4f3f4",
@@ -2596,41 +2764,6 @@
    "also": 1
   },
   {
-   "id": "f87e82d2c5f6",
-   "title": "Lulu opens 127th UAE hypermarket at Moopans Mall, expands global projects in US and India",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJLWE5HdnU4Zk5sNUVQTnctcHM0RnpXYlFoQVJvWDM2UzVxTHR1VklnZ2QzbkQ3dVJqQzBGQ3A1elAwUmJ4Ml9od0c3NXJYZEl3a2dfZWhyV1lWVGVudmlTS0V6X043ejZxZWxubTVHaW1fLTUydE94blZtRUFXck1jQ0JBd0FheThrTWRkUENveFFQRGN1aF81TWlQa3o3NEdhZndzMEtuM2daVzdiallLajhnc2RncTFwc0I4QkpuUkVUYk5pVTR0VdIB3gFBVV95cUxNUGlIalVQUWltcklhRl9OUk1aQmpVYndXV193bVBsVkc0MzNoQXJpd1ViQ2dsbDhHWVgxYk4wQXBSWmIydXpOckVFM0Y5ejVnUklpUXZtSzJNSVlkVWJCcEc0WGp6amcyVXRtYXdFUkVKX080RGZRSS14RWNWakJZaHpYckp4UjhhNkRLTW5PVGNZQ0V4MDdkRER4OUtpank1YnlSV3RrWHVWYTg4UHhPTlhDSHlKZ3VOdG9zazBhVGN5VVZaaHB0WHk0WUNjbE9IY1FrM1ZJUmU2LWVNWGc?oc=5",
-   "source": "Gulf News",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-11-09T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "retail"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Lulu",
-   "client": "",
-   "why": "New project in UAE: mall security, facilities and car-park teams use radios and bodycams. Reach Lulu while they are still buying.",
-   "preview": {
-    "excerpt": "Lulu opens its 127th UAE hypermarket at Moopans Mall, Dubai, expanding its global footprint with new projects in the US and India.",
-    "image": "https://media.assettype.com/gulfnews%2F2026-11-09%2Ffwtj33sj%2F70408bc2-ed94-4c78-a715-39e9e869baff.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-    "url": "https://gulfnews.com/uae/dubai/lulu-opens-127th-uae-hypermarket-at-moopans-mall-expands-global-projects-in-us-and-india-1.500741559"
-   },
-   "contact": {
-    "ask_for": "Facilities Manager or Security Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lulu%20Facilities%20Manager"
-   }
-  },
-  {
    "id": "17d11c119d39",
    "title": "Egyptian group Madkour wins contract to build 400kV grid station in Oman",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGgydngtMEx3QmdjZGpFZUsyZXg2T0dwdmhPSFBJYWx5N1R4REktbGdEMjU0TEV3ZGRuNjR4aE9nMGpfSmZtdGFabFdWc01ZOS04b3lGWGNuTEhWbnE3dWZmc0tINTFBS3Fsbmo4Wms2dDNpdHBnYVNvaUkwVmFRLWx3OXAzVlV0QlBiTmFZWEIzMF9xM3MzVFFQZDJtUFM2N00zeG9yc3JYNkhYSk5MMzhR?oc=5",
@@ -2669,6 +2802,72 @@
     "email": "info@madkour.com.eg",
     "email_source": "https://www.madkour.com.eg/index.php/contact",
     "contact_page": "https://www.madkour.com.eg/index.php/contact"
+   }
+  },
+  {
+   "id": "f87e82d2c5f6",
+   "title": "Lulu opens 127th UAE hypermarket at Moopans Mall, expands global projects in US and India",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJLWE5HdnU4Zk5sNUVQTnctcHM0RnpXYlFoQVJvWDM2UzVxTHR1VklnZ2QzbkQ3dVJqQzBGQ3A1elAwUmJ4Ml9od0c3NXJYZEl3a2dfZWhyV1lWVGVudmlTS0V6X043ejZxZWxubTVHaW1fLTUydE94blZtRUFXck1jQ0JBd0FheThrTWRkUENveFFQRGN1aF81TWlQa3o3NEdhZndzMEtuM2daVzdiallLajhnc2RncTFwc0I4QkpuUkVUYk5pVTR0VdIB3gFBVV95cUxNUGlIalVQUWltcklhRl9OUk1aQmpVYndXV193bVBsVkc0MzNoQXJpd1ViQ2dsbDhHWVgxYk4wQXBSWmIydXpOckVFM0Y5ejVnUklpUXZtSzJNSVlkVWJCcEc0WGp6amcyVXRtYXdFUkVKX080RGZRSS14RWNWakJZaHpYckp4UjhhNkRLTW5PVGNZQ0V4MDdkRER4OUtpank1YnlSV3RrWHVWYTg4UHhPTlhDSHlKZ3VOdG9zazBhVGN5VVZaaHB0WHk0WUNjbE9IY1FrM1ZJUmU2LWVNWGc?oc=5",
+   "source": "Gulf News",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-11-09T08:00:00Z",
+   "first_seen": "2026-11-24T07:49:29Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "retail"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Lulu",
+   "client": "",
+   "why": "New project in UAE: mall security, facilities and car-park teams use radios and bodycams. Reach Lulu while they are still buying.",
+   "preview": {
+    "excerpt": "Lulu opens its 127th UAE hypermarket at Moopans Mall, Dubai, expanding its global footprint with new projects in the US and India.",
+    "image": "https://media.assettype.com/gulfnews%2F2026-11-09%2Ffwtj33sj%2F70408bc2-ed94-4c78-a715-39e9e869baff.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "url": "https://gulfnews.com/uae/dubai/lulu-opens-127th-uae-hypermarket-at-moopans-mall-expands-global-projects-in-us-and-india-1.500741559"
+   },
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lulu%20Facilities%20Manager"
+   }
+  },
+  {
+   "id": "584e528b5cb3",
+   "title": "$20.4bn Jeddah Central Stadium Project Advances as Saudi World Cup Construction Gains Momentum",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjQwSC1kS0xHcURVQ2ZXMlpNZzNWS3k0VjU0U1M4WXVlWGl5NE1JVzNScWZFelFhRDJMTklZZEFHX1ZCUENnYTJsaWl3V2swUjBweEdXbkE2Qk12WnhpSVNfLTZvSENCSU9uX2Jwdl96czVtUGRtTFctVWpQOVdYRDRCR21vUEdFZ0w3MUFuSXRxVnFfMXluUk1GZDFta3QydEhUNTNCWUJLY2RpTmJuX3VINGljbXc?oc=5",
+   "source": "Construction Review",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-11-07T08:00:00Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction",
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "stadium project"
+    ]
+   },
+   "compliance": [],
+   "lead": "World Cup Construction",
+   "client": "",
+   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach World Cup Construction while they are still buying.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=World%20Cup%20Construction%20Procurement%20Manager"
    }
   },
   {
@@ -2775,262 +2974,6 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
     "website": "https://www.sixsenses.com"
-   },
-   "also": 2
-  },
-  {
-   "id": "b8c5448cb68a",
-   "title": "Dubai's Emaar Development awards nearly $5bln in construction, infrastructure contracts in 9M 2026",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ3dFNFVITGY2WVJwOXdDYXFNUFFNdVptYkdHM1FxMkJkNlBVQW92aXVWSndPZDdWUFNQX3FEUlZiV1JxUVY2M2g5ajZMVk9rUk5jTnJIMHI5SWMzRVVwc3hIam5aaVhvUTNoQ0hhNHc5SXdYcnhZZFB0aDFjN3c0dUNrM1UtaWFPYi1iTXM0OXZfRXU4dnkydnJzU1cxcWF2cjVzUllwd3Z2U0NuWUhIN25UTVFNMEpDc0llWGlVZWdHLTFwY0VaVUYybHp0b21CTEtidmU5aFhWQ0N4eFpCSTZBcUc?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-05T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Emaar Development",
-   "client": "",
-   "why": "Emaar Development just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Development pipeline includes more than 51,000 residential units.",
-    "url": "https://www.zawya.com/en/projects/construction/dubais-emaar-development-awards-nearly-5bln-in-construction-infrastructure-contracts-in-9m-2026-2018062"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Emaar%20Development%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "59995b843700",
-   "title": "Energy Oman opens Category I subscriptions for Sukuk Series 2 Institutional investors can bid until 12 November",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRFJNZ1IxSk1CaTVfdGcyRVc0dmdwTnk2QVpuNnJMR0dfb3pRdGlJUm1DdEdYVENUUkhqZWpaMUpjY3lCMElULWhqNFRYcEltNFh5WnJzT0FWUXdhNGJ4bngxUHZiZloyN0M4OFRVNjl5cEZSU3J1Y29hbXNZV1Z4OVc0LWowX0xwLVotTFlTdGY2bnpJLUFNd3dXX0djUjhDb0dTVkNsbjJIR1RPalFObGxhSTRFVEdndy0ySjhRMEZkYThGeURYLU9yZmVaaXJDZW9ZQ0UtVFVVVTR3d1d6MkRQOTQ?oc=5",
-   "source": "Times of Oman",
-   "feed": "GN: Radio/TETRA tenders Oman",
-   "summary": "",
-   "published": "2026-11-05T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Energy Oman",
-   "client": "",
-   "why": "New project in Oman: a new site will need communications. Reach Energy Oman while they are still buying.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Energy%20Oman%20Procurement%20Manager",
-    "website": "https://energyoman.com/",
-    "guessed": true,
-    "phone": "+968 22574425",
-    "phone_source": "https://energyoman.com/",
-    "email": "sales@energyoman.com",
-    "email_source": "https://energyoman.com/",
-    "contact_page": "https://energyoman.com/index.php/contact/"
-   }
-  },
-  {
-   "id": "76a9bd42ca60",
-   "title": "Xinran Group Leads Delegation to ADIPEC 2026 in Abu Dhabi, Secures Multiple Contracts for Oil and Gas Compressor Projects",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPR3V0eXYwYlJGdmlXR1VXUk9oeVVMMlJfMFpuOWEtUDQyX2JmNDVWVEdmemhnMThLLXNVUkhpVVkxcnhaNEdXQmpFWjdNUDY2aTFPeHd2NmlPZWk3M3Vfa3VxOFVuWnBMa3Fpa0tLT3FEd1U1a3RBS1ZpVXNmeDVmeWF0Y2kxckt6a3k5UDVYLVVTYWpqSVYyeWNjel9lYWx6TXNkX0xfYmNsQ1JfbHkxNnNiMkVUYUw4OWFNMWRRR1FHMU03V05GMXhndHNOdFZ1ZnY5SEFISHp6WHk3akU1Z2xmcGxRdHJVYmp5NGlTWjV4dlN2RllLeXpzRTlhOVdGVlpDWDFUTGZOeGJscGlHdHlFUFdNUWlCWmhr0gGgAkFVX3lxTE0tMkNFR1YyNEY5RjBBNERzbEdoUm9WSTRESlRtNTNkbVY3LVhLLUc4cG5hRkhFYTJsYXBwdVNTSk9KTzVuQ0xvSXUza29qZnp3aVlqT1BVaVlJZ3pFWElIbjNzVUR0bHp2UVoxXy0xMkJKdndOdzE1b19IbHBILTR3VmxDNzR2VDRRVlFNT1g2VGlGeTNHdDZCaUVWaWxlUkxMcTJ5bEVUWm1BWmJMN3dPZ09NNDZzVEUxVlJqbF90bmtmT0RISmwtODZVSndVQ2otdVlFbEZtNjVqZ3lPMkk3dGROMkN0RjgyR0FsX3lkazZVSnMtQ2NpRDdYcFdWRzN6R19HVHVFMmNXakw2UklxaVFQSEU4UWpDN243bW9sSg?oc=5",
-   "source": "The Manila Times",
-   "feed": "GN: UAE oil & gas contracts",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T11:25:41Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Xinran Group",
-   "client": "",
-   "why": "Xinran Group just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "PRN_FinancialWrapper",
-    "url": "https://markets.financialcontent.com/prnews.pressrelease/article/marketersmedia-2026-11-4-xinran-group-leads-delegation-to-adipec-2026-in-abu-dhabi-secures-multiple-contracts-for-oil-and-gas-compressor-projects"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Xinran%20Group%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "7c4e8e325be7",
-   "title": "J1 Hotel Dubai to open in 2027 as Gran Meliá’s UAE debut",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXZueXc0dTJVbTM4MTF5a0hWOXZkVTFSX0NGelNUQlAwZ0hreU5wV013eGlkSnJ5SE1HeU5ra1dra3dyTDJNM3NheDk1bWVPcXRLaThvdnItdXB2S1VLRjJSZHNadG9KN004T21QSE1XT0tGdkhjNXZJU3BSRXpPUlJBeDlVQVpkTzJoUUIyS29SaXF4dkpZ?oc=5",
-   "source": "Travelling for Business",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "J1 Hotel Dubai",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach J1 Hotel Dubai while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=J1%20Hotel%20Dubai%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "75d75e9faabd",
-   "title": "News | Europe, Middle East and Africa hotel deals, developments: Tivoli opens 100-room hotel in Muscat, Oman",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGxENWtxcVZQNmhkRV9uMm40UlMtbWpNRnliMVFKbmphRWpJdE9EMHZyd0ZKakE2RDJsaXpEQVpHLWFUYUdwMzh4WmltdU9GY1lzeWF3cnZ2bnBOZlhiMk1OQ25Hd2NmaGxjcUU3R1FkRlktVFd6alJYNm1ubm5pR001cE16LWdOaDhpSm1QcjQxUlczYlYzRzdpS1BKanhMMXpGVEgxQUVuTi1BeElSTU5obktXSlZxcC1ZaVRqVFp3TWVLcU15WC1ybzRLanh1MGt3NQ?oc=5",
-   "source": "CoStar",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in Oman: hotel ops, security and housekeeping teams run on two-way radios. Reach the company while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
-   }
-  },
-  {
-   "id": "d20708085cd4",
-   "title": "55 incredible hotels opening soon in the UAE",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01QUthTkgxeGdKUWNXZGhWdHhvdC1HbEhzZm5TSHZtS05UNHhCQ1B3VGR0Q3dYVU1BVFFab3MxM19TWUFPQUE5WHZwWEtucGtER192bW91aEt4WmtNZnNhVDUyYXZpUkhV?oc=5",
-   "source": "What's On",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "low",
-   "country": "UAE",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opening"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
-   "preview": {
-    "excerpt": "There’s an exciting line-up of new properties set to open in the UAE in the coming years. Among them are a seriously wow-worthy array of luxury hotels, complete with a range of exciting dining ...",
-    "url": "https://www.msn.com/en-ae/lifestyle/other/55-incredible-hotels-opening-soon-in-the-uae/ar-AA1WSaC6"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "45cbf8651f36",
-   "title": "Oman’s MDO awards $600 million Mazoon copper contract",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmRW44ZjZqcDZmQmNpYjJPd3h5bzJXWGE0SXpZMkZ5bUljWVJ2ZFFHaGhRdm9XRGd5NHQ5dWVMLU5jb1V6ekVFNEhYaV82ZWpIUzZTcW5fOEx4SVdyVUpyb2I0VG1Ecm8yYXI2aXRnRTRZazZEdm9SWHFLSDdibjA?oc=5",
-   "source": "Mining.com.au",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "MDO",
-   "client": "",
-   "why": "MDO just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MDO%20Procurement%20Manager",
-    "website": "http://www.mcgillismusic.com"
-   }
-  },
-  {
-   "id": "39b04acc93fc",
-   "title": "bp Oman awards five-year contract to Truckoman for warehousing and materials management services",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajd0d0VqTE1uMHlyYUtwb0NZSGJtNzZuYXFPN1dyY2VqVUpmRWRqMGx1dGlha2xmOVo1RHBVazVyWjg2SUoxSU56TFVSVnFUT1BXZU44US1ZNjF6Tkx4OUlpdU9sOFZkVldMd1NlSE9YUW5LTWZSYV84Qng3eUptX3hNc2lFbTJZdzYtS2xxZjVlNGl2T0xocGNhQnZFbnRpV3NNdnJYcDBKMFBnTHFwNGdwNHJPZ2FSWkwxSmo5MmpGdURjTVk1Z1N3cEIyVW1D?oc=5",
-   "source": "Times of Oman",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-04T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Truckoman",
-   "client": "",
-   "why": "Truckoman just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "As part of its efforts to support the sustainable development of Oman’s economy, foster local business growth and develop national capabilities, bp Oman has awarded Truckoman a five-year contract for…",
-    "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1793767508-1793767506-ikl8u0bj3knx-700x400.jpg",
-    "url": "https://timesofoman.com/article/178757-bp-oman-awards-five-year-contract-to-truckoman-for-warehousing-and-materials-management-services"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Truckoman%20Procurement%20Manager"
    }
   }
  ]

@@ -100,6 +100,15 @@
   "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-open-saij-mountain-lodge-by-mantis-jebel-jais-2026-end",
   "v": 2
  },
+ "318d3010c196": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies…",
+  "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-160488,resizemode-75,msid-135925435/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes.jpg",
+  "snippet": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies ...",
+  "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes/articleshow/135925435.cms",
+  "v": 2
+ },
  "337c3d1bdc70": {
   "d": 1,
   "tries": 1,
@@ -109,15 +118,6 @@
  "353ff4e9c4d5": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "39b04acc93fc": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/11/1793767508-1793767506-ikl8u0bj3knx-700x400.jpg",
-  "snippet": "As part of its efforts to support the sustainable development of Oman’s economy, foster local business growth and develop national capabilities, bp Oman has awarded Truckoman a five-year contract for ...",
-  "url": "https://timesofoman.com/article/178757-bp-oman-awards-five-year-contract-to-truckoman-for-warehousing-and-materials-management-services",
   "v": 2
  },
  "3eb1d87cce53": {
@@ -132,16 +132,18 @@
   "tries": 2,
   "v": 2
  },
- "45cbf8651f36": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "46d7985584bd": {
   "d": 1,
   "excerpt": "A major unit of Abu Dhabi National Oil Company, ADNOC Gas had awarded Wison Engineering the $3.9 billion EPC contract in August",
   "image": "https://media.zawya.com/prod/images/gm_preview/f3f63b01b182-adnoc-trading-usa.webp",
   "url": "https://www.zawya.com/en/business/wison-breaks-ground-on-key-adnoc-gas-facility-in-abu-dhabi-2277459",
+  "v": 2
+ },
+ "4703bfaf1aa1": {
+  "d": 1,
+  "excerpt": "",
+  "image": "https://images.media-outreach.com/release.php/Thumb/1600x1067/849375/849375-WID06302-jpg-1600x1067.jpeg",
+  "url": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414",
   "v": 2
  },
  "4ac313ad50c1": {
@@ -187,9 +189,24 @@
   "url": "https://www.cntravellerme.com/story/these-are-the-new-uae-hotel-openings-on-our-editors-must-visit-list",
   "v": 2
  },
+ "579ead2e5132": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
+  "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
+  "snippet": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.T_N-ipUkD4nJpYPaV9goAw&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene",
+  "v": 2
+ },
  "57f2886a0432": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "584e528b5cb3": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "58607a525266": {
@@ -199,11 +216,6 @@
   "image": "https://media.assettype.com/gulfnews%2F2025-08-28%2Fzn6s9ub2%2Ftj706or81k919papo.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
   "snippet": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
   "url": "https://gulfnews.com/uae/abu-dhabi/adnoc-signs-lng-deal-with-gujarat-energy-to-supply-4-million-tonnes-over-10-years-1.500738434",
-  "v": 2
- },
- "59995b843700": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "6265677cfde6": {
@@ -257,7 +269,7 @@
  },
  "706cd586509c": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "71fd3ebd32bd": {
@@ -272,25 +284,6 @@
   "v": 2
  },
  "7538e4db45ce": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "75d75e9faabd": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "76a9bd42ca60": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "PRN_FinancialWrapper",
-  "image": "",
-  "snippet": "As a core global hub for oil and gas resources, the Middle East presents a robust demand for high-end equipment—such as centrifugal compressors, axial-flow compressors, and specialized process ...",
-  "url": "https://markets.financialcontent.com/prnews.pressrelease/article/marketersmedia-2026-11-4-xinran-group-leads-delegation-to-adipec-2026-in-abu-dhabi-secures-multiple-contracts-for-oil-and-gas-compressor-projects",
-  "v": 2
- },
- "7c4e8e325be7": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -337,15 +330,6 @@
   "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
   "v": 2
  },
- "94651d19ddf8": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "",
-  "snippet": "Milan (Italy), November 25, 2026 – Saipem has been awarded two offshore contracts in the Kingdom of Saudi Arabia, known as Contract Release Purchase Orders (CRPOs), under its existing Long-Term ...",
-  "url": "https://www.saipem.com/en/media/press-releases/2026-11-25/saipem-secures-650-million-usd-offshore-contracts-aramco-kingdom",
-  "v": 2
- },
  "9744a416a7e7": {
   "b": 1,
   "tries": 2,
@@ -369,6 +353,21 @@
   "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
   "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
   "url": "https://www.zawya.com/en/business/uae-realty-market/nakheel-awards-381mln-palm-jebel-ali-villa-contract-to-ginco-2559544",
+  "v": 2
+ },
+ "a08cb24bf560": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…",
+  "image": "",
+  "snippet": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/",
+  "v": 2
+ },
+ "a0ef6a2bd2da": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "a2f9c5c47b9c": {
@@ -424,15 +423,6 @@
   "tries": 2,
   "v": 2
  },
- "b8c5448cb68a": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Development pipeline includes more than 51,000 residential units.",
-  "image": "",
-  "snippet": "Dubai-listed Emaar Development awarded construction and infrastructure contracts worth a combined 17.8 billion UAE dirhams ($4.85 billion) during the first nine months of 2026, as it accelerated ...",
-  "url": "https://www.zawya.com/en/projects/construction/dubais-emaar-development-awards-nearly-5bln-in-construction-infrastructure-contracts-in-9m-2026-2018062",
-  "v": 2
- },
  "bb882615b6a3": {
   "b": 1,
   "tries": 2,
@@ -445,6 +435,16 @@
   "image": "",
   "snippet": "The destination will feature residential communities, hotels, commercial facilities and tourism attractions inspired by the region’s Khaleeji ...",
   "url": "https://www.zawya.com/en/business/construction/aecom-lands-project-management-contract-for-new-saudi-coastal-development-2385064",
+  "v": 2
+ },
+ "be3c33cda6a6": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "rofessional Communication Corporation – Nedaa, the sole and exclusive security",
+  "image": "https://www.gdnonline.com/gdnimages/20261204\\TA_20261204143218.jpg",
+  "snippet": "Professional Communication Corporation – Nedaa, the sole and exclusive security network provider for the Government of Dubai, has announced its participation in GITEX GLOBAL 2026, taking place from 8 ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.OHuAg0_u448f-JTE3-3DKA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
   "v": 2
  },
  "c53819c701b3": {
@@ -463,15 +463,6 @@
   "d": 1,
   "snippet": "MGM Dubai, a massive island resort based off the coast of Umm Suqeim Beach, will bring together three of the world's biggest hotel brands in one space.",
   "url": "https://www.timeoutdubai.com/news/mgm-dubai-island-project",
-  "v": 2
- },
- "d20708085cd4": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "",
-  "snippet": "There’s an exciting line-up of new properties set to open in the UAE in the coming years. Among them are a seriously wow-worthy array of luxury hotels, complete with a range of exciting dining ...",
-  "url": "https://www.msn.com/en-ae/lifestyle/other/55-incredible-hotels-opening-soon-in-the-uae/ar-AA1WSaC6",
   "v": 2
  },
  "d225ef9c8bbc": {

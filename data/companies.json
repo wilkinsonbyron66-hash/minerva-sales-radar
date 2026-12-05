@@ -67,6 +67,12 @@
   "name": "Arabian Pipes",
   "v": 2
  },
+ "aramco": {
+  "checked": "2026-12-05T10:11:37Z",
+  "name": "Aramco",
+  "v": 2,
+  "website": "https://www.aramco.com//"
+ },
  "armani": {
   "checked": "2026-11-28T09:47:36Z",
   "name": "Armani",
@@ -326,6 +332,14 @@
   "v": 2,
   "website": "https://ginco.ae/"
  },
+ "gitex global": {
+  "checked": "2026-12-05T10:11:37Z",
+  "contact_page": "https://mktg.gitex.com/2026-press-enquiry",
+  "guessed": true,
+  "name": "GITEX Global",
+  "v": 2,
+  "website": "https://www.gitex.com/"
+ },
  "global": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Global",
@@ -356,6 +370,11 @@
  "hoxton": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Hoxton",
+  "v": 2
+ },
+ "humanity": {
+  "checked": "2026-12-05T10:11:37Z",
+  "name": "Humanity",
   "v": 2
  },
  "hyatt": {
@@ -542,6 +561,11 @@
  "muscat municipality": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Muscat Municipality",
+  "v": 2
+ },
+ "mystic mist house of rituals": {
+  "checked": "2026-12-05T10:11:37Z",
+  "name": "MYSTIC MIST – HOUSE OF RITUALS",
   "v": 2
  },
  "nakheel": {
@@ -782,6 +806,11 @@
   "name": "UAE Business: Capella Hotel Group",
   "v": 2
  },
+ "uae epc activity driven by adnoc offshore": {
+  "checked": "2026-12-05T10:11:37Z",
+  "name": "UAE EPC Activity Driven by ADNOC Offshore",
+  "v": 2
+ },
  "un tourism executive council 127th session": {
   "checked": "2026-11-24T10:35:58Z",
   "name": "UN Tourism Executive Council 127th Session",
@@ -816,6 +845,11 @@
   "phone_source": "https://www.wison.com/contact",
   "v": 2,
   "website": "http://www.wison.com"
+ },
+ "world cup construction": {
+  "checked": "2026-12-05T10:11:37Z",
+  "name": "World Cup Construction",
+  "v": 2
  },
  "world police summit": {
   "checked": "2026-11-24T08:44:46Z",
