@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T10:11:37Z",
- "count": 85,
- "feeds_checked": 41,
+ "generated": "2026-12-06T09:52:52Z",
+ "count": 84,
+ "feeds_checked": 42,
  "items": [
   {
    "id": "579ead2e5132",
@@ -29,9 +29,9 @@
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
-    "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene",
+    "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
-    "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer"
+    "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -63,9 +63,9 @@
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach GITEX Global while they are still buying.",
    "preview": {
-    "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
+    "excerpt": "rofessional Communication Corporation – Nedaa, the sole and exclusive security",
     "image": "https://www.gdnonline.com/gdnimages/20261204\\TA_20261204143218.jpg",
-    "excerpt": "rofessional Communication Corporation – Nedaa, the sole and exclusive security"
+    "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
@@ -102,9 +102,9 @@
    "client": "",
    "why": "UAE EPC Activity Driven by ADNOC Offshore just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/",
+    "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…",
     "image": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…"
+    "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
@@ -136,13 +136,49 @@
    "client": "",
    "why": "New project in the region: a new site will need communications. Reach Humanity while they are still buying.",
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414",
+    "excerpt": "The 2026 VinFuture Special Prize for Innovators with Outstanding Achievements in Emerging Fields was awarded to Prof. Jeffrey I. Gordon for revealing the key role of the human gut microbiome in…",
     "image": "https://images.media-outreach.com/release.php/Thumb/1600x1067/849375/849375-WID06302-jpg-1600x1067.jpeg",
-    "excerpt": "The 2026 VinFuture Special Prize for Innovators with Outstanding Achievements in Emerging Fields was awarded to Prof. Jeffrey I. Gordon for revealing the key role of the human gut microbiome in…"
+    "url": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Humanity%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "7c0e76609127",
+   "title": "Diriyah Company Awards $490 Million Construction Contract for Iconic Saudi Arabia Museum of Contemporary Art",
+   "link": "https://www.spa.gov.sa/en/w2571620",
+   "source": "Saudi Press Agency",
+   "feed": "Bing: Saudi giga-project contracts",
+   "summary": "Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to a joint venture between Hassan ...",
+   "image": "https://www.bing.com/th?id=ONUT.tBdA61jx72WtaITWjl08HQ&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-03T16:00:00Z",
+   "first_seen": "2026-12-06T09:52:52Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Diriyah Company",
+   "client": "",
+   "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.spa.gov.sa/en/w2571620",
+    "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
+    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Diriyah%20Company%20Procurement%20Manager"
    }
   },
   {
@@ -295,8 +331,7 @@
    "score": "medium",
    "country": "Saudi Arabia",
    "sectors": [
-    "oil & gas",
-    "construction"
+    "oil & gas"
    ],
    "matched": {
     "product": [],
@@ -308,7 +343,6 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 3,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
@@ -318,7 +352,8 @@
     "email": "organismodivigilanza@saipem.com",
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
+   },
+   "also": 2
   },
   {
    "id": "71fd3ebd32bd",
@@ -563,6 +598,37 @@
    }
   },
   {
+   "id": "1ea59264d555",
+   "title": "Duqm Hospital Opens RO 2 Million Emergency Unit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TR2JwdTIxSkJQYlAyQUN1ckg5cHZFZUVWT3ZXclJEa3pjSnhDYWV2dktmbXgwR29sZmJxWHN4V3dOaFdPS2VNX3ZFSjRfMW1iQ19VZXYweEFsNjFIUXRB?oc=5",
+   "source": "وكالة الأنباء العمانية (العمانية)",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-11-30T19:05:45Z",
+   "first_seen": "2026-12-01T18:37:49Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Duqm Hospital",
+   "client": "",
+   "why": "New project in Oman: hospital security, porters and facilities teams use radios. Reach Duqm Hospital while they are still buying.",
+   "also": 1,
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duqm%20Hospital%20Facilities%20Manager"
+   }
+  },
+  {
    "id": "7538e4db45ce",
    "title": "Saudi World Cup Stadiums: Ministry Opens Contractor Prequalification for $22.7bn Construction Plan",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTJpRnBIRlpDSmViWFk2eTBIeHozV2c0RFVwN1o4cjBJZUY2Q2hJUm5lMUh4QVVxRTlMeXphMlk0NEFmOFotV2p2QzBzVTQ5YWl3Y1J5QmttN0c5aU1DdEVoMWg1dnRVa08zZUJWSWd2WWxiTklpMEo4OG9VeHVZdU9wbDM5ZjV0dTJzRWFhMFQzNDQ1STF1cWhwQV9vbC1vNXR3aU0wdW1YMUJtT2tWWVlFM282WExyTEM5NWpXQXp0REkyTno0Z2pEY0p3Y0U?oc=5",
@@ -597,37 +663,6 @@
     "phone_source": "https://www.wikidata.org/wiki/Q11781499",
     "email": "posta@mvcr.cz",
     "email_source": "https://www.wikidata.org/wiki/Q11781499"
-   }
-  },
-  {
-   "id": "f1e7a901c222",
-   "title": "Duqm hospital opens OMR2 million emergency unit",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXlqRTRTQ2pSdVVJUXdaamgzWnBIY2xGS1VVbmpkMzQ3dUlZdERPYVFxY0Y2Z1dSODZ0a0s1bUZpdkNyV3d2UU5wR1d5eWpoOGg2WGNaZmN3SFJuTGJiR29SV1FDdFZTSFpZemFDNmhiM1pBM2t6dFBjQXRkRTVwbGdNWTZGYW1hQW5qRWV6NA?oc=5",
-   "source": "Times of Oman",
-   "feed": "GN: Hospital projects",
-   "summary": "",
-   "published": "2026-11-30T15:56:00Z",
-   "first_seen": "2026-12-01T18:37:49Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "healthcare"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Duqm",
-   "client": "",
-   "why": "New project in Oman: hospital security, porters and facilities teams use radios. Reach Duqm while they are still buying.",
-   "contact": {
-    "ask_for": "Facilities Manager or Security Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duqm%20Facilities%20Manager",
-    "website": "http://www.omanairports.com/"
    }
   },
   {
@@ -767,6 +802,35 @@
    }
   },
   {
+   "id": "50d3e77b0e84",
+   "title": "How to Get a Hotel License in Oman 2026: Budget, Team and Opening Plan",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1d5ck5kSERaT2hTSHU0VzZ5SnhFUXVKRXpzdVJULWYzeFQ3b2ZHTlpMOEwzbjY4Qnp5SVJtN241SEl1a0RXT1ZGMTJtOXZ5R195VENjR0ZiM3ZjcWZQYlYzOWhUZi1LZlpQSXZSVDd6Y2hnbWp4Vm04bTYtYWt2UmpwaWgxMjVCNjF0ekpBaW9kc2QtRHpaTi1kc0p3THBsT3ItSmJsMEktZw?oc=5",
+   "source": "Global Advisory Experts",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-11-29T00:34:21Z",
+   "first_seen": "2026-12-06T09:52:52Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Oman: hotel ops, security and housekeeping teams run on two-way radios. Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
+   }
+  },
+  {
    "id": "2ed9e5d9a735",
    "title": "RTCC wins Diriyah civic quarter deal",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPakZUZjEwcnJlbE8xbmhjbFJlSy0yWHpZc3FwM1JlYXZoeTkwSTFVREVwUWVnNFFJcFMtb3J6Y280U3lCQmc0UEphaFM2LTV6RDJmOHZiWG1HZzNWcEJzZ0loT0ZOSEFoSU03alpMWHNPbXlWWUlva1U4aDVzVW9LT1RRX25TSVZlY3A0TWJGQ0xFeEpBSDdiR2pfemc0WVQ2b0NYSzNSRGd4R0NMcms3VnJ1S3JQaHpUNFRFaEpLZmNpQ1M1R0E?oc=5",
@@ -802,8 +866,7 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Pre-opening%20General%20Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "2b4811f37af2",
@@ -1962,9 +2025,9 @@
    "client": "India",
    "why": "Aramco just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes/articleshow/135925435.cms",
+    "excerpt": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies…",
     "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-160488,resizemode-75,msid-135925435/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes.jpg",
-    "excerpt": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies…"
+    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes/articleshow/135925435.cms"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
@@ -2868,112 +2931,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=World%20Cup%20Construction%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "5198c16f2260",
-   "title": "Hyatt signs its first Saudi franchise deals for three Riyadh hotels",
-   "link": "https://www.hoteliermiddleeast.com/business/hyatt-signs-its-first-saudi-franchise-deals-for-three-riyadh-hotels",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The deals mark the regional debut of Unscripted by Hyatt and are expected to add 296 rooms and suites to the group’s portfolio",
-   "published": "2026-11-06T09:18:28Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Hyatt",
-   "client": "",
-   "why": "Hyatt just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/business/hyatt-signs-its-first-saudi-franchise-deals-for-three-riyadh-hotels",
-    "excerpt": "The deals mark the regional debut of Unscripted by Hyatt and are expected to add 296 rooms and suites to the group’s portfolio"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hyatt%20Pre-opening%20General%20Manager",
-    "website": "https://www.hyatt.com/"
-   }
-  },
-  {
-   "id": "58607a525266",
-   "title": "ADNOC signs LNG deal with Gujarat Energy to supply 4 million tonnes over 10 years",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWw3bEZUMFNxMWN2X3Vvb3VrZ3lHUm5aU055R2VTc3VQaHNZZ2hUbmVNYjRZQzY2VkdDczBHU0U0UGhxd29KZEJscTJHRWlULV96V1VNbFdaSHA0eW5HWV9KcldtX2lNUGFJNkR5UGhndy00MTBsVlUzMk9JbkQ1a3B5VUlxcnhtUWRDcTY0dmFLQ2V2OFBPSllFZVVDeERzWmFtLUdSaFFZdURIc1U5RTVUbnlFOGRabmNSV3ZhY2JxeWg0ZlBj0gHaAUFVX3lxTE1ybHE2YXJ5ZndFd0RjNEdfSzhzd21CdWJmQWRoMzhZWVU1aFI4ajhqNzJiWVc0OU8wTWR5em1mVDNRVnk5cEF2ZWFHV2lqUjhFdGJOY2pRX3BEaVJKb0gyTG1RZkdReGVnU2tZNi1HTkhobDExN3NPNUdCTk9MMVpWbXh1dzVWZ0ZfTllFUHNudGozSkROclZZM3VPQ2szYUgteXZ0c3Y4bnczckcxaTJHeE9tcDdDRnNfcmdMUVZ4MjVISk5VSmpXSUt2SE1wdURfSGxWcmktYXh3?oc=5",
-   "source": "Gulf News",
-   "feed": "GN: UAE oil & gas contracts",
-   "summary": "",
-   "published": "2026-11-06T08:00:00Z",
-   "first_seen": "2026-11-29T09:51:01Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "ADNOC",
-   "client": "",
-   "why": "ADNOC just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
-    "image": "https://media.assettype.com/gulfnews%2F2025-08-28%2Fzn6s9ub2%2Ftj706or81k919papo.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-    "url": "https://gulfnews.com/uae/abu-dhabi/adnoc-signs-lng-deal-with-gujarat-energy-to-supply-4-million-tonnes-over-10-years-1.500738434"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ADNOC%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "8e514c870cb6",
-   "title": "Six Senses to open first UAE resort on Palm Jumeirah",
-   "link": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "Opening on November 23, the 61-suite property will feature a spa and longevity clinic, private residences and ROKA restaurant",
-   "published": "2026-11-05T13:03:30Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality",
-    "healthcare"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Six Senses",
-   "client": "Jumeirah",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
-    "excerpt": "Opening on November 23, the 61-suite property will feature a spa and longevity clinic, private residences and ROKA restaurant"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
-    "website": "https://www.sixsenses.com"
    }
   }
  ]

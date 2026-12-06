@@ -51,6 +51,11 @@
   "url": "https://tradearabia.com/News/489739/Oman-signs-deals-to-boost-local-energy-manufacturing-supply-chains",
   "v": 2
  },
+ "1ea59264d555": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "1f05f3c4a101": {
   "d": 1,
   "tries": 1,
@@ -164,10 +169,9 @@
   "url": "https://www.hoteliermiddleeast.com/news/longevity-and-wellness-clinic-shookra-opens-at-andaz-dubai-the-palm",
   "v": 2
  },
- "5198c16f2260": {
-  "d": 1,
+ "50d3e77b0e84": {
+  "b": 1,
   "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/business/hyatt-signs-its-first-saudi-franchise-deals-for-three-riyadh-hotels",
   "v": 2
  },
  "567447cc79ff": {
@@ -206,16 +210,7 @@
  },
  "584e528b5cb3": {
   "b": 1,
-  "tries": 1,
-  "v": 2
- },
- "58607a525266": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
-  "image": "https://media.assettype.com/gulfnews%2F2025-08-28%2Fzn6s9ub2%2Ftj706or81k919papo.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-  "snippet": "ADNOC signs a landmark LNG agreement with Gujarat Energy, marking its fifth supply deal in India and reinforcing its global energy reach.",
-  "url": "https://gulfnews.com/uae/abu-dhabi/adnoc-signs-lng-deal-with-gujarat-energy-to-supply-4-million-tonnes-over-10-years-1.500738434",
+  "tries": 2,
   "v": 2
  },
  "6265677cfde6": {
@@ -288,6 +283,13 @@
   "tries": 2,
   "v": 2
  },
+ "7c0e76609127": {
+  "d": 1,
+  "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
+  "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
+  "url": "https://www.spa.gov.sa/en/w2571620",
+  "v": 2
+ },
  "7c6ee651e477": {
   "d": 1,
   "tries": 1,
@@ -322,12 +324,6 @@
   "excerpt": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing",
   "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-26/azestmp9/Imageal-Zahra.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
   "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
-  "v": 2
- },
- "8e514c870cb6": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/news/six-senses-to-open-first-uae-resort-on-palm-jumeirah",
   "v": 2
  },
  "9744a416a7e7": {
@@ -367,7 +363,7 @@
  },
  "a0ef6a2bd2da": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "a2f9c5c47b9c": {
@@ -525,11 +521,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/analysis/saadiyat-records-aed18-69bn-in-sales-ahead-of-guggenheim-abu-dhabi-opening",
-  "v": 2
- },
- "f1e7a901c222": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "f23ccedc70a9": {
