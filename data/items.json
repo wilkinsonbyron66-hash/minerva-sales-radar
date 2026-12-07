@@ -1,8 +1,42 @@
 {
- "generated": "2026-12-06T09:52:52Z",
+ "generated": "2026-12-07T10:58:30Z",
  "count": 84,
- "feeds_checked": 42,
+ "feeds_checked": 44,
  "items": [
+  {
+   "id": "b36eb4fa8b95",
+   "title": "EtihadWE and partners achieve financial close on USD 2.6bln Misfah and Duqm Power Projects in Oman",
+   "link": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "Both projects were awarded by Nama Power and Water Procurement Company (Nama PWP) through a competitive tender and are being developed on a build-own-operate basis under 20-year power purchase ...",
+   "published": "2026-12-06T23:23:00Z",
+   "first_seen": "2026-12-07T10:58:30Z",
+   "section": "tenders",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction",
+    "utilities"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "tender"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "Tender in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Ask who handles communications packages.",
+   "preview": {
+    "url": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117",
+    "excerpt": "Two combined-cycle gas turbine plants will add 2,577 MW of generation capacity to Oman’s electricity network"
+   },
+   "contact": {
+    "ask_for": "Procurement / Tenders department (quote the tender reference)"
+   }
+  },
   {
    "id": "579ead2e5132",
    "title": "MYSTIC MIST – HOUSE OF RITUALS OPENS IN DOWNTOWN DUBAI, BRINGING A NEW RHYTHM TO THE CITY’S DINING SCENE",
@@ -172,9 +206,9 @@
    "client": "",
    "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.spa.gov.sa/en/w2571620",
+    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
     "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
-    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…"
+    "url": "https://www.spa.gov.sa/en/w2571620"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
@@ -425,7 +459,8 @@
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
    },
-   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah"
+   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah",
+   "also": 1
   },
   {
    "id": "a9279a61449a",
@@ -622,7 +657,6 @@
    "lead": "Duqm Hospital",
    "client": "",
    "why": "New project in Oman: hospital security, porters and facilities teams use radios. Reach Duqm Hospital while they are still buying.",
-   "also": 1,
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duqm%20Hospital%20Facilities%20Manager"
@@ -1025,7 +1059,7 @@
    "lead": "Ginco",
    "client": "Nakheel",
    "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 3,
+   "also": 4,
    "preview": {
     "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
     "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
@@ -1360,10 +1394,11 @@
    "id": "a4d4a2cde9c6",
    "title": "The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast",
    "link": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests",
-   "published": "2026-11-24T05:43:32Z",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests. The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast. Amaala, hotel, ...",
+   "image": "https://www.bing.com/th?id=ONUT.mfDp4JEP5mUE64N1EeZRmw&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-11-24T04:43:00Z",
    "first_seen": "2026-11-24T07:45:27Z",
    "section": "awards",
    "score": "medium",
@@ -1381,9 +1416,11 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-    "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
+    "image": "https://www.bing.com/th?id=ONUT.mfDp4JEP5mUE64N1EeZRmw&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests. The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast. Amaala, hotel…"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -1478,11 +1515,10 @@
    "id": "7c6ee651e477",
    "title": "Marriott signs deal for first Fairfield hotel in the UAE",
    "link": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
-   "source": "Hotelier Middle East",
-   "feed": "Bing: Hotelier ME: openings",
-   "summary": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027. Marriott signs deal for first Fairfield hotel in the UAE. Fairfield by Marriott, marriott international.",
-   "image": "https://www.bing.com/th?id=ONUT.60u-6EvsvDwe9PTX0ySfhw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-22T07:37:00Z",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027",
+   "published": "2026-11-22T05:00:00Z",
    "first_seen": "2026-11-24T07:45:27Z",
    "section": "awards",
    "score": "medium",
@@ -1503,8 +1539,7 @@
    "why": "Marriott just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
-    "image": "https://www.bing.com/th?id=ONUT.60u-6EvsvDwe9PTX0ySfhw&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027. Marriott signs deal for first Fairfield hotel in the UAE. Fairfield by Marriott, marriott international."
+    "excerpt": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -1552,9 +1587,11 @@
    "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
-   "score": "low",
+   "score": "medium",
    "country": "UAE",
-   "sectors": [],
+   "sectors": [
+    "hospitality"
+   ],
    "matched": {
     "product": [],
     "trigger": [
@@ -1564,15 +1601,15 @@
    "compliance": [],
    "lead": "ROCAMBOLESCO",
    "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach ROCAMBOLESCO while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach ROCAMBOLESCO while they are still buying.",
    "preview": {
     "excerpt": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/11/Piano-Room-Interiors-5-1-1-1024x678-1.jpg",
     "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Procurement%20Manager"
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -1800,38 +1837,6 @@
    "also": 1
   },
   {
-   "id": "9744a416a7e7",
-   "title": "Pablo Air wins contract again for Oman's royal accession celebration, deploying 1,500 drones",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaEFmSzFEbEVyS0s5S1ZuT0FYTlZIbjNkcTlQMF94ZUJ0eTRtT1cwcXFEdUxidjlIVmtEYnZwaUFWZ01FMDJyYUdvaFJmR3Z2aXlNUg?oc=5",
-   "source": "더글로벌기빙뉴스",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-18T14:21:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "wins contract"
-    ]
-   },
-   "compliance": [],
-   "lead": "Pablo Air",
-   "client": "",
-   "why": "Pablo Air just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pablo%20Air%20Procurement%20Manager",
-    "website": "http://www.pabloair.com/",
-    "email": "pabloair@pabloair.com",
-    "email_source": "https://www.pabloair.com/kr/index.php",
-    "contact_page": "https://www.pabloair.com/kr/contact/inquiry.php"
-   }
-  },
-  {
    "id": "eea3cc1c6de4",
    "title": "Saadiyat records AED18.69bn in sales ahead of Guggenheim Abu Dhabi opening",
    "link": "https://www.constructionweekonline.com/analysis/saadiyat-records-aed18-69bn-in-sales-ahead-of-guggenheim-abu-dhabi-opening",
@@ -1968,6 +1973,38 @@
     "email": "businessinquiry.anz@aecom.com",
     "email_source": "https://aecom.com/contact-us/",
     "contact_page": "https://aecom.com/contact-us/"
+   }
+  },
+  {
+   "id": "9744a416a7e7",
+   "title": "Pablo Air wins contract again for Oman's royal accession celebration, deploying 1,500 drones",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWaEFmSzFEbEVyS0s5S1ZuT0FYTlZIbjNkcTlQMF94ZUJ0eTRtT1cwcXFEdUxidjlIVmtEYnZwaUFWZ01FMDJyYUdvaFJmR3Z2aXlNUg?oc=5",
+   "source": "더글로벌기빙뉴스",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-11-24T07:45:27Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "wins contract"
+    ]
+   },
+   "compliance": [],
+   "lead": "Pablo Air",
+   "client": "",
+   "why": "Pablo Air just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pablo%20Air%20Procurement%20Manager",
+    "website": "http://www.pabloair.com/",
+    "email": "pabloair@pabloair.com",
+    "email_source": "https://www.pabloair.com/kr/index.php",
+    "contact_page": "https://www.pabloair.com/kr/contact/inquiry.php"
    }
   },
   {
@@ -2900,37 +2937,6 @@
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lulu%20Facilities%20Manager"
-   }
-  },
-  {
-   "id": "584e528b5cb3",
-   "title": "$20.4bn Jeddah Central Stadium Project Advances as Saudi World Cup Construction Gains Momentum",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjQwSC1kS0xHcURVQ2ZXMlpNZzNWS3k0VjU0U1M4WXVlWGl5NE1JVzNScWZFelFhRDJMTklZZEFHX1ZCUENnYTJsaWl3V2swUjBweEdXbkE2Qk12WnhpSVNfLTZvSENCSU9uX2Jwdl96czVtUGRtTFctVWpQOVdYRDRCR21vUEdFZ0w3MUFuSXRxVnFfMXluUk1GZDFta3QydEhUNTNCWUJLY2RpTmJuX3VINGljbXc?oc=5",
-   "source": "Construction Review",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-11-07T08:00:00Z",
-   "first_seen": "2026-12-05T10:11:37Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction",
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "stadium project"
-    ]
-   },
-   "compliance": [],
-   "lead": "World Cup Construction",
-   "client": "",
-   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach World Cup Construction while they are still buying.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=World%20Cup%20Construction%20Procurement%20Manager"
    }
   }
  ]

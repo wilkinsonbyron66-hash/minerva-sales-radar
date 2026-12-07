@@ -53,7 +53,7 @@
  },
  "1ea59264d555": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "1f05f3c4a101": {
@@ -171,7 +171,7 @@
  },
  "50d3e77b0e84": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "567447cc79ff": {
@@ -204,11 +204,6 @@
   "v": 2
  },
  "57f2886a0432": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "584e528b5cb3": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -412,6 +407,13 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/projects-tenders/dubai-opens-110-metre-pedestrian-bridge-linking-metro-station-to-coca-cola-arena",
+  "v": 2
+ },
+ "b36eb4fa8b95": {
+  "d": 1,
+  "excerpt": "Two combined-cycle gas turbine plants will add 2,577 MW of generation capacity to Oman’s electricity network",
+  "image": "",
+  "url": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117",
   "v": 2
  },
  "b5d11a2bd1eb": {
