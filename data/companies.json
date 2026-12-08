@@ -35,6 +35,11 @@
   "name": "Al Maktoum International Airport",
   "v": 2
  },
+ "al seeb": {
+  "checked": "2026-12-08T12:49:15Z",
+  "name": "Al Seeb",
+  "v": 2
+ },
  "al shubaily grand mall in al khobar": {
   "checked": "2026-11-24T11:25:41Z",
   "name": "Al Shubaily Grand Mall In Al Khobar",
@@ -203,6 +208,11 @@
   "name": "D.Mind: Dubai Municipality",
   "v": 2
  },
+ "darayya hospital": {
+  "checked": "2026-12-08T12:49:15Z",
+  "name": "Darayya Hospital",
+  "v": 2
+ },
  "david russell": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "David Russell",
@@ -307,6 +317,11 @@
   "v": 2,
   "website": "https://www.etihadrail.ae/"
  },
+ "faena the red sea": {
+  "checked": "2026-12-08T12:49:15Z",
+  "name": "Faena The Red Sea",
+  "v": 2
+ },
  "fujairah international airport": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Fujairah International Airport",
@@ -377,6 +392,12 @@
   "v": 2,
   "website": "https://www.hyatt.com/grand-hyatt/en-US/rsigh-grand-hyatt-the-red-sea"
  },
+ "hilton": {
+  "checked": "2026-12-08T12:49:15Z",
+  "name": "Hilton",
+  "v": 2,
+  "website": "https://www.hilton.com"
+ },
  "hoxton": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Hoxton",
@@ -403,6 +424,15 @@
   "phone_source": "https://www.hytera.com/en/about-hytera/contact-us.html",
   "v": 2,
   "website": "https://www.hytera.com/"
+ },
+ "ihg": {
+  "checked": "2026-12-08T12:49:15Z",
+  "contact_page": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
+  "name": "IHG",
+  "phone": "+44 (0) 1753 972 000",
+  "phone_source": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
+  "v": 2,
+  "website": "https://www.ihgplc.com/en/"
  },
  "italian": {
   "checked": "2026-11-28T09:47:36Z",
@@ -821,10 +851,27 @@
   "name": "UAE EPC Activity Driven by ADNOC Offshore",
   "v": 2
  },
+ "umm al qura university hospital ppp": {
+  "checked": "2026-12-08T12:49:15Z",
+  "name": "Umm Al-Qura University Hospital PPP",
+  "v": 2
+ },
  "un tourism executive council 127th session": {
   "checked": "2026-11-24T10:35:58Z",
   "name": "UN Tourism Executive Council 127th Session",
   "v": 2
+ },
+ "valor hospitality": {
+  "checked": "2026-12-08T12:49:15Z",
+  "contact_page": "https://www.valorhospitality.com/contact",
+  "email": "businessdevelopment@valorhospitality.com",
+  "email_source": "https://www.valorhospitality.com/",
+  "guessed": true,
+  "name": "Valor Hospitality",
+  "phone": "+971 52 923 0820",
+  "phone_source": "https://www.valorhospitality.com/contact",
+  "v": 2,
+  "website": "https://www.valorhospitality.com/"
  },
  "warwick al baha": {
   "checked": "2026-11-24T11:25:41Z",

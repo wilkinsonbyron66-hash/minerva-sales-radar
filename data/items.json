@@ -1,8 +1,178 @@
 {
- "generated": "2026-12-07T10:58:30Z",
- "count": 84,
- "feeds_checked": 44,
+ "generated": "2026-12-08T12:49:15Z",
+ "count": 91,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "e67e89caaedd",
+   "title": "Hilton Opens 210-Room Canopy Hotel in Dubai’s The Greens",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYncwSWdpcXFoT0dXdXZaelFzQUxSbkpaTE1Mc0ZjOHJCTndiYVg3VFZZT0tKV1ZrbkJndTNyckVldWZUSnNXdHpxY0hMRUJYRnZXT2JuMG5JeHE5ZDdYMHh5YTE1YkQxMWx4WmdwdGpWZWlEV3dZNjZhdHRyQVdiNHc3cDdJYThVakhBaTh4SUo0TURyb0l3?oc=5",
+   "source": "CairoScene",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-08T11:07:36Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Hilton",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
+    "website": "https://www.hilton.com"
+   }
+  },
+  {
+   "id": "438d8bb50773",
+   "title": "Al Seeb opens Dubai experience centre for Chedi’s first standalone residences",
+   "link": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool. Al Seeb opens Dubai experience centre for Chedi’s first ...",
+   "image": "https://www.bing.com/th?id=ONUT.lA3TJ5BidbjxdUcoH6iUmQ&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-08T01:42:00Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Al Seeb",
+   "client": "",
+   "why": "New project in UAE: event operations, stewards and security need radio fleets (rental or purchase). Reach Al Seeb while they are still buying.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
+    "image": "https://www.bing.com/th?id=ONUT.lA3TJ5BidbjxdUcoH6iUmQ&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool. Al Seeb opens Dubai experience centre for Chedi’s first ..."
+   },
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Seeb%20Operations%20Manager"
+   }
+  },
+  {
+   "id": "ab2e42f331f9",
+   "title": "Darayya Hospital Opens ER, Full Reopening Expected in 18 to 24 Months - Enab Baladi",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUl2c01sLTdlbVlObG90M3RJUW1YeVlYMlFDcFA3Q1QtRUItNWZWTm45TUxzTG96TGlNN3pUZDF6cUd1dl80V3M3QTFDbFg1YUdOaHRFREJzeVduNEdpU3liaWJVRmxRRnJnOUpraFlxS2l6ZnIzTGVGU2JRdzMzQ3loWDZqMkJYOE52enFteUd1M1hiT09nS09SeFA0S0JQT19TVTI3UVhYazI4Y1dpNTR0eWlVQzBv0gG-AUFVX3lxTE5tXzY2ZUpXcTA5emdZSUl6SlExeENSa2ZSdEdKVTM0d2wxT25FLUY0eENTVjg5X3I0MkVSREFFcGprR0lYYlcyWEJrUmcwZDNDb3k4YVNsdGZQZ2ZiWmpaRV9GNkJYcXBqWkk5bjFOSExZekZSUXBNS04zYlJjNW84dnpLVXNTai1UNVBQT2dTTW5MR1VKT2s1WEZYTERFZmY3aHBtN29IbnRpaXUtT1E0bnVSRVhmT1VDbkNvMEE?oc=5",
+   "source": "Enab Baladi",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-07T21:12:46Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Darayya Hospital",
+   "client": "",
+   "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach Darayya Hospital while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Darayya%20Hospital%20Facilities%20Manager"
+   }
+  },
+  {
+   "id": "940f238c5483",
+   "title": "Valor Hospitality Opens Apartment Collection by Hilton in Downtown Dubai",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbjBfOExzUDY1b3hDN0ZjQlRTeGRJaUNPMTNLanNtbFVYMTQ0b2t0RUhicUswbXFVUFVOT0ppWUVTTDlCQ1lfaUo5elJzQ25BQTNNVHdlc3ZJZjNWcllKTE5n?oc=5",
+   "source": "Hotel News Resource",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-07T17:48:36Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Valor Hospitality",
+   "client": "Hilton",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Valor Hospitality while they are still buying.",
+   "also": 2,
+   "preview": {
+    "url": "https://www.ttnworldwide.com/ArticleTA/490948/valor-hospitality-opens-middle-east%E2%80%99s-first-apartment-collection-by-hilton-in-dubai",
+    "image": "https://www.bing.com/th?id=ONUT.Mub6mLCFaC-9KgsP_YXOdg&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Valor Hospitality Partners has opened the Middle East’s first Apartment Collection by Hilton in Downtown Dubai, marking the hospitality management company's third hotel opening in the region this…"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Valor%20Hospitality%20Pre-opening%20General%20Manager",
+    "website": "https://www.valorhospitality.com/",
+    "guessed": true,
+    "phone": "+971 52 923 0820",
+    "phone_source": "https://www.valorhospitality.com/contact",
+    "email": "businessdevelopment@valorhospitality.com",
+    "email_source": "https://www.valorhospitality.com/",
+    "contact_page": "https://www.valorhospitality.com/contact"
+   }
+  },
+  {
+   "id": "f0b22b98f944",
+   "title": "A private island under violet roofs: Faena The Red Sea resort opens in Saudi Arabia, on the Red Sea",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzBKS1d0eXU3VWEwZXRtRmljVWxpTFczbVctemVQSUMwRzhKaFoySmdMeUtuMUFtTG1jclRfMUdJVk1wQzR4c2lIc2ExdzNWODhDUkRVUE5Dd1V5ZDc1NTFqWlhIV2VTMERiVFpxOXU5M2REcjVkbWh3a0hScks3RHFkbUdXY2tRUlZlSnYwZF9MZ01Q?oc=5",
+   "source": "La Revue des Hôtels",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-12-07T14:07:43Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Faena The Red Sea",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Faena The Red Sea while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Faena%20The%20Red%20Sea%20Pre-opening%20General%20Manager"
+   }
+  },
   {
    "id": "b36eb4fa8b95",
    "title": "EtihadWE and partners achieve financial close on USD 2.6bln Misfah and Duqm Power Projects in Oman",
@@ -30,11 +200,45 @@
    "client": "",
    "why": "Tender in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Ask who handles communications packages.",
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117",
-    "excerpt": "Two combined-cycle gas turbine plants will add 2,577 MW of generation capacity to Oman’s electricity network"
+    "excerpt": "Two combined-cycle gas turbine plants will add 2,577 MW of generation capacity to Oman’s electricity network",
+    "url": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117"
    },
    "contact": {
     "ask_for": "Procurement / Tenders department (quote the tender reference)"
+   }
+  },
+  {
+   "id": "d9a4a0a22eb9",
+   "title": "Saudi Arabia Launches RFQ for Umm Al-Qura University Hospital PPP",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQU9CMTVhUzkwRnlsaVJ3VXNmOFN5UnExRUl0SUxDYm1XcUhoOVN0ZzMwYmM3dVFabGE5QmJSWHBxNndZYW9Bb016bUVfS2xZTU44TG5HS3VneUd5NFhFbkJ4RkJtNWJIMzUtRHpoa3l6WmhhbTlXVVNRZnMxUFJMZGRyekNfYndZNWlXS1ZpcDNpV0E?oc=5",
+   "source": "SaudiGulf Projects",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-06T08:00:00Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "tenders",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "RFQ"
+    ]
+   },
+   "compliance": [],
+   "lead": "Umm Al-Qura University Hospital PPP",
+   "client": "",
+   "why": "Tender in Saudi Arabia: hospital security, porters and facilities teams use radios. Ask who handles communications packages.",
+   "preview": {
+    "url": "https://www.zawya.com/en/projects/construction/saudi-arabia-launches-eoi-for-umm-al-qura-university-hospital-ppp-project-330352",
+    "excerpt": "Project involves completion and operation of a 391-bed university hospital in Makkah under a 30-year concession"
+   },
+   "contact": {
+    "ask_for": "Procurement / Tenders department (quote the tender reference)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Umm%20Al-Qura%20University%20Hospital%20PPP%20Procurement"
    }
   },
   {
@@ -107,7 +311,8 @@
     "website": "https://www.gitex.com/",
     "guessed": true,
     "contact_page": "https://mktg.gitex.com/2026-press-enquiry"
-   }
+   },
+   "also": 1
   },
   {
    "id": "a08cb24bf560",
@@ -248,6 +453,40 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Energy%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "3698bba8ed4a",
+   "title": "IHG Signs 236-Key voco Madinah East Hotel for 2029 Opening",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3Z1TllSLUxJa0VDU0ZCWTN5ZENrbHgxOERUVExMZFRxcHd0QjIzSWRzbC1xRXlya3hOeDVYcmFodG5JSDZETUZ0eUdSRXFQUWZ3UjJ2bWllcG4wN3BRbWVMNUFkWk5yMHZxc29wRjlSd0JkS3dsakpRQzZsclEyQVBrZ0g2RnplUHFaZTFHOWtGazdJN3JB?oc=5",
+   "source": "Hotel Online",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-12-02T22:44:36Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "IHG",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach IHG while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=IHG%20Pre-opening%20General%20Manager",
+    "website": "https://www.ihgplc.com/en/",
+    "phone": "+44 (0) 1753 972 000",
+    "phone_source": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
+    "contact_page": "https://www.ihgplc.com/en/contact-us/regional-headquarters"
    }
   },
   {
@@ -459,8 +698,7 @@
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
    },
-   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah",
-   "also": 1
+   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah"
   },
   {
    "id": "a9279a61449a",
@@ -516,6 +754,7 @@
    "lead": "",
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "excerpt": "The project is scheduled to take 36 months",
     "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
@@ -630,7 +869,8 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "1ea59264d555",
@@ -1059,7 +1299,7 @@
    "lead": "Ginco",
    "client": "Nakheel",
    "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 4,
+   "also": 3,
    "preview": {
     "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
     "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
@@ -1416,7 +1656,6 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
     "image": "https://www.bing.com/th?id=ONUT.mfDp4JEP5mUE64N1EeZRmw&w=640&h=360&c=7&rs=1&pid=News",
