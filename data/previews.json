@@ -35,15 +35,6 @@
   "tries": 2,
   "v": 2
  },
- "17d11c119d39": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "The contract also covers the associated 400kV LILO from the Suwaihat - Duqm Industrial Grid Station line in Al Wusta Governorate",
-  "image": "",
-  "snippet": "The contract also covers the associated 400kV LILO from the Suwaihat - Duqm Industrial Grid Station line in Al Wusta Governorate ...",
-  "url": "https://www.zawya.com/en/business/utilities/egyptian-group-madkour-wins-contract-to-build-400kv-grid-station-in-oman-2127798",
-  "v": 2
- },
  "183cd29b1e70": {
   "d": 1,
   "excerpt": "Oman has signed a series of cooperation programmes with major energy and industrial companies to strengthen local manufacturing, develop national suppliers and increase the use of Omani products in…",
@@ -127,7 +118,7 @@
  },
  "3698bba8ed4a": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "3eb1d87cce53": {
@@ -382,6 +373,11 @@
   "tries": 2,
   "v": 2
  },
+ "a211ffd4e96b": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "a2f9c5c47b9c": {
   "d": 1,
   "tries": 1,
@@ -421,7 +417,7 @@
  },
  "ab2e42f331f9": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "acf50e0584d4": {
@@ -480,6 +476,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/business/insights/the-oppenheim-group-uae-visits-wynn-al-marjan-island-ahead-of-2027-opening",
+  "v": 2
+ },
+ "cb3d2c3a3919": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "cebd276fb36a": {
@@ -548,7 +549,7 @@
   "tries": 2,
   "v": 2
  },
- "e67e89caaedd": {
+ "e34cbcccb940": {
   "b": 1,
   "tries": 1,
   "v": 2
@@ -567,7 +568,7 @@
  },
  "f0b22b98f944": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "f23ccedc70a9": {
@@ -598,15 +599,6 @@
  "f8273b8cbbf2": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "f87e82d2c5f6": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Lulu opens its 127th UAE hypermarket at Moopans Mall, Dubai, expanding its global footprint with new projects in the US and India.",
-  "image": "https://media.assettype.com/gulfnews%2F2026-11-09%2Ffwtj33sj%2F70408bc2-ed94-4c78-a715-39e9e869baff.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-  "snippet": "Lulu opens its 127th UAE hypermarket at Moopans Mall, Dubai, expanding its global footprint with new projects in the US and India.",
-  "url": "https://gulfnews.com/uae/dubai/lulu-opens-127th-uae-hypermarket-at-moopans-mall-expands-global-projects-in-us-and-india-1.500741559",
   "v": 2
  },
  "fca7a8a05ce7": {
