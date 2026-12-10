@@ -1,8 +1,272 @@
 {
- "generated": "2026-12-09T14:16:06Z",
- "count": 91,
- "feeds_checked": 36,
+ "generated": "2026-12-10T16:22:04Z",
+ "count": 96,
+ "feeds_checked": 40,
  "items": [
+  {
+   "id": "38ddd0649eb5",
+   "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
+   "source": "Construction Week Online",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-12-10T13:05:30Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Muscat Downtown",
+   "client": "",
+   "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "266efad97be1",
+   "title": "Radisson to open five-star hotel in Fujairah",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHNzdVNLbDFITmo3WVQ5SWZzQ0RfLXZYWXBZc3A2dk1TWXNKLWU4TTdLMUs1My1qNHhqZVUybDJHT25CVUEtTWw5TFFvNDFjMWlQUkc3TDRMc0R5ZXprOVI2Q01kRF9Qc0VzcVAzZFB5UHlFazI1SFBGUWlMQ0ZWLWE0eERZWUVSRjBrTy1mQnJHYzZu?oc=5",
+   "source": "Hotelier Middle East",
+   "feed": "GN via Hotelier ME: openings",
+   "summary": "",
+   "published": "2026-12-10T09:41:52Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Radisson",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Radisson while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Radisson%20Pre-opening%20General%20Manager",
+    "website": "https://www.radissonhotelgroup.com"
+   }
+  },
+  {
+   "id": "965e8bf8e669",
+   "title": "etisalat BEACH CANTEEN OPENS TOMORROW WITH INTERNATIONAL FOOD DEBUTS, FREE CONCERTS AND 18 DAYS OF BEACHFRONT EXPERIENCES AS PART OF DUBAI SHOPPING FESTIVAL",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ1VLY2piZ1JHQXFTOHF0cnVLRTI1NkRvd2RhRHRUMEdTVnU1eG5MUTRYcXp1Q3hkZmRDY3pRWS1ReFFGWWtDVnhmc3FncDZraWFfeDNVWFM0NTNZRU5RSVNlRlNZem1BdXJKaFFtMmM1bW80RV9IYS1KWUZHU2libXhNdE1qTjZvdVJkMXdwSUFpYnZXZmpoOXVySU9RTVN5enltSm5XVDFUUlVWczNpbThwM25KbjhfQlJmTjhBcGQtc0VuOTJLZTd2RzljQjlVbTJldW9sSmszQlU0QVcxeVRIWWY4RnJtUExkLW1rdjRGejlZSVNTSzRhcmdxLVBjTWRqSDlLT1Q5a2xVeVRXZ1RxN2o2Q1RR?oc=5",
+   "source": "Hotel & Catering",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-10T08:03:23Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality",
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "BEACH CANTEEN",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach BEACH CANTEEN while they are still buying.",
+   "preview": {
+    "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival",
+    "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/etisalat-Beach-Canteen-opens-tomorrow-with-international-food-debuts-1024x576.jpg",
+    "excerpt": "etisalat Beach Canteen, one of Dubai’s signature outdoor dining and social pop-ups, opens tomorrow, 10 December, at Nessnass Beach, Jumeirah."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEACH%20CANTEEN%20Pre-opening%20General%20Manager",
+    "website": "https://www.beachcanteen.ae/",
+    "guessed": true,
+    "email": "info@beachncanteen.ae",
+    "email_source": "https://www.beachcanteen.ae/"
+   }
+  },
+  {
+   "id": "32b3ac0ce91a",
+   "title": "Dubai: Meraas awards AED 510mn contract for 236-home Nourelle project",
+   "link": "https://www.constructionweekonline.com/news/dubai-meraas-awards-aed-510mn-contract-for-236-home-nourelle-project",
+   "source": "Construction Week Online",
+   "feed": "Bing: Construction Week: awards",
+   "summary": "Al Ashram Contracting will deliver 236 apartments across three buildings at Madinat Jumeirah Living by Q4 2028. Dubai: Meraas awards AED 510mn contract for 236-home Nourelle project. Al Ashram ...",
+   "image": "https://www.bing.com/th?id=ONUT.831qdGCfnm-LccFsh0hCeQ&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-10T05:30:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Meraas",
+   "client": "",
+   "why": "Meraas just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "also": 3,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/dubai-meraas-awards-aed-510mn-contract-for-236-home-nourelle-project",
+    "image": "https://www.bing.com/th?id=ONUT.831qdGCfnm-LccFsh0hCeQ&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Al Ashram Contracting will deliver 236 apartments across three buildings at Madinat Jumeirah Living by Q4 2028. Dubai: Meraas awards AED 510mn contract for 236-home Nourelle project. Al Ashram ..."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Meraas%20Pre-opening%20General%20Manager",
+    "website": "https://meraas.com/en",
+    "guessed": true,
+    "phone": "+971 4 871 3735",
+    "phone_source": "https://meraas.com/en/contact-us",
+    "email": "customersupport@meraas.ae",
+    "email_source": "https://meraas.com/en/contact-us",
+    "contact_page": "https://meraas.com/en/contact-us"
+   }
+  },
+  {
+   "id": "dc740c07f5fc",
+   "title": "Dubai real estate: Meraas awards $139mn construction contract to Al Ashram",
+   "link": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram",
+   "source": "Construction Week Online",
+   "feed": "Bing: Construction Week: awards",
+   "summary": "Meraas awards a $139mn contract for Nourelle, a 236-home Dubai project due in Q4 2028, underscoring demand for premium urban housing. Dubai real estate: Meraas awards $139mn construction contract to ...",
+   "image": "https://www.bing.com/th?id=ONUT.WS0jaXmOmkixwe5-ClDy-A&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-10T00:50:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Al Ashram",
+   "client": "Meraas",
+   "why": "Al Ashram just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram",
+    "image": "https://www.bing.com/th?id=ONUT.WS0jaXmOmkixwe5-ClDy-A&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Meraas awards a $139mn contract for Nourelle, a 236-home Dubai project due in Q4 2028, underscoring demand for premium urban housing. Dubai real estate: Meraas awards $139mn construction contract to…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Ashram%20Procurement%20Manager",
+    "website": "https://www.alashram.ae/en/index.php",
+    "guessed": true,
+    "phone": "+971 4 244 2000",
+    "phone_source": "https://www.alashram.ae/en/contact.php",
+    "contact_page": "https://www.alashram.ae/en/contact.php"
+   }
+  },
+  {
+   "id": "2a8d4315f2ab",
+   "title": "Dutco Construction awarded main contract for Dubai Peninsula Development",
+   "link": "https://www.constructionweekonline.com/news/dutco-construction-awarded-main-contract-for-dubai-peninsula-development",
+   "source": "Construction Week Online",
+   "feed": "Bing: Construction Week: awards",
+   "summary": "Dutco Construction will start main works in Q4 2026 on HH’s Dubai Peninsula waterfront scheme, spanning 35,178 sqm of homes, hotel and retail. Dutco Construction awarded main contract for Dubai ...",
+   "image": "https://www.bing.com/th?id=ONUT.-smZQ8ha_7j484Q_EjHk0w&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-10T00:35:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality",
+    "construction",
+    "retail"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Dutco Construction",
+   "client": "",
+   "why": "Dutco Construction just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/dutco-construction-awarded-main-contract-for-dubai-peninsula-development",
+    "image": "https://www.bing.com/th?id=ONUT.-smZQ8ha_7j484Q_EjHk0w&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Dutco Construction will start main works in Q4 2026 on HH’s Dubai Peninsula waterfront scheme, spanning 35,178 sqm of homes, hotel and retail. Dutco Construction awarded main contract for Dubai ..."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dutco%20Construction%20Pre-opening%20General%20Manager",
+    "website": "https://www.dutcoconstruction.com/",
+    "guessed": true,
+    "phone": "+971 4 8801010",
+    "phone_source": "https://www.dutcoconstruction.com/",
+    "contact_page": "https://www.dutcoconstruction.com/contact-us"
+   }
+  },
+  {
+   "id": "b0cb632a0e2e",
+   "title": "Oman signs property deals worth more than $4bln",
+   "link": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "DUBAI - Oman has signed agreements worth 1.64 billion rials ($4.26 billion) for development projects in its capital Muscat and a mountain destination, Oman News Agency reported, as the Gulf state ...",
+   "image": "https://www.bing.com/th?id=ONUT.B_bkUR_riNJoFVc_bEo41Q&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-09T16:54:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581",
+    "image": "https://media.zawya.com/prod/images/gm_preview/d3f6cb8a7828-gettyimages-2264039346.jpg",
+    "excerpt": "Agreements cover 1.266bln rials for Muscat Downtown and 375mln rials for Al Jabal Al Aali"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
   {
    "id": "e34cbcccb940",
    "title": "Ericsson and etisalat UAE Explore 5G Drone Networks for Critical Communications",
@@ -10,7 +274,7 @@
    "source": "TechAfrica News",
    "feed": "GN: Radio communication system",
    "summary": "",
-   "published": "2026-12-09T09:53:09Z",
+   "published": "2026-12-09T11:12:38Z",
    "first_seen": "2026-12-09T14:16:06Z",
    "section": "awards",
    "score": "medium",
@@ -29,6 +293,40 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Critical%20Communications%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "0198ea7a787c",
+   "title": "Sayyid Bilarab launches Muscat Downtown project",
+   "link": "https://www.omanobserver.om/article/1200904/oman/sayyid-bilarab-launches-muscat-downtown-project",
+   "source": "Oman Observer",
+   "feed": "Bing: Oman contracts awarded",
+   "summary": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised ...",
+   "image": "https://www.bing.com/th?id=ONUT.F-NlOhsMe9zlBnkQ4enGLg&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-08T16:01:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "project launch"
+    ]
+   },
+   "compliance": [],
+   "lead": "Sayyid Bilarab",
+   "client": "",
+   "why": "New project in Oman: a new site will need communications. Reach Sayyid Bilarab while they are still buying.",
+   "preview": {
+    "url": "https://www.omanobserver.om/article/1200904/oman/sayyid-bilarab-launches-muscat-downtown-project",
+    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/09/thumbs/600x600/3606703.jpg",
+    "excerpt": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised the..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sayyid%20Bilarab%20Procurement%20Manager"
    }
   },
   {
@@ -54,6 +352,10 @@
    "lead": "COYA",
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach COYA while they are still buying.",
+   "preview": {
+    "url": "https://www.msn.com/en-ae/foodanddrink/other/peruvian-hotspot-coya-to-open-in-ras-al-khaimah/ar-AA2j6tBm",
+    "excerpt": "The rooftop dining destination will join Japanese eatery Sumosan as part of the all-star restaurant line-up at The Unexpected Al Marjan Island Hotel & Residences Ras Al Khaimah’s restaurant scene is…"
+   },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=COYA%20Procurement%20Manager"
@@ -84,7 +386,6 @@
    "lead": "Hilton",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
-   "also": 1,
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
@@ -197,8 +498,7 @@
     "email": "businessdevelopment@valorhospitality.com",
     "email_source": "https://www.valorhospitality.com/",
     "contact_page": "https://www.valorhospitality.com/contact"
-   },
-   "also": 1
+   }
   },
   {
    "id": "f0b22b98f944",
@@ -682,7 +982,8 @@
     "email": "organismodivigilanza@saipem.com",
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
+   },
+   "also": 4
   },
   {
    "id": "71fd3ebd32bd",
@@ -1231,7 +1532,8 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Italian%20Procurement%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "dfed0c518b2c",
@@ -1293,6 +1595,41 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations / Maintenance Manager"
+   }
+  },
+  {
+   "id": "989257e15b8d",
+   "title": "Dubai awards $15.4bln in new contracts for Al Maktoum International Airport",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWhSQXdkTHRld29tLXMzMHVkZU9ZZ1pZbzd3TUpiRzlNOHhaajVpcF8wNHY0VE8zdzhlU1lZeHVlYmQ4UUtYdnhQZXBDUkVUSU9QUmg5Zlg1cXdKWGxIZnhPRWh6NU9HUnVpMnd3b2xham9BemNMMmtwZkc4MG5hTWl6VFZla2VxTW5WaExUampQVkJ1eGJkSnhENmlHQ2hBTE1sQWIyV1NhUVZjc2VjUWJXUUJwZm8?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-11-27T09:09:00Z",
+   "first_seen": "2026-11-26T10:27:26Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "transport"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Al Maktoum International Airport",
+   "client": "",
+   "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
+    "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ..."
+   },
+   "contact": {
+    "ask_for": "Operations Manager or Procurement Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20International%20Airport%20Operations%20Manager"
    }
   },
   {
@@ -1368,36 +1705,6 @@
     "ask_for": "Procurement Manager or Operations / Maintenance Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=KAHRAMAA%20Procurement%20Manager",
     "website": "http://www.kahramaa.com.qa"
-   }
-  },
-  {
-   "id": "f4dc7ce55e78",
-   "title": "Dubai Awards $15.4 Billion of Al Maktoum Airport Contracts",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE94RFFiS0VhNlliV0IycW9PYTY4NVpSM2FZdDZDNklkRDRxVmcta0QzWmFtNGpqWTRRaXotZWg1VXNBSi1tSXkxTXYwVURpU0NoSVJ5YmxGeGMtUVhRWS1tbl9zQ3kzMnF4dElkeHpXNlJKbkx3Y1Y4WEVsa2JEQ3dEQVJ1alN4YmdBbUppWEFBWVlxdVJKdlBaRDc3bWJqeEpYcmV6a0o0d3FNTXZfRVFxT3pCcHpKMzJz?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Metro, rail, airport contracts",
-   "summary": "",
-   "published": "2026-11-26T08:00:00Z",
-   "first_seen": "2026-11-26T10:27:26Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "transport"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Maktoum Airport",
-   "client": "",
-   "why": "Al Maktoum Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Airport%20Operations%20Manager"
    }
   },
   {
@@ -1547,6 +1854,41 @@
    }
   },
   {
+   "id": "64d282ee88f5",
+   "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
+   "source": "Powerline Magazine",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-11-25T10:51:58Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "wins contract"
+    ]
+   },
+   "compliance": [],
+   "lead": "Madkour Projects",
+   "client": "",
+   "why": "Madkour Projects just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "excerpt": "Power Line - News",
+    "image": "https://img-cdn.publive.online/fit-in/1200x675/powerline/media/media_files/2026/09/22/ais-switchyard-substation-2026-09-22-19-51-14.jpg",
+    "url": "https://powerline.net.in/news/omans-madkour-projects-wins-contract-to-build-400-kv-grid-station-at-sadaf-12839438"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Madkour%20Projects%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "1f05f3c4a101",
    "title": "Jumeirah Al Qasr to open Provençal restaurant Villa Marie in December",
    "link": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
@@ -1578,41 +1920,6 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jumeirah%20Al%20Qasr%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "64d282ee88f5",
-   "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
-   "source": "Powerline Magazine",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-25T05:28:50Z",
-   "first_seen": "2026-11-25T10:51:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "wins contract"
-    ]
-   },
-   "compliance": [],
-   "lead": "Madkour Projects",
-   "client": "",
-   "why": "Madkour Projects just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Power Line - News",
-    "image": "https://img-cdn.publive.online/fit-in/1200x675/powerline/media/media_files/2026/09/22/ais-switchyard-substation-2026-09-22-19-51-14.jpg",
-    "url": "https://powerline.net.in/news/omans-madkour-projects-wins-contract-to-build-400-kv-grid-station-at-sadaf-12839438"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Madkour%20Projects%20Procurement%20Manager"
    }
   },
   {
@@ -1800,7 +2107,8 @@
     "email": "sales@gasarabian.com",
     "email_source": "https://www.gasarabian.com/",
     "contact_page": "https://www.gasarabian.com/contact-us.html"
-   }
+   },
+   "also": 3
   },
   {
    "id": "7c6ee651e477",
@@ -2124,7 +2432,8 @@
     "phone_source": "https://www.gppac.net/",
     "email": "info@gppac.net",
     "email_source": "https://www.gppac.net/"
-   }
+   },
+   "also": 1
   },
   {
    "id": "eea3cc1c6de4",
@@ -2193,7 +2502,7 @@
   },
   {
    "id": "d225ef9c8bbc",
-   "title": "Capella Hotel Group to open a property in Dubai in 2030",
+   "title": "Capella to open Dubai hotel",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1dPYlFGYm1saHc1c3I3QzZBLUZTWjJQTzA0eEluRjNRd01heDVVZ012V0lFaFZhV054cDNITlZ4bUVqRE56ZFRxS3VIQklzckhDSURUN2lXWkw0aGJlZ2VfbnpYdk1XT0dQWU9pMzdxVC11cXZFTGRTXzVNdHhBdkZUbUN2Y01oTnNtLXN4SV9mTWxVSWpTbWNvYzE4MGQ2QVN2cGRxeEZFTVE?oc=5",
    "source": "Travel Weekly",
    "feed": "GN: Hotel openings UAE",
@@ -2213,12 +2522,18 @@
     ]
    },
    "compliance": [],
-   "lead": "Capella Hotel Group",
+   "lead": "Capella",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Capella Hotel Group while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Capella while they are still buying.",
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capella%20Hotel%20Group%20Pre-opening%20General%20Manager"
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capella%20Pre-opening%20General%20Manager",
+    "website": "https://www.capella.ae/",
+    "guessed": true,
+    "phone": "+971 4 342 2169",
+    "phone_source": "https://www.capella.ae/",
+    "email": "info@capella.ae",
+    "email_source": "https://www.capella.ae/"
    }
   },
   {
@@ -3030,120 +3345,6 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "d29ad217238b",
-   "title": "Dubai Metro to extend to Al Maktoum International Airport City by 2031",
-   "link": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
-   "source": "Construction Week (direct RSS)",
-   "feed": "Construction Week (direct RSS)",
-   "summary": "Dubai has approved an extension of the Metro's Route 2020 to Al Maktoum International Airport City, with services expected to begin in 2031",
-   "published": "2026-11-10T12:02:55Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "transport"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "new build"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Maktoum International Airport",
-   "client": "",
-   "why": "New project in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Reach Al Maktoum International Airport while they are still buying.",
-   "preview": {
-    "url": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
-    "excerpt": "Dubai has approved an extension of the Metro's Route 2020 to Al Maktoum International Airport City, with services expected to begin in 2031"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20International%20Airport%20Operations%20Manager"
-   }
-  },
-  {
-   "id": "afc562ea47e8",
-   "title": "Dubai opens 110-metre pedestrian bridge linking Metro station to Coca-Cola Arena",
-   "link": "https://www.constructionweekonline.com/projects-tenders/dubai-opens-110-metre-pedestrian-bridge-linking-metro-station-to-coca-cola-arena",
-   "source": "Construction Week (direct RSS)",
-   "feed": "Construction Week (direct RSS)",
-   "summary": "The new bridge connects Dubai Mall Metro Station to Coca-Cola Arena at City Walk and can accommodate around 10,000 pedestrians per hour",
-   "published": "2026-11-10T05:50:08Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "transport",
-    "events",
-    "retail"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Reach the company while they are still buying.",
-   "preview": {
-    "url": "https://www.constructionweekonline.com/projects-tenders/dubai-opens-110-metre-pedestrian-bridge-linking-metro-station-to-coca-cola-arena",
-    "excerpt": "The new bridge connects Dubai Mall Metro Station to Coca-Cola Arena at City Walk and can accommodate around 10,000 pedestrians per hour"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager"
-   }
-  },
-  {
-   "id": "109bdce83179",
-   "title": "Mannai awarded major MEP and technology contract for landmark Riyadh giga-project development",
-   "link": "https://www.zawya.com/en/press-release/companies-news/mannai-awarded-major-mep-and-technology-contract-for-landmark-riyadh-giga-project-development-2153752",
-   "source": "ZAWYA",
-   "feed": "Bing: Zawya: contracts",
-   "summary": "Fast-tracked, two-year contract builds on Mannai's FIFA World Cup Qatar 2022 technology legacy and marks a major milestone for Mannai Information ...",
-   "image": "https://www.bing.com/th?id=ONUT.9VVy5PAKhCO1mqQ46pmL-g&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-10T01:49:00Z",
-   "first_seen": "2026-11-24T10:35:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction",
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win",
-     "giga-project"
-    ]
-   },
-   "compliance": [],
-   "lead": "Mannai",
-   "client": "",
-   "why": "Mannai just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Fast-tracked, two-year contract builds on Mannai's FIFA World Cup Qatar 2022 technology legacy and marks a major milestone for Mannai Information Tech...",
-    "image": "https://media.zawya.com/prod/images/gm_preview/13a9126071ae-sumanta-roy-group-ict-president-mannai-corporation-and-liu-xuanyuan-checs-pr.jpeg",
-    "url": "https://www.zawya.com/en/press-release/companies-news/mannai-awarded-major-mep-and-technology-contract-for-landmark-riyadh-giga-project-development-2153752"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mannai%20Procurement%20Manager",
-    "website": "https://mannai.com/",
-    "guessed": true,
-    "phone": "+974) 4455 8888",
-    "phone_source": "https://mannai.com/",
-    "email": "info@mannai.com.qa",
-    "email_source": "https://mannai.com/contact/",
-    "contact_page": "https://mannai.com/contact/"
    }
   }
  ]

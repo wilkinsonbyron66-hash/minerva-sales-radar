@@ -20,6 +20,16 @@
   "name": "Airport",
   "v": 2
  },
+ "al ashram": {
+  "checked": "2026-12-10T16:22:04Z",
+  "contact_page": "https://www.alashram.ae/en/contact.php",
+  "guessed": true,
+  "name": "Al Ashram",
+  "phone": "+971 4 244 2000",
+  "phone_source": "https://www.alashram.ae/en/contact.php",
+  "v": 2,
+  "website": "https://www.alashram.ae/en/index.php"
+ },
  "al maktoum": {
   "checked": "2026-11-26T10:27:26Z",
   "name": "Al Maktoum",
@@ -101,6 +111,15 @@
   "checked": "2026-12-01T18:37:49Z",
   "name": "Bawan Unit",
   "v": 2
+ },
+ "beach canteen": {
+  "checked": "2026-12-10T16:22:04Z",
+  "email": "info@beachncanteen.ae",
+  "email_source": "https://www.beachcanteen.ae/",
+  "guessed": true,
+  "name": "BEACH CANTEEN",
+  "v": 2,
+  "website": "https://www.beachcanteen.ae/"
  },
  "bein media group": {
   "checked": "2026-11-24T08:44:46Z",
@@ -257,6 +276,16 @@
   "checked": "2026-12-06T09:52:52Z",
   "name": "Duqm Hospital",
   "v": 2
+ },
+ "dutco construction": {
+  "checked": "2026-12-10T16:22:04Z",
+  "contact_page": "https://www.dutcoconstruction.com/contact-us",
+  "guessed": true,
+  "name": "Dutco Construction",
+  "phone": "+971 4 8801010",
+  "phone_source": "https://www.dutcoconstruction.com/",
+  "v": 2,
+  "website": "https://www.dutcoconstruction.com/"
  },
  "east pipes": {
   "checked": "2026-12-02T23:53:10Z",
@@ -561,6 +590,18 @@
   "v": 2,
   "website": "http://www.mcgillismusic.com"
  },
+ "meraas": {
+  "checked": "2026-12-10T16:22:04Z",
+  "contact_page": "https://meraas.com/en/contact-us",
+  "email": "customersupport@meraas.ae",
+  "email_source": "https://meraas.com/en/contact-us",
+  "guessed": true,
+  "name": "Meraas",
+  "phone": "+971 4 871 3735",
+  "phone_source": "https://meraas.com/en/contact-us",
+  "v": 2,
+  "website": "https://meraas.com/en"
+ },
  "mered": {
   "checked": "2026-11-24T08:44:46Z",
   "contact_page": "https://mered.ae/contacts",
@@ -606,6 +647,11 @@
  "municipality": {
   "checked": "2026-11-24T11:33:05Z",
   "name": "Municipality",
+  "v": 2
+ },
+ "muscat downtown": {
+  "checked": "2026-12-10T16:22:04Z",
+  "name": "Muscat Downtown",
   "v": 2
  },
  "muscat municipality": {
@@ -793,6 +839,11 @@
   "name": "Saudi Aramco",
   "v": 2,
   "website": "https://www.aramco.com//"
+ },
+ "sayyid bilarab": {
+  "checked": "2026-12-10T16:22:04Z",
+  "name": "Sayyid Bilarab",
+  "v": 2
  },
  "shookra": {
   "checked": "2026-11-24T11:25:41Z",
