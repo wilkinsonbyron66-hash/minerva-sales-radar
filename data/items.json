@@ -1,15 +1,157 @@
 {
- "generated": "2026-12-10T16:22:04Z",
- "count": 96,
- "feeds_checked": 40,
+ "generated": "2026-12-11T17:38:38Z",
+ "count": 100,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "c30490ea7788",
+   "title": "Video: Moroccan magician makes history at the opening of Saudi Arabia's first 2034 World Cup stadium",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkb2dfNjFuNjV2emNYXzNuNnM3QnlENkVQRnB0bnlIbXZvbFcwd191bTctVmRGUEFSajM2UThwdFNQYUJTblRwZDR0MnBtNjNrT1pV?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-11T13:43:52Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager"
+   }
+  },
+  {
+   "id": "072752f90432",
+   "title": "Aramco Stadium Opens as Al Qadsiah Begins New Era",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RZ0hKNWpXT3Z5dEF2aHI0TTdvcmpReEJUbGkzTXBLekZZVDBsMlFuUzdjazdhWEJaNnRCYmZPbWdZNExlZDFqZEN3SE5wUDVKdnZYUGRqbEh0bF9EZzEzMzBjOFFjdHNwYkx4NFFR?oc=5",
+   "source": "Demokratis.co.id",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-11T11:37:17Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas",
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Aramco Stadium",
+   "client": "",
+   "why": "New project in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Aramco Stadium while they are still buying.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Stadium%20Procurement%20Manager",
+    "website": "https://www.aramcostadium.com/",
+    "guessed": true,
+    "contact_page": "https://www.aramcostadium.com/en/about/contact-us"
+   }
+  },
+  {
+   "id": "364e23b28c9d",
+   "title": "Meraas awards $139mln contract for Nourelle residential project",
+   "link": "https://www.zawya.com/en/business/uae-realty-market/meraas-awards-139mln-contract-for-nourelle-residential-project-2908891",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "DUBAI - Meraas, a member of Dubai Holding Real Estate, has awarded Al Ashram Contracting a main construction contract worth over AED510 million for the Nourelle residential project within Madinat ...",
+   "image": "https://www.bing.com/th?id=ONUT.BDz9K_AU5iJJSvHlN7gIIg&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-10T20:06:00Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Meraas",
+   "client": "",
+   "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.zawya.com/en/business/uae-realty-market/meraas-awards-139mln-contract-for-nourelle-residential-project-2908891",
+    "image": "https://media.zawya.com/prod/images/gm_preview/cea7b0846ba6-orw0608d1ka1hdxpn.jpeg",
+    "excerpt": "The project comprises three residential buildings featuring one- to four-bedroom apartments"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Meraas%20Procurement%20Manager",
+    "website": "https://meraas.com/en",
+    "guessed": true,
+    "phone": "+971 4 871 3735",
+    "phone_source": "https://meraas.com/en/contact-us",
+    "email": "customersupport@meraas.ae",
+    "email_source": "https://meraas.com/en/contact-us",
+    "contact_page": "https://meraas.com/en/contact-us"
+   }
+  },
+  {
+   "id": "215d26d300a5",
+   "title": "Immersive theater production The Red Hotel opens in Jeddah",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGEtS2IwdmhhMC1IU2FaVjNXOVBfNnpGVzl5aFE2STlTXzJWMnFhM1pGR2VNeU9ZNUhEbXNGWXhSWWliQVlIQkJkeEJpRmhSMVVNaFNNNml2dGlTdE4wem9ncmFaRlFSU0Q2SkdEcmRUUUFpeVlPS0xOaHQyVGdKUTVQLWFXMGJVTXpZRHlIWW9LTkwz0gGaAUFVX3lxTE1NVXZXX2s5QjlWYUx4Rm9OdzI0ZXFrOHdLR1FNMTVfcmduTFdTeGxMQlJXR3VWaWx3dkIzckl3RHdmcEkzdWcxcjRVa05QOUFBbnd3RVV6TUI4bjJWdTRPN2h3aGpqbXRILUd0UWc5VFUzcWhfX0U3cVJ2QU1qZ3BqWk8zc3l1U3JkclpqN1ZyTTJnMXpvelZ6blE?oc=5",
+   "source": "InPark Magazine",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-12-10T19:00:00Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "The Red Hotel",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach The Red Hotel while they are still buying.",
+   "preview": {
+    "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/",
+    "image": "https://www.inparkmagazine.com/wp-content/uploads/2026/12/featured-1200x675-28-1024x576.jpg",
+    "excerpt": "The Red Hotel, an original immersive theater production from the Saudi studio Experience Creation, has opened at Le Château in Jeddah, Saudi Arabia. Audiences"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Red%20Hotel%20Pre-opening%20General%20Manager"
+   }
+  },
   {
    "id": "38ddd0649eb5",
    "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
    "source": "Construction Week Online",
    "feed": "GN: Oman contracts awarded",
-   "summary": "",
+   "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
    "published": "2026-12-10T13:05:30Z",
    "first_seen": "2026-12-10T16:22:04Z",
    "section": "awards",
@@ -28,6 +170,14 @@
    "lead": "Muscat Downtown",
    "client": "",
    "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
+   "direct_url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
+    "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al…"
+   },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
@@ -91,9 +241,9 @@
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach BEACH CANTEEN while they are still buying.",
    "preview": {
-    "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival",
+    "excerpt": "etisalat Beach Canteen, one of Dubai’s signature outdoor dining and social pop-ups, opens tomorrow, 10 December, at Nessnass Beach, Jumeirah.",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/etisalat-Beach-Canteen-opens-tomorrow-with-international-food-debuts-1024x576.jpg",
-    "excerpt": "etisalat Beach Canteen, one of Dubai’s signature outdoor dining and social pop-ups, opens tomorrow, 10 December, at Nessnass Beach, Jumeirah."
+    "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -130,7 +280,7 @@
    "lead": "Meraas",
    "client": "",
    "why": "Meraas just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "also": 3,
+   "also": 2,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/dubai-meraas-awards-aed-510mn-contract-for-236-home-nourelle-project",
     "image": "https://www.bing.com/th?id=ONUT.831qdGCfnm-LccFsh0hCeQ&w=640&h=360&c=7&rs=1&pid=News",
@@ -259,9 +409,9 @@
    "client": "",
    "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581",
+    "excerpt": "Agreements cover 1.266bln rials for Muscat Downtown and 375mln rials for Al Jabal Al Aali",
     "image": "https://media.zawya.com/prod/images/gm_preview/d3f6cb8a7828-gettyimages-2264039346.jpg",
-    "excerpt": "Agreements cover 1.266bln rials for Muscat Downtown and 375mln rials for Al Jabal Al Aali"
+    "url": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
@@ -320,9 +470,9 @@
    "client": "",
    "why": "New project in Oman: a new site will need communications. Reach Sayyid Bilarab while they are still buying.",
    "preview": {
-    "url": "https://www.omanobserver.om/article/1200904/oman/sayyid-bilarab-launches-muscat-downtown-project",
+    "excerpt": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised the...",
     "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/12/09/thumbs/600x600/3606703.jpg",
-    "excerpt": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised the..."
+    "url": "https://www.omanobserver.om/article/1200904/oman/sayyid-bilarab-launches-muscat-downtown-project"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
@@ -353,8 +503,8 @@
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach COYA while they are still buying.",
    "preview": {
-    "url": "https://www.msn.com/en-ae/foodanddrink/other/peruvian-hotspot-coya-to-open-in-ras-al-khaimah/ar-AA2j6tBm",
-    "excerpt": "The rooftop dining destination will join Japanese eatery Sumosan as part of the all-star restaurant line-up at The Unexpected Al Marjan Island Hotel & Residences Ras Al Khaimah’s restaurant scene is…"
+    "excerpt": "The rooftop dining destination will join Japanese eatery Sumosan as part of the all-star restaurant line-up at The Unexpected Al Marjan Island Hotel & Residences Ras Al Khaimah’s restaurant scene is…",
+    "url": "https://www.msn.com/en-ae/foodanddrink/other/peruvian-hotspot-coya-to-open-in-ras-al-khaimah/ar-AA2j6tBm"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
@@ -368,7 +518,7 @@
    "source": "CairoScene",
    "feed": "GN: Hotel openings UAE",
    "summary": "",
-   "published": "2026-12-08T11:08:35Z",
+   "published": "2026-12-08T11:07:36Z",
    "first_seen": "2026-12-08T12:49:15Z",
    "section": "awards",
    "score": "medium",
@@ -562,6 +712,35 @@
    },
    "contact": {
     "ask_for": "Procurement / Tenders department (quote the tender reference)"
+   }
+  },
+  {
+   "id": "e3f57a048460",
+   "title": "New Murabba Hospital: Almana Medical Gets Land for $267m",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdl9EWE8tSkRFY3Ruc3pTZW5LbnY1bEJjTlZXSW9LNVpuSG5US2tFczM4aElteDFOYlV0SlE3aHVLekRER05ZeXdOUER6OUU0cHFPbko4OTRLMDNkMmpMYjlCNGpYcHR4Qi1VV25jc3NpMFpvQXp2OTlwVnVyTjhWNG4tUTZraFgtbHpjSlRya3EwdU51Y0Z0R3dYTlVnTl9JZXhaOVpUQQ?oc=5",
+   "source": "SaudiGulf Projects",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-06T15:53:36Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "new build"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager"
    }
   },
   {
@@ -983,7 +1162,7 @@
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
    },
-   "also": 4
+   "also": 5
   },
   {
    "id": "71fd3ebd32bd",
@@ -1151,7 +1330,8 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8400afa4dc07",
@@ -1401,7 +1581,7 @@
    "title": "Dubai awards $21.8bln in airport contracts as UAE aviation expands",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWJmYm5hZE01MHEzOUlScGNfM3lpdjZqMlZSVWxOTUU1RS01dFR5Q2Q5anM0SmxVQkg1N2NvZEFqRTE5QkJOcVVnREZPT2FuV0pndmF2aXR1UjRTUk80WkpJR3dVMzhFNVd1YWcyLV8zTkZURnZqTVo4N3Y5UmRWNWp1djZUY2sybXJkTXdiUnNkaW5NNnZjUW81TlRHRXZibGpUY3FITGVHdHJDUUJpRUpDYlZoRGI5TEE4dg?oc=5",
    "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
+   "feed": "GN: Metro, rail, airport contracts",
    "summary": "",
    "published": "2026-11-30T03:35:37Z",
    "first_seen": "2026-11-30T11:02:33Z",
@@ -1604,7 +1784,7 @@
    "source": "Zawya",
    "feed": "GN via Zawya: contracts",
    "summary": "",
-   "published": "2026-11-27T09:09:00Z",
+   "published": "2026-11-27T08:00:00Z",
    "first_seen": "2026-11-26T10:27:26Z",
    "section": "awards",
    "score": "medium",
@@ -1622,10 +1802,9 @@
    "lead": "Al Maktoum International Airport",
    "client": "",
    "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
-    "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
-    "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ..."
+    "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
+    "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31"
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager",
@@ -1658,7 +1837,6 @@
    "lead": "Ginco",
    "client": "Nakheel",
    "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 2,
    "preview": {
     "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
     "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
@@ -1674,7 +1852,8 @@
     "email": "info@ginco.ae",
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
-   }
+   },
+   "also": 4
   },
   {
    "id": "bb882615b6a3",
@@ -3243,6 +3422,38 @@
    }
   },
   {
+   "id": "058f616a861c",
+   "title": "Oman Awards Two Duqm Hydrogen Projects, Opens Data Centre Round",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1VoajhmeW9oVGsxb2tZUXZiQXlrNUhNUVlzS2NoeHU2MWI1WlJ2b3ktV0hpZXVqcjI2WVloZzlEa1VOeHl5eHBTRzJ5aUFya0tGNkJTVnBKM3BLVTJLN3pjcVluQ3BFVzF3dFNJaEU3dEhOSV9ZenVaeThpRXI4YmNKa1dWY3J4Sl83SW55ejliV3hCT0hOYm9sN3lXc0liaWthMXU1Z0xJTGctRHJRbDdn?oc=5",
+   "source": "SaudiGulf Projects",
+   "feed": "GN: Utilities projects",
+   "summary": "",
+   "published": "2026-11-12T08:00:00Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Oman: a new site will need communications. Reach the company while they are still buying.",
+   "preview": {
+    "url": "https://igrownews.com/hydrom-latest-news/",
+    "image": "https://www.bing.com/th?id=ONUT.Ouh5_hfW8Ygw5kFeSJwSvg&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Oman's Hydrom awarded two Duqm green hydrogen projects targeting about 121,000 tonnes a year by 2032 and opened a data centre-linked fourth round."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
+  {
    "id": "27b3dd212db5",
    "title": "Mered awards main contract for Riviera Residences Phase I",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV0YtTkd3c2tKRW9WOTZTVkFqd2d2Y1Z1M3FYdEMyTFh2Sm5oZmNwSXZPOFRrMnBOWVNmeGVjdThXT2xOX2Z6WUs0dVR1N3ZZa2lINU01N2MxTS1XZlVucVBsdHhKMG9iWmxqVlVRTXNsbTZHWS1jVkRoMDZNaVVWbTlEUkJMbldZdFd0VWxULXFWRnd4Y0JYZmdOZ01MbkVOS0tiT0tIRzhELUZLRnNwc3U1dUctbDBO?oc=5",
@@ -3275,76 +3486,6 @@
     "email": "office@mered.ae",
     "email_source": "https://mered.ae/",
     "contact_page": "https://mered.ae/contacts"
-   }
-  },
-  {
-   "id": "567447cc79ff",
-   "title": "Cheval South Bay Scheduled to Open 2030 in Dubai",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMLW53blMtOVg2a1liNklhUGZnc1FIQWdqUlZGbER3NHduVmFVdGJwY3pYQzZkcDdmTjFCallKNER2RVEzSHo1OVJZMi1mdGstZktkSm1BYnE1QzhHSzFBcmdR?oc=5",
-   "source": "Hotel News Resource",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-11T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "scheduled to open",
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Cheval South Bay",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Cheval South Bay while they are still buying.",
-   "preview": {
-    "excerpt": "Cheval South Bay is scheduled to open in 2030 and will include 98 serviced hotel apartments and 95 branded residences in Dubai South’s Residential District.",
-    "image": "https://www.hotelnewsresource.com/ul/4/2026/11/11/tn_1794419174.webp",
-    "url": "https://www.hotelnewsresource.com/article143725.html"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Cheval%20South%20Bay%20Pre-opening%20General%20Manager",
-    "website": "https://www.chevalsouthbay.ae/",
-    "guessed": true
-   }
-  },
-  {
-   "id": "2fa13bc9f79b",
-   "title": "Ras Al Khaimah to open first mountain lodge on Jebel Jais by end of 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG01bkNrdW1sRjh5ZzNLZVduQnMyQ0hudXZqcHRoRjBsLVN0bFRzUFdsZGFNamJUdTJNTHVUaUpTVFkyVlJSRHR4RHo1ZXRBVERSSThPa0pKc1VwNWVJaXhIaWJIWVNyUHhLTFVFbEtTYjFyVHNMdlVVZnJBeVMwNkxrY096d3BPSWdWeXdnUnJYWU1uSHNlUF9fRUFTQnZIMWJkSdIBrAFBVV95cUxNal9hdHJHaVdNWWZ1WkF2bGxid2V3MXNTcmFJbUU0SWs1R0VVWm1LUzR1akpjZ1A5RkRidmtScUZuS0kxam9TUFZDUUJKc1ZfNUh3MFU0U19WTzJhOWRYNUxRdEVIQldqcVJuWEhNcElHeEthUkwzalhScDVOb3lYZGUzQXRDRm9CQTNkOHJZbjJCajRJSHo3ZjQ5WnZia21PdEFaWm5nemtEWjNR?oc=5",
-   "source": "Khaleej Times",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-11T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "low",
-   "country": "UAE",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach the company while they are still buying.",
-   "preview": {
-    "excerpt": "Saij Mountain Lodge by Mantis is among new hospitality developments planned in the emirate, which aims to double its hotel room capacity by 2030",
-    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-02-04/hde6z6dv/7b03fe6e_4f8e_45e4_8224_7bfd006395b6_org.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=110,0,981,654",
-    "url": "https://www.khaleejtimes.com/uae/ras-al-khaimah-open-saij-mountain-lodge-by-mantis-jebel-jais-2026-end"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
    }
   }
  ]

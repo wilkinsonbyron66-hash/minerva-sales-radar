@@ -88,6 +88,14 @@
   "v": 2,
   "website": "https://www.aramco.com//"
  },
+ "aramco stadium": {
+  "checked": "2026-12-11T17:38:38Z",
+  "contact_page": "https://www.aramcostadium.com/en/about/contact-us",
+  "guessed": true,
+  "name": "Aramco Stadium",
+  "v": 2,
+  "website": "https://www.aramcostadium.com/"
+ },
  "armani": {
   "checked": "2026-11-28T09:47:36Z",
   "name": "Armani",
@@ -884,6 +892,11 @@
   "name": "Sofitel",
   "v": 2,
   "website": "https://sofitel.accor.com"
+ },
+ "the red hotel": {
+  "checked": "2026-12-11T17:38:38Z",
+  "name": "The Red Hotel",
+  "v": 2
  },
  "tivoli": {
   "checked": "2026-11-24T11:25:41Z",
