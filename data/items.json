@@ -1,16 +1,45 @@
 {
- "generated": "2026-12-11T17:38:38Z",
- "count": 100,
- "feeds_checked": 42,
+ "generated": "2026-12-12T16:29:56Z",
+ "count": 96,
+ "feeds_checked": 40,
  "items": [
   {
-   "id": "c30490ea7788",
-   "title": "Video: Moroccan magician makes history at the opening of Saudi Arabia's first 2034 World Cup stadium",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkb2dfNjFuNjV2emNYXzNuNnM3QnlENkVQRnB0bnlIbXZvbFcwd191bTctVmRGUEFSajM2UThwdFNQYUJTblRwZDR0MnBtNjNrT1pV?oc=5",
-   "source": "شبكة تواصل الإخبارية",
+   "id": "39da35acc3a6",
+   "title": "Saudi Arabia’s New 47,000-Seat World Cup Stadium Hosts Its First Match",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYjJ2TjVKOWFjWkRiY29BZmwyWVRVSHVRTTBNNHNDalhMbGtnOW5ZY2pub2NFYWJ4Z0hrbkhSOFE0cE5MdzkwQlZIUkxyaDJ0dnJfSU8wRmw5V04yYVNIbjQza3lBNldmUWpvb1h5TQ?oc=5",
+   "source": "https://houseofsaud.com/",
    "feed": "GN: Malls, stadiums, arenas",
    "summary": "",
-   "published": "2026-12-11T13:43:52Z",
+   "published": "2026-12-12T01:21:15Z",
+   "first_seen": "2026-12-12T16:29:56Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "new build"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager"
+   }
+  },
+  {
+   "id": "262b459b2568",
+   "title": "Video: Moroccan magician makes history at the opening of Saudi Arabia's first 2034 World Cup stadium",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHdUTVV6VkdFQjEtdFV3OEtSVEZmTmdyLTlBTkJ2NnItRUFBTWQyY0JQbTJCNjlVNVdVUWVmTkxaTE5venM2VVZQalN1aFdjVzdpUi1rTjFYclpmM2JXQ1VDS3VjMVJxWV9idXhlZnhJY1pxNnV6VGpwUTV0SGhQaEpxbUFvLUI2MVN6MFpKS3hYV3pYSDAtTmIzQm81QXdTQ3M2RkNDeUtzLTVBdHZvMGQ2UXVYc2ZKS0ZtVXY5c0RSaGZWNUh3dmh4cGFjLVlNbGkyay1SRV83Z1VzUTBReFNTVk9kYWs?oc=5",
+   "source": "LiveScore",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-11T14:21:02Z",
    "first_seen": "2026-12-11T17:38:38Z",
    "section": "awards",
    "score": "medium",
@@ -28,18 +57,19 @@
    "lead": "",
    "client": "",
    "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "also": 1,
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
    }
   },
   {
-   "id": "072752f90432",
-   "title": "Aramco Stadium Opens as Al Qadsiah Begins New Era",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RZ0hKNWpXT3Z5dEF2aHI0TTdvcmpReEJUbGkzTXBLekZZVDBsMlFuUzdjazdhWEJaNnRCYmZPbWdZNExlZDFqZEN3SE5wUDVKdnZYUGRqbEh0bF9EZzEzMzBjOFFjdHNwYkx4NFFR?oc=5",
-   "source": "Demokratis.co.id",
+   "id": "77f032be0cec",
+   "title": "Aramco Stadium Opens as Al-Qadsiah Begins New Era",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWTG9LcU5raUp3NVZETkQxb2swQzJnNDUtNWpzemttS1Q5Vi1hZVpDMWF6WDBXellGcjhZU0xqQjJvUUppX3djMWcxQ3Bwa3AtdU9GbzhoeDJ1T1d5WktkaDZseUZIRkQ3?oc=5",
+   "source": "Peradaban.id",
    "feed": "GN: Malls, stadiums, arenas",
    "summary": "",
-   "published": "2026-12-11T11:37:17Z",
+   "published": "2026-12-11T11:44:09Z",
    "first_seen": "2026-12-11T17:38:38Z",
    "section": "awards",
    "score": "medium",
@@ -58,6 +88,7 @@
    "lead": "Aramco Stadium",
    "client": "",
    "why": "New project in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Aramco Stadium while they are still buying.",
+   "also": 2,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Stadium%20Procurement%20Manager",
@@ -94,9 +125,9 @@
    "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "also": 1,
    "preview": {
-    "url": "https://www.zawya.com/en/business/uae-realty-market/meraas-awards-139mln-contract-for-nourelle-residential-project-2908891",
+    "excerpt": "The project comprises three residential buildings featuring one- to four-bedroom apartments",
     "image": "https://media.zawya.com/prod/images/gm_preview/cea7b0846ba6-orw0608d1ka1hdxpn.jpeg",
-    "excerpt": "The project comprises three residential buildings featuring one- to four-bedroom apartments"
+    "url": "https://www.zawya.com/en/business/uae-realty-market/meraas-awards-139mln-contract-for-nourelle-residential-project-2908891"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
@@ -136,9 +167,9 @@
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach The Red Hotel while they are still buying.",
    "preview": {
-    "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/",
+    "excerpt": "The Red Hotel, an original immersive theater production from the Saudi studio Experience Creation, has opened at Le Château in Jeddah, Saudi Arabia. Audiences",
     "image": "https://www.inparkmagazine.com/wp-content/uploads/2026/12/featured-1200x675-28-1024x576.jpg",
-    "excerpt": "The Red Hotel, an original immersive theater production from the Saudi studio Experience Creation, has opened at Le Château in Jeddah, Saudi Arabia. Audiences"
+    "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -280,7 +311,6 @@
    "lead": "Meraas",
    "client": "",
    "why": "Meraas just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "also": 2,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/dubai-meraas-awards-aed-510mn-contract-for-236-home-nourelle-project",
     "image": "https://www.bing.com/th?id=ONUT.831qdGCfnm-LccFsh0hCeQ&w=640&h=360&c=7&rs=1&pid=News",
@@ -296,7 +326,8 @@
     "email": "customersupport@meraas.ae",
     "email_source": "https://meraas.com/en/contact-us",
     "contact_page": "https://meraas.com/en/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "dc740c07f5fc",
@@ -787,11 +818,9 @@
    "published": "2026-12-04T15:43:11Z",
    "first_seen": "2026-12-05T10:11:37Z",
    "section": "awards",
-   "score": "medium",
+   "score": "low",
    "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
+   "sectors": [],
    "matched": {
     "product": [],
     "trigger": [
@@ -801,15 +830,15 @@
    "compliance": [],
    "lead": "MYSTIC MIST – HOUSE OF RITUALS",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "why": "New project in UAE: a new site will need communications. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
     "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
     "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Procurement%20Manager"
    }
   },
   {
@@ -1162,7 +1191,7 @@
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
    },
-   "also": 5
+   "also": 7
   },
   {
    "id": "71fd3ebd32bd",
@@ -1290,6 +1319,7 @@
    "lead": "",
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "excerpt": "The project is scheduled to take 36 months",
     "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
@@ -1330,8 +1360,7 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "8400afa4dc07",
@@ -1802,6 +1831,7 @@
    "lead": "Al Maktoum International Airport",
    "client": "",
    "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
     "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31"
@@ -1853,7 +1883,7 @@
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
    },
-   "also": 4
+   "also": 3
   },
   {
    "id": "bb882615b6a3",
@@ -1997,42 +2027,6 @@
    "also": 1
   },
   {
-   "id": "f6f6ed689d19",
-   "title": "Six Senses Opens Its First UAE Hotel on Dubai’s Palm Jumeirah",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82X1RVOGpMTEt5Z040Y3NYMjRaaXFGWkJzbk4yajg2aHpRb1N0Y2d3eWc3R2g1cy1GNW1oX1ZPeGJoOUNOTkFMTzlNUVFQa05nS1ZvelozNDdyRFotQVg0aUxodFM1eEliZUs1bDluallzd3ZyLVE?oc=5",
-   "source": "Oui Speak Fashion (OSF)",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-11-25T14:27:43Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Six Senses",
-   "client": "Jumeirah",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "preview": {
-    "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
-    "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
-    "url": "https://ouispeakfashion.com/six-senses-the-palm-dubai-opening-2026/"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
-    "website": "https://www.sixsenses.com"
-   }
-  },
-  {
    "id": "64d282ee88f5",
    "title": "Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5",
@@ -2065,6 +2059,43 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Madkour%20Projects%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "f6f6ed689d19",
+   "title": "Six Senses Opens Its First UAE Hotel on Dubai’s Palm Jumeirah",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82X1RVOGpMTEt5Z040Y3NYMjRaaXFGWkJzbk4yajg2aHpRb1N0Y2d3eWc3R2g1cy1GNW1oX1ZPeGJoOUNOTkFMTzlNUVFQa05nS1ZvelozNDdyRFotQVg0aUxodFM1eEliZUs1bDluallzd3ZyLVE?oc=5",
+   "source": "Oui Speak Fashion (OSF)",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-11-24T07:45:27Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Six Senses",
+   "client": "Jumeirah",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
+   "also": 1,
+   "preview": {
+    "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
+    "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
+    "url": "https://ouispeakfashion.com/six-senses-the-palm-dubai-opening-2026/"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Six%20Senses%20Pre-opening%20General%20Manager",
+    "website": "https://www.sixsenses.com"
    }
   },
   {
@@ -2365,11 +2396,9 @@
    "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
-   "score": "medium",
+   "score": "low",
    "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
+   "sectors": [],
    "matched": {
     "product": [],
     "trigger": [
@@ -2379,15 +2408,15 @@
    "compliance": [],
    "lead": "ROCAMBOLESCO",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach ROCAMBOLESCO while they are still buying.",
+   "why": "New project in UAE: a new site will need communications. Reach ROCAMBOLESCO while they are still buying.",
    "preview": {
     "excerpt": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/11/Piano-Room-Interiors-5-1-1-1024x678-1.jpg",
     "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Procurement%20Manager"
    }
   },
   {
@@ -3302,190 +3331,6 @@
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
-   }
-  },
-  {
-   "id": "627c61e4f3f4",
-   "title": "Tivoli Opens LA VIE Muscat Hotel & Residences",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50WGMwYVg4LUVGeFJtd3dBODh0c3ZKZlpfWTFEeVZ4QXBQZVl5TWx4eGF0UFFhRzlTVVpLeUk1TXlhQWNLNHFIZFZuZnI5Q0NjNUJkV3p6R25id0lxNVdia1RTeTFhUERtTE94aXBva04zd3M4SUxv?oc=5",
-   "source": "https://safariindia.com/",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
-   "published": "2026-11-12T09:19:49Z",
-   "first_seen": "2026-11-24T11:25:41Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Tivoli",
-   "client": "",
-   "why": "New project in Oman: hotel ops, security and housekeeping teams run on two-way radios. Reach Tivoli while they are still buying.",
-   "preview": {
-    "excerpt": "The property offers 79 rooms and suites designed with soft coastal tones, natural textures, and subtle Omani influences",
-    "url": "https://www.zawya.com/en/world/middle-east/tivoli-opens-la-vie-hotel-residences-in-muscat-351199"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Tivoli%20Pre-opening%20General%20Manager",
-    "website": "https://www.tivoli.ae/",
-    "guessed": true,
-    "phone": "+971 52 397 3601",
-    "phone_source": "https://www.tivoli.ae/",
-    "email": "info@tivoli.ae",
-    "email_source": "https://www.tivoli.ae/contact",
-    "contact_page": "https://www.tivoli.ae/contact"
-   }
-  },
-  {
-   "id": "a2f9c5c47b9c",
-   "title": "Palma Development unveils Phase II of Serenia District in Jumeirah Islands",
-   "link": "https://www.constructionweekonline.com/projects-tenders/palma-development-unveils-phase-ii-of-serenia-district-in-jumeirah-islands",
-   "source": "Construction Week (direct RSS)",
-   "feed": "Construction Week (direct RSS)",
-   "summary": "Serenia District reinforces Palma Development’s track record of executing ambitious, design-led masterplans that enhance Dubai's urban footprint",
-   "published": "2026-11-12T09:09:12Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "phase II"
-    ]
-   },
-   "compliance": [],
-   "lead": "Palma Development",
-   "client": "Jumeirah",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Palma Development while they are still buying.",
-   "preview": {
-    "url": "https://www.constructionweekonline.com/projects-tenders/palma-development-unveils-phase-ii-of-serenia-district-in-jumeirah-islands",
-    "excerpt": "Serenia District reinforces Palma Development’s track record of executing ambitious, design-led masterplans that enhance Dubai's urban footprint"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Palma%20Development%20Pre-opening%20General%20Manager",
-    "website": "https://palmadevelopment.ae/",
-    "guessed": true,
-    "phone": "+971 4 452 2202",
-    "phone_source": "https://palmadevelopment.ae/",
-    "email": "info@palmaholding.com",
-    "email_source": "https://palmadevelopment.ae/",
-    "contact_page": "https://palmadevelopment.ae/contact-us/"
-   }
-  },
-  {
-   "id": "f23ccedc70a9",
-   "title": "PDO awards contract for Al-Ghubar oil field project",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aOVhYMERCRGxhV3h6SVhtYWh6WXhraE1TTTY1MUJGVmNUNVpBLUVNTk9OUjl6aE9xbDE0dEVyNU9YeXVRMmlwc004aEhpa2p2eGd5N3dWTHdvNGpmaWVTOHJENnVmWEo4eGRfX0ExRDQ5ODJRZThtc292LXI?oc=5",
-   "source": "MEED",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-11-12T08:14:37Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards contract"
-    ]
-   },
-   "compliance": [],
-   "lead": "PDO",
-   "client": "",
-   "why": "PDO just won work in Oman: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Petroleum Development Oman plans to build a gas-oil gravity drainage facility to handle increased oil output from the Al-Ghubar field in Qarn Alam, within its Block 6 concession area in the sultanate",
-    "image": "https://www.meed.com//Uploads/NewsArticle/21345337/main2647.jpg",
-    "url": "https://www.meed.com/pdo-awards-contract-for-al-ghubar-oil-field-project"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=PDO%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "058f616a861c",
-   "title": "Oman Awards Two Duqm Hydrogen Projects, Opens Data Centre Round",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1VoajhmeW9oVGsxb2tZUXZiQXlrNUhNUVlzS2NoeHU2MWI1WlJ2b3ktV0hpZXVqcjI2WVloZzlEa1VOeHl5eHBTRzJ5aUFya0tGNkJTVnBKM3BLVTJLN3pjcVluQ3BFVzF3dFNJaEU3dEhOSV9ZenVaeThpRXI4YmNKa1dWY3J4Sl83SW55ejliV3hCT0hOYm9sN3lXc0liaWthMXU1Z0xJTGctRHJRbDdn?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Utilities projects",
-   "summary": "",
-   "published": "2026-11-12T08:00:00Z",
-   "first_seen": "2026-12-11T17:38:38Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in Oman: a new site will need communications. Reach the company while they are still buying.",
-   "preview": {
-    "url": "https://igrownews.com/hydrom-latest-news/",
-    "image": "https://www.bing.com/th?id=ONUT.Ouh5_hfW8Ygw5kFeSJwSvg&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "Oman's Hydrom awarded two Duqm green hydrogen projects targeting about 121,000 tonnes a year by 2032 and opened a data centre-linked fourth round."
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "27b3dd212db5",
-   "title": "Mered awards main contract for Riviera Residences Phase I",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV0YtTkd3c2tKRW9WOTZTVkFqd2d2Y1Z1M3FYdEMyTFh2Sm5oZmNwSXZPOFRrMnBOWVNmeGVjdThXT2xOX2Z6WUs0dVR1N3ZZa2lINU01N2MxTS1XZlVucVBsdHhKMG9iWmxqVlVRTXNsbTZHWS1jVkRoMDZNaVVWbTlEUkJMbldZdFd0VWxULXFWRnd4Y0JYZmdOZ01MbkVOS0tiT0tIRzhELUZLRnNwc3U1dUctbDBO?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-12T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Other",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Mered",
-   "client": "",
-   "why": "Mered just won work in the region: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mered%20Procurement%20Manager",
-    "website": "https://mered.ae/",
-    "guessed": true,
-    "phone": "+971 4 879 7271",
-    "phone_source": "https://mered.ae/",
-    "email": "office@mered.ae",
-    "email_source": "https://mered.ae/",
-    "contact_page": "https://mered.ae/contacts"
    }
   }
  ]

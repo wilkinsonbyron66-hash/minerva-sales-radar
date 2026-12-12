@@ -20,21 +20,6 @@
   "tries": 2,
   "v": 2
  },
- "058f616a861c": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Oman's Hydrom awarded two Duqm green hydrogen projects targeting about 121,000 tonnes a year by 2032 and opened a data centre-linked fourth round.",
-  "image": "",
-  "snippet": "Oman's Hydrom awarded two Duqm green hydrogen projects targeting about 121,000 tonnes a year by 2032 and opened a data centre-linked fourth round.",
-  "thumb": "https://www.bing.com/th?id=ONUT.Ouh5_hfW8Ygw5kFeSJwSvg&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://igrownews.com/hydrom-latest-news/",
-  "v": 2
- },
- "072752f90432": {
-  "b": 1,
-  "tries": 1,
-  "v": 2
- },
  "0cd2d5f4dd01": {
   "b": 1,
   "d": 1,
@@ -78,12 +63,12 @@
   "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/",
   "v": 2
  },
- "266efad97be1": {
+ "262b459b2568": {
   "b": 1,
-  "tries": 2,
+  "tries": 1,
   "v": 2
  },
- "27b3dd212db5": {
+ "266efad97be1": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -163,6 +148,11 @@
  "38ddd0649eb5": {
   "d": 1,
   "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
+  "v": 2
+ },
+ "39da35acc3a6": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "3eb1d87cce53": {
@@ -255,15 +245,6 @@
   "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai",
   "v": 2
  },
- "627c61e4f3f4": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "The property offers 79 rooms and suites designed with soft coastal tones, natural textures, and subtle Omani influences",
-  "image": "",
-  "snippet": "Tivoli Hotels & Resorts has opened Tivoli LA VIE Muscat Hotel & Residences, a new luxury destination in Oman’s capital that blends European elegance with local culture. Located in LA VIE development ...",
-  "url": "https://www.zawya.com/en/world/middle-east/tivoli-opens-la-vie-hotel-residences-in-muscat-351199",
-  "v": 2
- },
  "64d282ee88f5": {
   "b": 1,
   "d": 1,
@@ -313,6 +294,11 @@
  "7538e4db45ce": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "77f032be0cec": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "7c0e76609127": {
@@ -432,12 +418,6 @@
   "tries": 2,
   "v": 2
  },
- "a2f9c5c47b9c": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.constructionweekonline.com/projects-tenders/palma-development-unveils-phase-ii-of-serenia-district-in-jumeirah-islands",
-  "v": 2
- },
  "a42ebead2ed0": {
   "b": 1,
   "d": 1,
@@ -520,11 +500,6 @@
   "snippet": "Professional Communication Corporation – Nedaa, the sole and exclusive security network provider for the Government of Dubai, has announced its participation in GITEX GLOBAL 2026, taking place from 8 ...",
   "thumb": "https://www.bing.com/th?id=ONUT.OHuAg0_u448f-JTE3-3DKA&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
-  "v": 2
- },
- "c30490ea7788": {
-  "b": 1,
-  "tries": 1,
   "v": 2
  },
  "c53819c701b3": {
@@ -620,7 +595,7 @@
  },
  "e3f57a048460": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "eb637c194a1d": {
@@ -638,16 +613,6 @@
  "f0b22b98f944": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "f23ccedc70a9": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Petroleum Development Oman plans to build a gas-oil gravity drainage facility to handle increased oil output from the Al-Ghubar field in Qarn Alam, within its Block 6 concession area in the sultanate",
-  "image": "https://www.meed.com//Uploads/NewsArticle/21345337/main2647.jpg",
-  "snippet": "Petroleum Development Oman plans to build a gas-oil gravity drainage facility to handle increased oil output from the Al-Ghubar field in Qarn Alam, within its Block 6 concession area in the sultanate ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.v6ZzIzkg7FEpoa_ZjEC0_g&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.meed.com/pdo-awards-contract-for-al-ghubar-oil-field-project",
   "v": 2
  },
  "f6f6ed689d19": {
