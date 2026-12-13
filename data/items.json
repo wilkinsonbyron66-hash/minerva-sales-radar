@@ -1,21 +1,22 @@
 {
- "generated": "2026-12-12T16:29:56Z",
- "count": 96,
+ "generated": "2026-12-13T15:31:57Z",
+ "count": 92,
  "feeds_checked": 40,
  "items": [
   {
-   "id": "39da35acc3a6",
-   "title": "Saudi Arabia’s New 47,000-Seat World Cup Stadium Hosts Its First Match",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYjJ2TjVKOWFjWkRiY29BZmwyWVRVSHVRTTBNNHNDalhMbGtnOW5ZY2pub2NFYWJ4Z0hrbkhSOFE0cE5MdzkwQlZIUkxyaDJ0dnJfSU8wRmw5V04yYVNIbjQza3lBNldmUWpvb1h5TQ?oc=5",
-   "source": "https://houseofsaud.com/",
+   "id": "07581d136418",
+   "title": "Saudi Arabia completes construction of new World Cup stadium as first game revealed",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXQwRnpBaFFoQzF5eEJ2UHlnckpyeXgwY1dLbFRqYW9saEdvSE1nX21jOHFxQUtjbjJNUFhDYVBtNk9rZEc0eDljdzB6bGpWRjRJZUFCQU41UTBFcWhrZTluVVFqVExSYkhGMHhHMGZyOVphaVBUWG12b1F0cTVtMFJUUFE0eU8xaTIxeUFrNFREZTVhaHpOdm1Gb0lCTGJBRE1lZGZNMWp1Y1NZWC0wNXpVQm1fd1BzcEJhMWVCdTV1eG8?oc=5",
+   "source": "Football Ground Guide",
    "feed": "GN: Malls, stadiums, arenas",
    "summary": "",
-   "published": "2026-12-12T01:21:15Z",
-   "first_seen": "2026-12-12T16:29:56Z",
+   "published": "2026-12-13T07:24:57Z",
+   "first_seen": "2026-12-01T18:37:49Z",
    "section": "awards",
    "score": "medium",
    "country": "Saudi Arabia",
    "sectors": [
+    "construction",
     "events"
    ],
    "matched": {
@@ -25,41 +26,23 @@
     ]
    },
    "compliance": [],
-   "lead": "",
+   "lead": "Ministry",
    "client": "",
-   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
-   "contact": {
-    "ask_for": "Operations Manager or Event Production Manager"
-   }
-  },
-  {
-   "id": "262b459b2568",
-   "title": "Video: Moroccan magician makes history at the opening of Saudi Arabia's first 2034 World Cup stadium",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHdUTVV6VkdFQjEtdFV3OEtSVEZmTmdyLTlBTkJ2NnItRUFBTWQyY0JQbTJCNjlVNVdVUWVmTkxaTE5venM2VVZQalN1aFdjVzdpUi1rTjFYclpmM2JXQ1VDS3VjMVJxWV9idXhlZnhJY1pxNnV6VGpwUTV0SGhQaEpxbUFvLUI2MVN6MFpKS3hYV3pYSDAtTmIzQm81QXdTQ3M2RkNDeUtzLTVBdHZvMGQ2UXVYc2ZKS0ZtVXY5c0RSaGZWNUh3dmh4cGFjLVlNbGkyay1SRV83Z1VzUTBReFNTVk9kYWs?oc=5",
-   "source": "LiveScore",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-12-11T14:21:02Z",
-   "first_seen": "2026-12-11T17:38:38Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opening"
-    ]
+   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach the company while they are still buying.",
+   "also": 3,
+   "preview": {
+    "url": "https://footballgroundguide.com/news/saudi-arabia-completes-construction-of-new-world-cup-stadium-as-first-game-revealed.html",
+    "image": "https://footballgroundguide.com/thumbor/NEfOuNuDC2FimHYE1DpRNkZHubI=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballgroundguide.com%2Fmain%2F2026%2F12%2FA-model-of-the-proposed-Aramco-Stadium-is-seen-inside-the-Saudi-Arabia-World-Cup-bid-exhibition-in-Riyadh-Saudi-Arabia-on-Dec.-11-2024-Photo-by-Wang-Dongzhen-Xinhua-IMAGO.jpg",
+    "excerpt": "Saudi Arabia is set to host World Cup 2034, and a key piece of the groundwork for the tournament has been laid now that the construction of Aramco Stadium has"
    },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
-   "also": 1,
    "contact": {
-    "ask_for": "Operations Manager or Event Production Manager"
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ministry%20Procurement%20Manager",
+    "website": "https://www.mvcr.cz/",
+    "phone": "+420-974-811-111",
+    "phone_source": "https://www.wikidata.org/wiki/Q11781499",
+    "email": "posta@mvcr.cz",
+    "email_source": "https://www.wikidata.org/wiki/Q11781499"
    }
   },
   {
@@ -88,14 +71,14 @@
    "lead": "Aramco Stadium",
    "client": "",
    "why": "New project in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Aramco Stadium while they are still buying.",
-   "also": 2,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Stadium%20Procurement%20Manager",
     "website": "https://www.aramcostadium.com/",
     "guessed": true,
     "contact_page": "https://www.aramcostadium.com/en/about/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "364e23b28c9d",
@@ -181,7 +164,7 @@
    "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
    "source": "Construction Week Online",
-   "feed": "GN: Oman contracts awarded",
+   "feed": "GN via Construction Week: awards",
    "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
    "published": "2026-12-10T13:05:30Z",
    "first_seen": "2026-12-10T16:22:04Z",
@@ -818,9 +801,11 @@
    "published": "2026-12-04T15:43:11Z",
    "first_seen": "2026-12-05T10:11:37Z",
    "section": "awards",
-   "score": "low",
+   "score": "medium",
    "country": "UAE",
-   "sectors": [],
+   "sectors": [
+    "hospitality"
+   ],
    "matched": {
     "product": [],
     "trigger": [
@@ -830,15 +815,15 @@
    "compliance": [],
    "lead": "MYSTIC MIST – HOUSE OF RITUALS",
    "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
     "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
     "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Procurement%20Manager"
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -876,8 +861,7 @@
     "website": "https://www.gitex.com/",
     "guessed": true,
     "contact_page": "https://mktg.gitex.com/2026-press-enquiry"
-   },
-   "also": 1
+   }
   },
   {
    "id": "a08cb24bf560",
@@ -1467,43 +1451,6 @@
    }
   },
   {
-   "id": "7538e4db45ce",
-   "title": "Saudi World Cup Stadiums: Ministry Opens Contractor Prequalification for $22.7bn Construction Plan",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTJpRnBIRlpDSmViWFk2eTBIeHozV2c0RFVwN1o4cjBJZUY2Q2hJUm5lMUh4QVVxRTlMeXphMlk0NEFmOFotV2p2QzBzVTQ5YWl3Y1J5QmttN0c5aU1DdEVoMWg1dnRVa08zZUJWSWd2WWxiTklpMEo4OG9VeHVZdU9wbDM5ZjV0dTJzRWFhMFQzNDQ1STF1cWhwQV9vbC1vNXR3aU0wdW1YMUJtT2tWWVlFM282WExyTEM5NWpXQXp0REkyTno0Z2pEY0p3Y0U?oc=5",
-   "source": "Construction Review",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-11-30T18:07:24Z",
-   "first_seen": "2026-12-01T18:37:49Z",
-   "section": "tenders",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction",
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens",
-     "prequalification"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ministry",
-   "client": "",
-   "why": "Tender in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Ask who handles communications packages.",
-   "contact": {
-    "ask_for": "Procurement / Tenders department (quote the tender reference)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ministry%20Procurement",
-    "website": "https://www.mvcr.cz/",
-    "phone": "+420-974-811-111",
-    "phone_source": "https://www.wikidata.org/wiki/Q11781499",
-    "email": "posta@mvcr.cz",
-    "email_source": "https://www.wikidata.org/wiki/Q11781499"
-   }
-  },
-  {
    "id": "acf50e0584d4",
    "title": "Bawan Unit Secures Further Order for Modular Units from Saudi Aramco",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejdYVFl4ZUV4bjlVMjdyaHBUSF8xQTJzdEQyOERldmg5X1NJTWhRUnFVOUgyc0F4TG93ckRTUDVybjZpWndpWS16M1N6OHlQeXptWXVENFlsam1oN0g4SUotOHBjUFdNUjduWkhhLXFBNW9XYXgxUzNDMVdheERCaEl6S2xudWV1Q2tlRE9kSkRzXzZnVkRzYmxTUXZRNWh6VE9KaWg5WmlaMVBzc1pXa2ZwVjZkVzhhOHF1X1RR?oc=5",
@@ -1637,6 +1584,37 @@
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager"
+   }
+  },
+  {
+   "id": "bce43b3fbecd",
+   "title": "Sport Ministry invites for prequalification bids for stadium construction, development",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HaENQcXlNSlhmckJKeWExQmJIZ2N1alpINl9YZTQwc01PNnZaNXpjcU0yak5XMnZEQmFtR3FEcW0yelJ4SEVSMVBWYmhNc0tUUW1oMjk0SFBFcTg2TFRJTlkzNy1pQUxCdlE?oc=5",
+   "source": "Argaam",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-11-29T16:47:04Z",
+   "first_seen": "2026-12-13T15:31:57Z",
+   "section": "tenders",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "construction",
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "prequalification"
+    ]
+   },
+   "compliance": [],
+   "lead": "Sport Ministry",
+   "client": "",
+   "why": "Tender in the region: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Ask who handles communications packages.",
+   "contact": {
+    "ask_for": "Procurement / Tenders department (quote the tender reference)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sport%20Ministry%20Procurement"
    }
   },
   {
@@ -2396,9 +2374,11 @@
    "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
-   "score": "low",
+   "score": "medium",
    "country": "UAE",
-   "sectors": [],
+   "sectors": [
+    "hospitality"
+   ],
    "matched": {
     "product": [],
     "trigger": [
@@ -2408,15 +2388,15 @@
    "compliance": [],
    "lead": "ROCAMBOLESCO",
    "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach ROCAMBOLESCO while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach ROCAMBOLESCO while they are still buying.",
    "preview": {
     "excerpt": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/11/Piano-Room-Interiors-5-1-1-1024x678-1.jpg",
     "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Procurement%20Manager"
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -3232,105 +3212,6 @@
    "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "c53819c701b3",
-   "title": "Warwick Al Baha Opens in Saudi Arabia",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNQzAwVkhycWpMUV9jTHVyVDFBYVJ3eDRUTl85RzIxOTRUZGIyNW9oOVV6QV9WQ3h0TlJSNHNITXpiUnZKQk9Kc3NENmVOU3JZU2cwVXdTaUY5MWdYMEJGN1FZNm4tcnIzdFFRSnh1SQ?oc=5",
-   "source": "https://safariindia.com/",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
-   "published": "2026-11-13T09:28:15Z",
-   "first_seen": "2026-11-24T11:25:41Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Saudi Arabia",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Warwick Al Baha",
-   "client": "",
-   "why": "New project in Saudi Arabia: a new site will need communications. Reach Warwick Al Baha while they are still buying.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Warwick%20Al%20Baha%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "50bee628405c",
-   "title": "Longevity and wellness clinic Shookra opens at Andaz Dubai The Palm",
-   "link": "https://www.hoteliermiddleeast.com/news/longevity-and-wellness-clinic-shookra-opens-at-andaz-dubai-the-palm",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The independently operated clinic offers personalised health programmes in the hotel’s former meeting and banquet space",
-   "published": "2026-11-13T08:00:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality",
-    "healthcare"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Shookra",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Shookra while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/news/longevity-and-wellness-clinic-shookra-opens-at-andaz-dubai-the-palm",
-    "excerpt": "The independently operated clinic offers personalised health programmes in the hotel’s former meeting and banquet space"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Shookra%20Pre-opening%20General%20Manager",
-    "website": "https://shookra.com/",
-    "guessed": true,
-    "phone": "+971 50 320 4553",
-    "phone_source": "https://shookra.com/",
-    "email": "information@shookra.com",
-    "email_source": "https://shookra.com/",
-    "contact_page": "https://shookra.com/contact"
-   }
-  },
-  {
-   "id": "16bbf7c4b4bd",
-   "title": "Oman signs multibillion-dollar China investment deals spanning energy, mining and infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbVpTai1kMjdBdEhpcEVVMnBweVdSR3dQQlhfTHZXc254T2RuZGY3RVEzNDNoamx2VkpPdTExM1dtZGRYNmdTOVJlREU5bThQcThqdGtncHZxMTVsM3ROcVkxSGxibkVnWW8ybEZyeXEtVHhjNkVqbXBUR3hfVHZhaTc4aGl3eUVzZUhkLXlNcndSakdCaXFWMGttM1ZxbHZUY1VEVTloSFZUc3FVV0NrT09faDZGd0lMN3d6Q1ExWnZFQlh1bUlFaWI4TW16ajdhTVBEWjZVUGU3eDJtNExaVW12TVE2UHJZWnc0bndKNWhxOGZH?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-13T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager"
    }
   }
  ]
