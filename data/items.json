@@ -1,16 +1,46 @@
 {
- "generated": "2026-12-13T15:31:57Z",
+ "generated": "2026-12-14T16:52:25Z",
  "count": 92,
- "feeds_checked": 40,
+ "feeds_checked": 41,
  "items": [
   {
-   "id": "07581d136418",
-   "title": "Saudi Arabia completes construction of new World Cup stadium as first game revealed",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXQwRnpBaFFoQzF5eEJ2UHlnckpyeXgwY1dLbFRqYW9saEdvSE1nX21jOHFxQUtjbjJNUFhDYVBtNk9rZEc0eDljdzB6bGpWRjRJZUFCQU41UTBFcWhrZTluVVFqVExSYkhGMHhHMGZyOVphaVBUWG12b1F0cTVtMFJUUFE0eU8xaTIxeUFrNFREZTVhaHpOdm1Gb0lCTGJBRE1lZGZNMWp1Y1NZWC0wNXpVQm1fd1BzcEJhMWVCdTV1eG8?oc=5",
-   "source": "Football Ground Guide",
+   "id": "62b7820f0a58",
+   "title": "Royal Hospital International Congress 2026 Opens",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JbjNfbkRaUTJJVUpiRXU1bVRRYWhKMmV5a2R1QUltVDRWTjhScGJRZXlKNVFNeXB6VmhxRWp3R0FPQUR4dkJXdUhsUzdFa21neFRjbDF6b2dxQXBw?oc=5",
+   "source": "وكالة الأنباء العمانية (العمانية)",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-14T12:05:01Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Royal Hospital International Congress 2026",
+   "client": "",
+   "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach Royal Hospital International Congress 2026 while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Royal%20Hospital%20International%20Congress%202026%20Facilities%20Manager"
+   }
+  },
+  {
+   "id": "45f6e5bb677d",
+   "title": "Saudi Arabia opens first stadium for 2034 FIFA World Cup",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWJMZW9vMzAyNHprX2xJN21KZ1NjU0EySXNXMDVJNlFaYzcxSFN6WnVWbk1yeXR5SEdobmNvbGg3N0x1Y194Z25Hd2FwTE1aLThSRFRqUjVlaHNXVWFES2RMcDRQYjF5VXpMeWFDa1ZPZ1h4ZENLazdrZ1RlaHNxNnY1NUwyZC1zUXhpZHlfakZuM3VmcHY0OERDcnRqdDlyeGc?oc=5",
+   "source": "Construction Week Online",
    "feed": "GN: Malls, stadiums, arenas",
    "summary": "",
-   "published": "2026-12-13T07:24:57Z",
+   "published": "2026-12-14T05:58:52Z",
    "first_seen": "2026-12-01T18:37:49Z",
    "section": "awards",
    "score": "medium",
@@ -22,27 +52,159 @@
    "matched": {
     "product": [],
     "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach the company while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
+    "image": "https://www.bing.com/th?id=ONUT.R_YHv9Ap0bmmNa9NGQBk1g&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Saudi Arabia opens the first 2034 World Cup venue in Al Khobar, a 47,000-seat stadium completed in under 2.5 years as bids advance. Saudi Arabia opens first stadium for 2034 FIFA World Cup. 2034 FIFA…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager"
+   }
+  },
+  {
+   "id": "ababe29687d6",
+   "title": "CHAATS, CURRIES AND BURJ KHALIFA VIEWS: THE VEGETARIAN ROOM OPENS AT ADDRESS DUBAI MALL",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU2pkeDdBUEdFbUxpbW0yNHNHZ1pWdDZTN0YweHhJcXNuOEFLVFZMajhoMWNWV0o5cVdZLXdiYTAxOWVmYTN1Wk1hb1BFUmJnZGxmR1d3MkhVVjlDVUNFNU5xM3p2SHg2XzR3dDZJMTZuOW96bElQYzExTU10b0ZXYUZQMTYtRFlwWnRTMmVqeUh6X096MFB0eEdLVWZMMXVnVVdHN0c5UlBUZTJQdF85RXJ3cDJtTzdtMDlj?oc=5",
+   "source": "Hotel & Catering",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-14T05:45:30Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality",
+    "retail"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "THE VEGETARIAN ROOM",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach THE VEGETARIAN ROOM while they are still buying.",
+   "preview": {
+    "url": "https://hotelandcatering.com/news/chaats-curries-and-burj-khalifa-views-the-vegetarian-room-opens-at-address-dubai-mall",
+    "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/VegetarianRoom-99-1-1024x683-1.jpg",
+    "excerpt": "Downtown Dubai has a new place to eat with a view. Last month, Address Dubai Mall opened The Vegetarian Room"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=THE%20VEGETARIAN%20ROOM%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "1f724d49dfb4",
+   "title": "Meraas awards contracts worth to build 402 homes at Nad Al Sheba Gardens",
+   "link": "https://www.zawya.com/en/business/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
+   "source": "ZAWYA",
+   "feed": "Bing: Zawya: contracts",
+   "summary": "Meraas, a member of Dubai Holding Real Estate, has awarded contracts worth over AED1.5 billion to GCC Contracting to build 402 villas and townhouses across Phases 8, 9 and 10 of Nad Al Sheba Gardens.",
+   "image": "https://www.bing.com/th?id=ONUT.OGJwBW5xwxrVg1wTIh_L4w&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-13T18:29:00Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Meraas",
+   "client": "",
+   "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 3,
+   "preview": {
+    "url": "https://www.zawya.com/en/business/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
+    "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
+    "excerpt": "Construction is under way, with completion scheduled for 2028"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Meraas%20Procurement%20Manager",
+    "website": "https://meraas.com/en",
+    "guessed": true,
+    "phone": "+971 4 871 3735",
+    "phone_source": "https://meraas.com/en/contact-us",
+    "email": "customersupport@meraas.ae",
+    "email_source": "https://meraas.com/en/contact-us",
+    "contact_page": "https://meraas.com/en/contact-us"
+   }
+  },
+  {
+   "id": "39da35acc3a6",
+   "title": "Saudi Arabia’s New 47,000-Seat World Cup Stadium Hosts Its First Match",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYjJ2TjVKOWFjWkRiY29BZmwyWVRVSHVRTTBNNHNDalhMbGtnOW5ZY2pub2NFYWJ4Z0hrbkhSOFE0cE5MdzkwQlZIUkxyaDJ0dnJfSU8wRmw5V04yYVNIbjQza3lBNldmUWpvb1h5TQ?oc=5",
+   "source": "https://houseofsaud.com/",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-12T01:21:15Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
      "new build"
     ]
    },
    "compliance": [],
-   "lead": "Ministry",
+   "lead": "",
    "client": "",
-   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach the company while they are still buying.",
-   "also": 3,
-   "preview": {
-    "url": "https://footballgroundguide.com/news/saudi-arabia-completes-construction-of-new-world-cup-stadium-as-first-game-revealed.html",
-    "image": "https://footballgroundguide.com/thumbor/NEfOuNuDC2FimHYE1DpRNkZHubI=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballgroundguide.com%2Fmain%2F2026%2F12%2FA-model-of-the-proposed-Aramco-Stadium-is-seen-inside-the-Saudi-Arabia-World-Cup-bid-exhibition-in-Riyadh-Saudi-Arabia-on-Dec.-11-2024-Photo-by-Wang-Dongzhen-Xinhua-IMAGO.jpg",
-    "excerpt": "Saudi Arabia is set to host World Cup 2034, and a key piece of the groundwork for the tournament has been laid now that the construction of Aramco Stadium has"
-   },
+   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
    "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ministry%20Procurement%20Manager",
-    "website": "https://www.mvcr.cz/",
-    "phone": "+420-974-811-111",
-    "phone_source": "https://www.wikidata.org/wiki/Q11781499",
-    "email": "posta@mvcr.cz",
-    "email_source": "https://www.wikidata.org/wiki/Q11781499"
+    "ask_for": "Operations Manager or Event Production Manager"
+   }
+  },
+  {
+   "id": "c30490ea7788",
+   "title": "Video: Moroccan magician makes history at the opening of Saudi Arabia's first 2034 World Cup stadium",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkb2dfNjFuNjV2emNYXzNuNnM3QnlENkVQRnB0bnlIbXZvbFcwd191bTctVmRGUEFSajM2UThwdFNQYUJTblRwZDR0MnBtNjNrT1pV?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-11T13:43:52Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager"
    }
   },
   {
@@ -71,14 +233,14 @@
    "lead": "Aramco Stadium",
    "client": "",
    "why": "New project in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Reach Aramco Stadium while they are still buying.",
+   "also": 2,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Stadium%20Procurement%20Manager",
     "website": "https://www.aramcostadium.com/",
     "guessed": true,
     "contact_page": "https://www.aramcostadium.com/en/about/contact-us"
-   },
-   "also": 1
+   }
   },
   {
    "id": "364e23b28c9d",
@@ -160,11 +322,47 @@
    }
   },
   {
+   "id": "7a0bde66b25c",
+   "title": "AtkinsRéalis, Middlesex University Dubai sign 5-year deal to develop heat-resilient cities",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmlyYTR6c1ZnMk9Jak1Temc0azBtQ0FBaVVYNWhnX0c2LVB5VXhERVgyX3pDaUV1dFM2c04xZGRrN1d0RHhuMVFWZk1DSkFJVnp2RGYtVENpazRXbDhpRGFLdngwbDQ2VjZVVEpoUTltRWFSaERhemNMZ0F2b2ZvZlBWYVFMZDJrWUV5Q3diY0ZfWlpaVmZqb0JjSTJnRlRRb1E?oc=5",
+   "source": "Construction Week Online",
+   "feed": "GN via Construction Week: awards",
+   "summary": "",
+   "published": "2026-12-10T13:16:36Z",
+   "first_seen": "2026-12-14T16:52:25Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "AtkinsRéalis",
+   "client": "",
+   "why": "AtkinsRéalis just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
+    "image": "https://www.bing.com/th?id=ONUT.s5UR0sU6CPoOy608F3-iMw&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "The five-year partnership will apply AI and geospatial research to improve thermal comfort and climate resilience across Dubai. AtkinsRéalis, Middlesex University Dubai sign 5-year deal to develop ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=AtkinsR%C3%A9alis%20Procurement%20Manager",
+    "website": "http://www.snclavalin.com"
+   }
+  },
+  {
    "id": "38ddd0649eb5",
    "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
    "source": "Construction Week Online",
-   "feed": "GN via Construction Week: awards",
+   "feed": "GN: Oman contracts awarded",
    "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
    "published": "2026-12-10T13:05:30Z",
    "first_seen": "2026-12-10T16:22:04Z",
@@ -241,7 +439,6 @@
    "score": "medium",
    "country": "UAE",
    "sectors": [
-    "hospitality",
     "events"
    ],
    "matched": {
@@ -253,15 +450,15 @@
    "compliance": [],
    "lead": "BEACH CANTEEN",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach BEACH CANTEEN while they are still buying.",
+   "why": "New project in UAE: event operations, stewards and security need radio fleets (rental or purchase). Reach BEACH CANTEEN while they are still buying.",
    "preview": {
     "excerpt": "etisalat Beach Canteen, one of Dubai’s signature outdoor dining and social pop-ups, opens tomorrow, 10 December, at Nessnass Beach, Jumeirah.",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/etisalat-Beach-Canteen-opens-tomorrow-with-international-food-debuts-1024x576.jpg",
     "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEACH%20CANTEEN%20Pre-opening%20General%20Manager",
+    "ask_for": "Operations Manager or Event Production Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEACH%20CANTEEN%20Operations%20Manager",
     "website": "https://www.beachcanteen.ae/",
     "guessed": true,
     "email": "info@beachncanteen.ae",
@@ -662,7 +859,8 @@
     "email": "businessdevelopment@valorhospitality.com",
     "email_source": "https://www.valorhospitality.com/",
     "contact_page": "https://www.valorhospitality.com/contact"
-   }
+   },
+   "also": 1
   },
   {
    "id": "f0b22b98f944",
@@ -1303,14 +1501,14 @@
    "lead": "",
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "The project is scheduled to take 36 months",
     "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
-   }
+   },
+   "also": 2
   },
   {
    "id": "ca85e3499ae6",
@@ -1344,7 +1542,8 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8400afa4dc07",
@@ -2686,7 +2885,7 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "d225ef9c8bbc",
@@ -3035,181 +3234,6 @@
     "image": "https://img.tradearabia.com//source/TA/2026/11/16/TA_20261116085845.jpg",
     "url": "https://tradearabia.com/News/489739/Oman-signs-deals-to-boost-local-energy-manufacturing-supply-chains"
    },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "4d3c42612a19",
-   "title": "Oman likely to award Al Musannah–Barka gas pipeline road project in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaEp5VllBMjhRcWx5R01UUXlaM3puamEtY1ZBdW1yMUp1QTlBa2dtNVF3Z0lTMnJRSlhuRWRJaXd1T2piMGFQUE5mdG9DeV90cFZJbzZhMTZvT2lWdzZkX3VtWGRUQ1ZKTVdlVzk1UFV4QjVKQWUzWXVGN2NISTJKdUl1NTNvODFRa1hPTnlGMXkxNVc5ZktYdWI3bHVnNEsyb3Q0QThCbjU2ckt1WU1hdWc4MXFVQWNjOVNqNnBoRm9oczVEZVdiVg?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T11:38:00Z",
-   "first_seen": "2026-11-24T11:25:41Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "likely to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)"
-   }
-  },
-  {
-   "id": "d5b69f4a9432",
-   "title": "Oman expected to award Food Safety and Quality Centre consultancy contract in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSE1YTGtKb05JX1pLWFQtQzdrdlg3RW5GOGliS01ZRW12NVhocW9WaXY5VktMYVlwVlA4bVRnVllLSWtZd0wwMFdmMEpQWTB2QVY1U3FySEIwbkI4cjNiazhXeV9NalJ4OWJGVzk0cW1jWGhqOTlzRjhzTVBlQjVYeDBURWNlaTFndG5HaTNvM3pDQ2ZGZVItQ2xhTVhQSFNQRUJWSHBUM2pkbDNhMy15RjBlbEFUSlVCdWxseDl3X3dGRjF0WHAtVWhnYU9maHZaQXVFU1pYWQ?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T09:33:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "security"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "expected to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: guards need radios and body cameras on day one. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager"
-   }
-  },
-  {
-   "id": "4593a518610c",
-   "title": "Oman expected to award Khasab Square urban development project in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHUwOUVRUEtYUVJLVGt2QUVBX0tobEVudHhpbU5aRnkyeFNoTEVrNXlqQTRTbGZIVUJzaWxJR0o5WWdFRzI4X0NveW5PelZwYWVlYnM2dlBZeEIxc05mZzQzV0pZRk1MV1k4YVphNGRTUTlQTEpkaDg3MkpxX2hDUXIxT2FBOHBZbU1YSkU0dV9TeGlTU0VETHFPSW0yVmpfNG5EX1g0VXdibWJmdlp5VmkxaHNHNVJLODRpMHhDbmtkWTJRY013?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T09:14:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "development project",
-     "expected to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "aa4975e59211",
-   "title": "Oman likely to award Seeb stormwater drainage project in Q4 2026",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVElxSkZ1UGRKSGZCZTRVQkIta3liU2lMWkE2anMtRVZjS2RSc2tNQUhkTnNVTHRnVDZtdnhpWVkwS2k5UHJpT0ZhcElnTzF3cFdvRUc3NUY2WFVXRTVSOGM0MjU4ekNNRS15VzV2VGgxTC1hNWUxbDhnOGFaTHJPMG5mVlVKQ041aHM3SE52S2tiemdiYXV2c2huYnpyaExJNGpMTkFQMkJKYV9tMjBmUFBNUkluWnM?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T08:28:00Z",
-   "first_seen": "2026-11-24T11:25:41Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "likely to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "03dcdf6993f2",
-   "title": "Oman expected to award Dhahirah Economic Zone infrastructure project in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWRsR3djbW90OUZkOENfVGwweVQ4WWEtc3VKRWtwQ0trcDM2WHBmWmgwWUNTb2dRSWlkakJlbnV1SGRDem9QUXFqLUVtTm5lQnU5djhxcjYxQi1QNEkyNGJ2WW5zSFJBakFUMExKcXRCQnZDWDdMWk9RREpMSjlXdGx6ckNXLXhqaE1fVUY2MjhuZXh0R2E1ajNHRUZ5cEVlR2tmc1N5NnlaVmdXam1yczZkeW1fVHMzTldjZUtqUFJEdkp1VW9SbjVxQk15Xzg?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T08:00:00Z",
-   "first_seen": "2026-11-24T11:33:05Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "expected to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager"
-   }
-  },
-  {
-   "id": "a82438c067e6",
-   "title": "Oman expected to award Sultan Haitham City school project in Q1 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNUpsNW9Rcl9EMExETHhYdmY5VzFFTUhYa1ZJeUlaNXVvbkVuNVBaczVyVUc2Y2RQV0t4TDZmUDgzTzNwRkMyRjFfT3BWaERjR2FwdzN5MjFUdnRsdzdBWVFFYW5XbUhueXBheklhVlR2OWw3Z1c1Q1FjMkxPamdxM1pWblhKTmtaX2FmMjB3MDB5bEw3aDZYaXBaLTZFejZwVFByNXJwLUFDbFZtZUc5MlZSUXZQc29nOTB2ajM3ZG0?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-14T08:00:00Z",
-   "first_seen": "2026-11-24T11:33:05Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "expected to award",
-     "to award"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
    }

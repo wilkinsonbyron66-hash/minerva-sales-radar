@@ -115,6 +115,12 @@
   "name": "Ashoka Buildcon",
   "v": 2
  },
+ "atkinsr alis": {
+  "checked": "2026-12-14T16:52:25Z",
+  "name": "AtkinsRéalis",
+  "v": 2,
+  "website": "http://www.snclavalin.com"
+ },
  "bawan unit": {
   "checked": "2026-12-01T18:37:49Z",
   "name": "Bawan Unit",
@@ -826,6 +832,11 @@
   "v": 2,
   "website": "https://rotana.net/"
  },
+ "royal hospital international congress 2026": {
+  "checked": "2026-12-14T16:52:25Z",
+  "name": "Royal Hospital International Congress 2026",
+  "v": 2
+ },
  "rtcc": {
   "checked": "2026-11-29T09:51:01Z",
   "name": "RTCC",
@@ -901,6 +912,11 @@
  "the red hotel": {
   "checked": "2026-12-11T17:38:38Z",
   "name": "The Red Hotel",
+  "v": 2
+ },
+ "the vegetarian room": {
+  "checked": "2026-12-14T16:52:25Z",
+  "name": "THE VEGETARIAN ROOM",
   "v": 2
  },
  "tivoli": {

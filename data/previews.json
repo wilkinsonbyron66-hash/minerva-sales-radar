@@ -15,20 +15,6 @@
   "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578",
   "v": 2
  },
- "03dcdf6993f2": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "07581d136418": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Saudi Arabia is set to host World Cup 2034, and a key piece of the groundwork for the tournament has been laid now that the construction of Aramco Stadium has",
-  "image": "https://footballgroundguide.com/thumbor/NEfOuNuDC2FimHYE1DpRNkZHubI=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballgroundguide.com%2Fmain%2F2026%2F12%2FA-model-of-the-proposed-Aramco-Stadium-is-seen-inside-the-Saudi-Arabia-World-Cup-bid-exhibition-in-Riyadh-Saudi-Arabia-on-Dec.-11-2024-Photo-by-Wang-Dongzhen-Xinhua-IMAGO.jpg",
-  "snippet": "Saudi Arabia is set to host World Cup 2034, and a key piece of the groundwork for the tournament has been laid now that the construction of Aramco Stadium has ...",
-  "url": "https://footballgroundguide.com/news/saudi-arabia-completes-construction-of-new-world-cup-stadium-as-first-game-revealed.html",
-  "v": 2
- },
  "0cd2d5f4dd01": {
   "b": 1,
   "d": 1,
@@ -55,6 +41,13 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
+  "v": 2
+ },
+ "1f724d49dfb4": {
+  "d": 1,
+  "excerpt": "Construction is under way, with completion scheduled for 2028",
+  "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
+  "url": "https://www.zawya.com/en/business/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
   "v": 2
  },
  "215d26d300a5": {
@@ -149,6 +142,11 @@
   "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
   "v": 2
  },
+ "39da35acc3a6": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "3eb1d87cce53": {
   "d": 1,
   "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
@@ -162,9 +160,12 @@
   "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
   "v": 2
  },
- "4593a518610c": {
+ "45f6e5bb677d": {
   "b": 1,
-  "tries": 2,
+  "d": 1,
+  "snippet": "Saudi Arabia opens the first 2034 World Cup venue in Al Khobar, a 47,000-seat stadium completed in under 2.5 years as bids advance. Saudi Arabia opens first stadium for 2034 FIFA World Cup. 2034 FIFA ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.R_YHv9Ap0bmmNa9NGQBk1g&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
   "v": 2
  },
  "46d7985584bd": {
@@ -186,11 +187,6 @@
   "excerpt": "The project is scheduled to take 36 months",
   "image": "",
   "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
-  "v": 2
- },
- "4d3c42612a19": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "50d3e77b0e84": {
@@ -231,6 +227,11 @@
   "snippet": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the ...",
   "thumb": "https://www.bing.com/th?id=ONUT.-_23AnD4u4fwYG6U_XNG5g&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai",
+  "v": 2
+ },
+ "62b7820f0a58": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "64d282ee88f5": {
@@ -282,6 +283,14 @@
  "77f032be0cec": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "7a0bde66b25c": {
+  "b": 1,
+  "d": 1,
+  "snippet": "The five-year partnership will apply AI and geospatial research to improve thermal comfort and climate resilience across Dubai. AtkinsRéalis, Middlesex University Dubai sign 5-year deal to develop ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.s5UR0sU6CPoOy608F3-iMw&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
   "v": 2
  },
  "7c0e76609127": {
@@ -417,17 +426,7 @@
   "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
   "v": 2
  },
- "a82438c067e6": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "a9279a61449a": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "aa4975e59211": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -435,6 +434,16 @@
  "ab2e42f331f9": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "ababe29687d6": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Downtown Dubai has a new place to eat with a view. Last month, Address Dubai Mall opened The Vegetarian Room",
+  "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/VegetarianRoom-99-1-1024x683-1.jpg",
+  "snippet": "Downtown Dubai has a new place to eat with a view. Last month, Address Dubai Mall opened The Vegetarian Room in its new location, where every dish on the menu is vegetarian and every table looks out ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.KR3ylVeptj2wPqFqe5JnOQ&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://hotelandcatering.com/news/chaats-curries-and-burj-khalifa-views-the-vegetarian-room-opens-at-address-dubai-mall",
   "v": 2
  },
  "acf50e0584d4": {
@@ -468,7 +477,7 @@
  },
  "bce43b3fbecd": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "bd04d49c8663": {
@@ -488,6 +497,11 @@
   "snippet": "Professional Communication Corporation – Nedaa, the sole and exclusive security network provider for the Government of Dubai, has announced its participation in GITEX GLOBAL 2026, taking place from 8 ...",
   "thumb": "https://www.bing.com/th?id=ONUT.OHuAg0_u448f-JTE3-3DKA&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
+  "v": 2
+ },
+ "c30490ea7788": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "ca85e3499ae6": {
@@ -537,11 +551,6 @@
   "excerpt": "Financial services licensing expected in early 2027",
   "image": "https://www.thenationalnews.com/resizer/v2/NH2XQQV7SNHA3CQNVPGZNWEIDE.jpg?auth=c3acd1fc898be90d28454bfa4474326e2cb79de2559094a887bb522ea59c10bd&focal=1125%2C571&width=1200&height=630",
   "url": "https://www.thenationalnews.com/business/economy/2026/11/24/omans-new-financial-centre-registers-first-companies-as-it-prepares-to-open/",
-  "v": 2
- },
- "d5b69f4a9432": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "d9a4a0a22eb9": {
