@@ -15,6 +15,22 @@
   "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578",
   "v": 2
  },
+ "04b1f2051c8e": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/emaar-signs-alibaba-cloud-deal-to-speed-ai-and-cloud-overhaul",
+  "v": 2
+ },
+ "0a358b8881e1": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Located in the Northern Central Area, close to the Prophet’s Mosque",
+  "image": "https://media.zawya.com/prod/images/gm_preview/c0d65a08ec10-dsdfs.jpg",
+  "snippet": "The award-winning Sheraton Madinah Hotel by TAIBA is now complete and has officially opened in Madinah, Saudi Arabia, bringing SSH’s architectural vision to life and introducing a distinctive addition ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.O4xpt8yzdIKor0OGG_I-KQ&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.zawya.com/en/press-release/ssh-designed-sheraton-madinah-hotel-opens-its-doors-in-saudi-arabia-2945558",
+  "v": 2
+ },
  "0cd2d5f4dd01": {
   "b": 1,
   "d": 1,
@@ -25,11 +41,10 @@
   "url": "https://www.zawya.com/en/press-release/africa-press-releases/woodside-petrosen-and-ministry-of-energy-sign-memorandum-of-understanding-mou-to-advance-sangomar-phase-2-at-msgbc-oil-gas-power-2026-2749734",
   "v": 2
  },
- "183cd29b1e70": {
+ "1bd44a81ff23": {
   "d": 1,
-  "excerpt": "Oman has signed a series of cooperation programmes with major energy and industrial companies to strengthen local manufacturing, develop national suppliers and increase the use of Omani products in…",
-  "image": "https://img.tradearabia.com//source/TA/2026/11/16/TA_20261116085845.jpg",
-  "url": "https://tradearabia.com/News/489739/Oman-signs-deals-to-boost-local-energy-manufacturing-supply-chains",
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/dubai-metro-blue-line-what-the-new-trains-will-look-like-ahead-of-2029-opening",
   "v": 2
  },
  "1ea59264d555": {
@@ -43,13 +58,6 @@
   "url": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
   "v": 2
  },
- "1f724d49dfb4": {
-  "d": 1,
-  "excerpt": "Construction is under way, with completion scheduled for 2028",
-  "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
-  "url": "https://www.zawya.com/en/business/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
-  "v": 2
- },
  "215d26d300a5": {
   "b": 1,
   "d": 1,
@@ -60,9 +68,10 @@
   "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/",
   "v": 2
  },
- "266efad97be1": {
-  "b": 1,
-  "tries": 2,
+ "25076c1f44d9": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/saudi-gigaproject-faena-opens-first-middle-east-resort-on-red-sea-globals-shura-island",
   "v": 2
  },
  "2821acd9d349": {
@@ -114,6 +123,13 @@
   "url": "https://www.constructionweekonline.com/news/dubai-meraas-awards-aed-510mn-contract-for-236-home-nourelle-project",
   "v": 2
  },
+ "33385c4cd354": {
+  "d": 1,
+  "excerpt": "Integrated medical complex named after His Highness Sheikh Mohammed bin Rashid Al Maktoum",
+  "image": "https://media.zawya.com/prod/images/gm_preview/ca4a4c324abd-preview.webp",
+  "url": "https://www.zawya.com/en/press-release/companies-news/with-a-major-aed-320mln-contribution-from-mbrgi-the-magdi-yacoub-global-heart-centre-officially-opens-in-cairo-2955914",
+  "v": 2
+ },
  "337c3d1bdc70": {
   "d": 1,
   "tries": 1,
@@ -144,7 +160,7 @@
  },
  "39da35acc3a6": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "3eb1d87cce53": {
@@ -158,21 +174,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
-  "v": 2
- },
- "45f6e5bb677d": {
-  "b": 1,
-  "d": 1,
-  "snippet": "Saudi Arabia opens the first 2034 World Cup venue in Al Khobar, a 47,000-seat stadium completed in under 2.5 years as bids advance. Saudi Arabia opens first stadium for 2034 FIFA World Cup. 2034 FIFA ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.R_YHv9Ap0bmmNa9NGQBk1g&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
-  "v": 2
- },
- "46d7985584bd": {
-  "d": 1,
-  "excerpt": "A major unit of Abu Dhabi National Oil Company, ADNOC Gas had awarded Wison Engineering the $3.9 billion EPC contract in August",
-  "image": "https://media.zawya.com/prod/images/gm_preview/f3f63b01b182-adnoc-trading-usa.webp",
-  "url": "https://www.zawya.com/en/business/wison-breaks-ground-on-key-adnoc-gas-facility-in-abu-dhabi-2277459",
   "v": 2
  },
  "4703bfaf1aa1": {
@@ -219,6 +220,18 @@
   "tries": 2,
   "v": 2
  },
+ "5dd58323ff48": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/saudi-arabia-qualifies-15-bidders-for-national-waste-management-project",
+  "v": 2
+ },
+ "612effe39a10": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
+  "v": 2
+ },
  "6265677cfde6": {
   "b": 1,
   "d": 1,
@@ -231,7 +244,7 @@
  },
  "62b7820f0a58": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "64d282ee88f5": {
@@ -274,23 +287,15 @@
   "tries": 2,
   "v": 2
  },
- "7239d9f09c60": {
+ "773f1a35989d": {
   "d": 1,
   "tries": 1,
-  "url": "https://www.constructionweekonline.com/news/etihad-rail-to-open-two-new-passenger-stations-in-abu-dhabi-today",
+  "url": "https://www.constructionweekonline.com/news/modon-unveils-1-3-million-sqm-masterplan-in-abu-dhabi",
   "v": 2
  },
  "77f032be0cec": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "7a0bde66b25c": {
-  "b": 1,
-  "d": 1,
-  "snippet": "The five-year partnership will apply AI and geospatial research to improve thermal comfort and climate resilience across Dubai. AtkinsRéalis, Middlesex University Dubai sign 5-year deal to develop ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.s5UR0sU6CPoOy608F3-iMw&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
   "v": 2
  },
  "7c0e76609127": {
@@ -304,6 +309,12 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
+  "v": 2
+ },
+ "80e4178bb1b3": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
   "v": 2
  },
  "8400afa4dc07": {
@@ -329,6 +340,11 @@
   "url": "https://gulfnews.com/uae/health/american-hospital-dubai-to-open-three-new-healthcare-facilities-at-dubai-science-park-1.500748768",
   "v": 2
  },
+ "881401e88c4e": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "895e499c6c77": {
   "d": 1,
   "excerpt": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing",
@@ -344,6 +360,12 @@
   "snippet": "Valor Hospitality Partners has opened the Middle East’s first Apartment Collection by Hilton in Downtown Dubai, marking the hospitality management company's third hotel opening in the region this year ...",
   "thumb": "https://www.bing.com/th?id=ONUT.Mub6mLCFaC-9KgsP_YXOdg&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.ttnworldwide.com/ArticleTA/490948/valor-hospitality-opens-middle-east%E2%80%99s-first-apartment-collection-by-hilton-in-dubai",
+  "v": 2
+ },
+ "95fe8e7ff37a": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/sharjah-opens-access-roads-to-etihad-rail-station-in-university-city",
   "v": 2
  },
  "965e8bf8e669": {
@@ -426,6 +448,12 @@
   "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
   "v": 2
  },
+ "a678776da02d": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/aldar-launches-8-2bn-dubai-masterplan-its-biggest-city-project",
+  "v": 2
+ },
  "a9279a61449a": {
   "b": 1,
   "tries": 2,
@@ -470,6 +498,12 @@
   "tries": 2,
   "v": 2
  },
+ "b7c81180d389": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/cheval-collection-to-open-its-largest-property-worldwide-in-dubai-with-302-branded-residences",
+  "v": 2
+ },
  "bb882615b6a3": {
   "b": 1,
   "tries": 2,
@@ -501,7 +535,7 @@
  },
  "c30490ea7788": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "ca85e3499ae6": {
@@ -517,6 +551,12 @@
   "image": "",
   "snippet": "The rooftop dining destination will join Japanese eatery Sumosan as part of the all-star restaurant line-up at The Unexpected Al Marjan Island Hotel & Residences Ras Al Khaimah’s restaurant scene is ...",
   "url": "https://www.msn.com/en-ae/foodanddrink/other/peruvian-hotspot-coya-to-open-in-ras-al-khaimah/ar-AA2j6tBm",
+  "v": 2
+ },
+ "cd3a0698255a": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
   "v": 2
  },
  "cebd276fb36a": {
@@ -580,6 +620,12 @@
   "tries": 2,
   "v": 2
  },
+ "e21b0bc3ed0d": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/guggenheim-abu-dhabi-officially-opens-marking-milestone-for-saadiyat-cultural-district",
+  "v": 2
+ },
  "e34cbcccb940": {
   "b": 1,
   "tries": 2,
@@ -602,9 +648,23 @@
   "url": "https://www.constructionweekonline.com/analysis/saadiyat-records-aed18-69bn-in-sales-ahead-of-guggenheim-abu-dhabi-opening",
   "v": 2
  },
- "f0b22b98f944": {
-  "b": 1,
-  "tries": 2,
+ "f3d190e95d18": {
+  "d": 1,
+  "excerpt": "The hotel distribution landscape is evolving beyond traditional online travel agencies (OTAs) and direct booking platforms. As digital ecosystems expand into travel, mobility, payments and lifestyle…",
+  "image": "https://storage.googleapis.com/stateless-www-live-traveldailymedia/2026/12/16eee359-shutterstock_2084793091-scaled.webp",
+  "url": "https://www.traveldailymedia.com/beyond-otas-how-superapps-are-creating-new-hotel-booking-and-distribution-opportunities/",
+  "v": 2
+ },
+ "f48626b0d1a4": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/rove-launches-its-first-branded-residences-in-oman",
+  "v": 2
+ },
+ "f5ed170992aa": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/news/uae-secures-43-2bn-in-water-financing-as-un-conference-opens-in-abu-dhabi",
   "v": 2
  },
  "f6f6ed689d19": {
@@ -620,6 +680,13 @@
  "f8273b8cbbf2": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "fbc39515da00": {
+  "d": 1,
+  "excerpt": "Construction is under way, with completion scheduled for 2028",
+  "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
+  "url": "https://www.zawya.com/en/business/construction/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
   "v": 2
  },
  "fca7a8a05ce7": {

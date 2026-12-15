@@ -60,6 +60,18 @@
   "name": "Al Zahra Hospital Dubai",
   "v": 2
  },
+ "aldar": {
+  "checked": "2026-12-15T21:12:34Z",
+  "contact_page": "https://www.aldar.com/en/contact-us",
+  "email": "sales@aldar.com\\\\\\",
+  "email_source": "https://www.aldar.com/en/contact-us",
+  "guessed": true,
+  "name": "Aldar",
+  "phone": "+971 2 672 5327",
+  "phone_source": "https://www.aldar.com/en/contact-us",
+  "v": 2,
+  "website": "https://www.aldar.com/en"
+ },
  "altec": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Altec",
@@ -202,6 +214,16 @@
   "name": "Cenomi Centers",
   "v": 2
  },
+ "cheval collection": {
+  "checked": "2026-12-15T21:12:34Z",
+  "contact_page": "https://www.chevalcollection.com/en/contact/",
+  "guessed": true,
+  "name": "Cheval Collection",
+  "phone": "+44 020 7341 7052",
+  "phone_source": "https://www.chevalcollection.com/en/",
+  "v": 2,
+  "website": "https://www.chevalcollection.com/en/"
+ },
  "cheval south bay": {
   "checked": "2026-11-24T11:25:41Z",
   "guessed": true,
@@ -327,6 +349,17 @@
   "name": "Egyptian group Madkour",
   "v": 2
  },
+ "emaar": {
+  "checked": "2026-12-15T21:12:34Z",
+  "contact_page": "https://www.emaar.com/en/contact-us",
+  "email": "enquiries@emaar.com",
+  "email_source": "https://www.emaar.com/en",
+  "name": "Emaar",
+  "phone": "+971 4 366 1688",
+  "phone_source": "https://www.emaar.com/en/contact-us",
+  "v": 2,
+  "website": "https://www.emaar.com"
+ },
  "emaar development": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Emaar Development",
@@ -369,6 +402,15 @@
   "name": "Etihad Rail",
   "v": 2,
   "website": "https://www.etihadrail.ae/"
+ },
+ "faena": {
+  "checked": "2026-12-15T21:12:34Z",
+  "contact_page": "https://www.faena.com/contact-us",
+  "name": "FAENA",
+  "phone": "+966 14 5050 300",
+  "phone_source": "https://www.faena.com/contact-us",
+  "v": 2,
+  "website": "https://www.faena.com"
  },
  "faena the red sea": {
   "checked": "2026-12-08T12:49:15Z",
@@ -444,6 +486,11 @@
   "name": "Grand Hyatt The Red Sea",
   "v": 2,
   "website": "https://www.hyatt.com/grand-hyatt/en-US/rsigh-grand-hyatt-the-red-sea"
+ },
+ "guggenheim abu dhabi": {
+  "checked": "2026-12-15T21:12:34Z",
+  "name": "Guggenheim Abu Dhabi",
+  "v": 2
  },
  "hilton": {
   "checked": "2026-12-08T12:49:15Z",
@@ -638,6 +685,16 @@
   "v": 2,
   "website": "https://www.mvcr.cz/"
  },
+ "modon": {
+  "checked": "2026-12-15T21:12:34Z",
+  "contact_page": "https://www.modon.com/contact-us",
+  "guessed": true,
+  "name": "Modon",
+  "phone": "80066366",
+  "phone_source": "https://www.modon.com/contact-us",
+  "v": 2,
+  "website": "https://www.modon.com/"
+ },
  "motorola solutions": {
   "checked": "2026-11-24T08:44:46Z",
   "contact_page": "https://support.motorolasolutions.com/s/contact-us?language=en_US&region=NA",
@@ -825,12 +882,28 @@
   "name": "ROCAMBOLESCO",
   "v": 2
  },
+ "rosewood hotel group": {
+  "checked": "2026-12-15T21:12:34Z",
+  "name": "Rosewood Hotel Group",
+  "v": 2,
+  "website": "https://www.rosewoodhotelgroup.com"
+ },
  "rotana": {
   "checked": "2026-11-24T08:44:46Z",
   "contact_page": "https://rotana.net/en/contactus",
   "name": "Rotana",
   "v": 2,
   "website": "https://rotana.net/"
+ },
+ "rove": {
+  "checked": "2026-12-15T21:12:34Z",
+  "email": "cancelleria@roveredo.ch",
+  "email_source": "https://www.roveredo.ch",
+  "name": "Rove",
+  "phone": "+41918203311",
+  "phone_source": "https://www.roveredo.ch",
+  "v": 2,
+  "website": "https://www.roveredo.ch"
  },
  "royal hospital international congress 2026": {
   "checked": "2026-12-14T16:52:25Z",
@@ -907,6 +980,11 @@
  "sport ministry": {
   "checked": "2026-12-13T15:31:57Z",
   "name": "Sport Ministry",
+  "v": 2
+ },
+ "ssh designed sheraton madinah hotel": {
+  "checked": "2026-12-15T21:12:34Z",
+  "name": "SSH-designed Sheraton Madinah Hotel",
   "v": 2
  },
  "the red hotel": {
