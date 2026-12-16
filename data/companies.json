@@ -30,6 +30,11 @@
   "v": 2,
   "website": "https://www.alashram.ae/en/index.php"
  },
+ "al kamil 1": {
+  "checked": "2026-12-16T13:11:07Z",
+  "name": "Al-Kamil 1",
+  "v": 2
+ },
  "al maktoum": {
   "checked": "2026-11-26T10:27:26Z",
   "name": "Al Maktoum",
@@ -253,6 +258,11 @@
   "v": 2,
   "website": "https://www.clevelandclinicabudhabi.ae/"
  },
+ "construction": {
+  "checked": "2026-12-16T13:11:07Z",
+  "name": "Construction",
+  "v": 2
+ },
  "coya": {
   "checked": "2026-12-09T14:16:06Z",
   "name": "COYA",
@@ -363,6 +373,11 @@
  "emaar development": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Emaar Development",
+  "v": 2
+ },
+ "emirates stallions": {
+  "checked": "2026-12-16T13:11:07Z",
+  "name": "Emirates Stallions",
   "v": 2
  },
  "emiratisation": {
@@ -905,6 +920,11 @@
   "v": 2,
   "website": "https://www.roveredo.ch"
  },
+ "royal development holding": {
+  "checked": "2026-12-16T13:11:07Z",
+  "name": "Royal Development Holding",
+  "v": 2
+ },
  "royal hospital international congress 2026": {
   "checked": "2026-12-14T16:52:25Z",
   "name": "Royal Hospital International Congress 2026",
@@ -1105,6 +1125,11 @@
  "xinran group": {
   "checked": "2026-11-24T11:33:05Z",
   "name": "Xinran Group",
+  "v": 2
+ },
+ "york s the carlyle hotel": {
+  "checked": "2026-12-16T13:11:07Z",
+  "name": "York's The Carlyle Hotel",
   "v": 2
  }
 }
