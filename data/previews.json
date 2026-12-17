@@ -6,6 +6,11 @@
   "url": "https://www.omanobserver.om/article/1200904/oman/sayyid-bilarab-launches-muscat-downtown-project",
   "v": 2
  },
+ "021670756643": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "02d4ea680708": {
   "b": 1,
   "d": 1,
@@ -58,6 +63,11 @@
   "url": "https://www.hoteliermiddleeast.com/news/jumeirah-al-qasr-to-open-provencal-restaurant-villa-marie-in-december",
   "v": 2
  },
+ "20b86c54c975": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "215d26d300a5": {
   "b": 1,
   "d": 1,
@@ -106,15 +116,6 @@
   "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
   "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
   "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
-  "v": 2
- },
- "318d3010c196": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies…",
-  "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-160488,resizemode-75,msid-135925435/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes.jpg",
-  "snippet": "India's state-run oil companies will import approximately 2.75 million metric tons of US liquefied petroleum gas in 2027. They have awarded a joint tender to Saudi Aramco, Chevron, TotalEnergies ...",
-  "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-awards-2027-us-lpg-import-deal-to-saudi-aramco-chevron-totsa-and-vitol-for-2-75-million-tonnes/articleshow/135925435.cms",
   "v": 2
  },
  "32b3ac0ce91a": {
@@ -204,16 +205,6 @@
   "url": "https://www.gdnonline.com/Details/1416053/Emirates-Stallions-unit-awards-contracts-for-Al-Reem-Island-residences",
   "v": 2
  },
- "56a773f312e8": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "From the UAE's first Six Senses to a three-room guesthouse in a former heritage building, these are the 2026 hotel openings in the UAE we can't wait to check into",
-  "image": "https://media.cntravellerme.com/photos/6ad61bb759f40f3769494882/16:9/w_1280,c_limit/005eGranMeliaDubai-General%20Aerial%20Rendering.jpg",
-  "snippet": "From the UAE's first Six Senses to a three-room guesthouse in a former heritage building, these are the 2026 hotel openings in the UAE we can't wait to check into ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.dxW2hNzRSykksnZhj7JwMw&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.cntravellerme.com/story/these-are-the-new-uae-hotel-openings-on-our-editors-must-visit-list",
-  "v": 2
- },
  "579ead2e5132": {
   "b": 1,
   "d": 1,
@@ -229,11 +220,6 @@
   "tries": 2,
   "v": 2
  },
- "590af7eaf2b7": {
-  "b": 1,
-  "tries": 1,
-  "v": 2
- },
  "5dd58323ff48": {
   "d": 1,
   "tries": 1,
@@ -244,6 +230,16 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
+  "v": 2
+ },
+ "61e3480acb18": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
+  "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
+  "snippet": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.KwDPC3YPj41qFOVfPMUcRA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
   "v": 2
  },
  "6265677cfde6": {
@@ -269,6 +265,20 @@
   "snippet": "Egyptian engineering group, Madkour Projects, has secured a contract from Oman Electricity Transmission Company (OETC), a member of Nama Group, to build a 400 kV grid station at Sadaf in Al Wusta ...",
   "thumb": "https://www.bing.com/th?id=ONUT.3EGLIjceGLNE6fTBgF0Ftg&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://powerline.net.in/news/omans-madkour-projects-wins-contract-to-build-400-kv-grid-station-at-sadaf-12839438",
+  "v": 2
+ },
+ "673e862d8587": {
+  "b": 1,
+  "d": 1,
+  "snippet": "Dec. 09 Evercore ISI Adjusts Price Target on Motorola Solutions to $625 From $575 MT Dec. 08 Northcoast Downgrades Motorola Solutions to Neutral From Buy MT Dec. 03 Motorola Solutions Insider Sold ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.marketscreener.com/news/motorola-solutions-wins-a-us-military-counter-drone-contract-worth-up-to-200-million-with-an-order-ce7850dcdd8cf027",
+  "v": 2
+ },
+ "68b4ed875874": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
   "v": 2
  },
  "68ec458f45fe": {
@@ -513,6 +523,13 @@
   "url": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581",
   "v": 2
  },
+ "b22d5b9fb24d": {
+  "d": 1,
+  "excerpt": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North",
+  "image": "https://media.zawya.com/prod/images/gm_preview/e882303ed362-main-works-award-press-image.jpg",
+  "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-awards-main-construction-contracts-on-al-reem-island-with-a-combined-value-exceeding-aed-1bln-2976752",
+  "v": 2
+ },
  "b36eb4fa8b95": {
   "d": 1,
   "excerpt": "Two combined-cycle gas turbine plants will add 2,577 MW of generation capacity to Oman’s electricity network",
@@ -592,13 +609,6 @@
   "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
   "v": 2
  },
- "cebd276fb36a": {
-  "b": 1,
-  "d": 1,
-  "snippet": "MGM Dubai, a massive island resort based off the coast of Umm Suqeim Beach, will bring together three of the world's biggest hotel brands in one space.",
-  "url": "https://www.timeoutdubai.com/news/mgm-dubai-island-project",
-  "v": 2
- },
  "d225ef9c8bbc": {
   "b": 1,
   "tries": 2,
@@ -669,6 +679,13 @@
   "tries": 2,
   "v": 2
  },
+ "e8ddb8b61276": {
+  "d": 1,
+  "excerpt": "The projects stem from an engineering, procurement and construction (EPC) contract awarded by be’ah to Veolia in December 2024",
+  "image": "",
+  "url": "https://www.zawya.com/en/business/commodities/oman-turns-landfill-methane-into-renewable-electricity-2996449",
+  "v": 2
+ },
  "eb637c194a1d": {
   "d": 1,
   "tries": 1,
@@ -681,21 +698,16 @@
   "url": "https://www.constructionweekonline.com/analysis/saadiyat-records-aed18-69bn-in-sales-ahead-of-guggenheim-abu-dhabi-opening",
   "v": 2
  },
- "f20305b792cd": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North",
-  "image": "https://media.zawya.com/prod/images/gm_preview/e882303ed362-main-works-award-press-image.jpg",
-  "snippet": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.eJ5YMGG1naq0TAg4NUEMGg&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-awards-main-construction-contracts-on-al-reem-island-with-a-combined-value-exceeding-aed-1bln-2976752",
-  "v": 2
- },
  "f3d190e95d18": {
   "d": 1,
   "excerpt": "The hotel distribution landscape is evolving beyond traditional online travel agencies (OTAs) and direct booking platforms. As digital ecosystems expand into travel, mobility, payments and lifestyle…",
   "image": "https://storage.googleapis.com/stateless-www-live-traveldailymedia/2026/12/16eee359-shutterstock_2084793091-scaled.webp",
   "url": "https://www.traveldailymedia.com/beyond-otas-how-superapps-are-creating-new-hotel-booking-and-distribution-opportunities/",
+  "v": 2
+ },
+ "f3f7e2d9e60c": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "f48626b0d1a4": {

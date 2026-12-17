@@ -89,6 +89,11 @@
   "v": 2,
   "website": "https://patientportal.ahdubai.com/"
  },
+ "apartment collection by hilton": {
+  "checked": "2026-12-17T08:03:18Z",
+  "name": "Apartment Collection by Hilton",
+  "v": 2
+ },
  "arabia": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Arabia",
@@ -126,6 +131,11 @@
   "phone_source": "https://www.armanihotels.com/en",
   "v": 2,
   "website": "https://www.armanihotels.com/en"
+ },
+ "ascott": {
+  "checked": "2026-12-17T08:03:18Z",
+  "name": "Ascott",
+  "v": 2
  },
  "ashoka buildcon": {
   "checked": "2026-11-24T08:44:46Z",
@@ -213,6 +223,14 @@
   "checked": "2026-11-24T08:44:46Z",
   "name": "Capella Hotel Group",
   "v": 2
+ },
+ "carlyle": {
+  "checked": "2026-12-17T08:03:18Z",
+  "name": "Carlyle",
+  "phone": "+1 202 729 5626",
+  "phone_source": "https://www.wikidata.org/wiki/Q926806",
+  "v": 2,
+  "website": "http://www.carlyle.com"
  },
  "cenomi centers": {
   "checked": "2026-11-24T08:44:46Z",
@@ -548,6 +566,11 @@
   "phone_source": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
   "v": 2,
   "website": "https://www.ihgplc.com/en/"
+ },
+ "it": {
+  "checked": "2026-12-17T08:03:18Z",
+  "name": "IT",
+  "v": 2
  },
  "italian": {
   "checked": "2026-11-28T09:47:36Z",
