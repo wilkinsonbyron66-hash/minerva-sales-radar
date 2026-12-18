@@ -992,6 +992,11 @@
   "v": 2,
   "website": "https://shookra.com/"
  },
+ "singaporean hotelier ascott": {
+  "checked": "2026-12-18T07:44:43Z",
+  "name": "Singaporean Hotelier Ascott",
+  "v": 2
+ },
  "six senses": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Six Senses",
@@ -1055,6 +1060,11 @@
  "truckoman": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Truckoman",
+  "v": 2
+ },
+ "uae backed": {
+  "checked": "2026-12-18T07:44:43Z",
+  "name": "UAE-backed",
   "v": 2
  },
  "uae business capella hotel group": {
@@ -1153,6 +1163,11 @@
  "york s the carlyle hotel": {
   "checked": "2026-12-16T13:11:07Z",
   "name": "York's The Carlyle Hotel",
+  "v": 2
+ },
+ "z zen": {
+  "checked": "2026-12-18T07:44:43Z",
+  "name": "ZāZEN",
   "v": 2
  }
 }

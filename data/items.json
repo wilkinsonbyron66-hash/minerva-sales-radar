@@ -1,8 +1,108 @@
 {
- "generated": "2026-12-17T08:03:18Z",
- "count": 111,
- "feeds_checked": 43,
+ "generated": "2026-12-18T07:44:43Z",
+ "count": 114,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "4146b6893fd2",
+   "title": "ZāZEN awards construction contract for Dubai South residential project",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZjcxNEZ6cTBlRWdJWjZnUXRLdGRkN1hIWEsyV2RLc25UYUw0c3NVSmYwSXNLVmg3dHJ3cFFWWXRudl92TWVKcTNuZnFUT1N1WnpIMWQ2czdwWWRjV0pXWWhwS0NxUnlpTVE5Ny1JRU1YblhfUWRzOUJoU0ZnbTlRTWswMkIyMVY3MGtMOE9fWVAtTU9Dd3AwRG1qMjcyNzJCYmp2R041Ti16Rkk0Y3VxaTdYX21xbXdQWXdRODJtZmZ5NFU?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-12-18T05:46:00Z",
+   "first_seen": "2026-12-18T07:44:43Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "ZāZEN",
+   "client": "",
+   "why": "ZāZEN just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.zawya.com/en/business/construction/zazen-awards-construction-contract-for-dubai-south-residential-project-3034431",
+    "excerpt": "With construction expected to commence in February, the development moves closer to execution as the district continues to establish itself as one of ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Z%C4%81ZEN%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "37605dafa721",
+   "title": "Singaporean Hotelier Ascott Opens Its First All-Villa Hotel in Riyadh",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemhRdm80aDc4cUlzZjN2N2lMcmJDaVZSRUJ3T19KQU9DMk1LaHhQMGQ1TmtkTG9lcDYwekhVTldyVUxXa3BWWmxJLV9pMWZHakJIZzhabElfRndHaVJOWnlhTVYzaUlzY0NwaDRjUW8tYnhhaXgtUTd3bE9jcFk4Mm9KTFZocTBHVWdkN0xsSnNkZk9yV3QwaEswMV9nZ292VFUwNg?oc=5",
+   "source": "CairoScene",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development",
+   "published": "2026-12-17T13:09:52Z",
+   "first_seen": "2026-12-17T08:03:18Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Singaporean Hotelier Ascott",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Singaporean Hotelier Ascott while they are still buying.",
+   "direct_url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
+   "also": 1,
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
+    "excerpt": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Singaporean%20Hotelier%20Ascott%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "da5ecf9cd1b2",
+   "title": "World’s largest Sofitel opens its first tower in Makkah",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2Z4VFhIVnRhOTlSMHlyN0U0Vmx5NWJCLUR4dHFYZGhGVFNUOTlpcjlqZElVbzQwakF6V3BmaVN5M2sxVXBLM0lNVEdiTEEwX1JLWDV0NVV0ZENBZUFxM0d3WThOVE1jQTZ0RmVEb0tXcEFUZE0wWDd6ck9YcExiQVpjRkI3QjctMzF6NVRMZVUtbm80Vl9nRG1n?oc=5",
+   "source": "Hotelier Middle East",
+   "feed": "GN via Hotelier ME: openings",
+   "summary": "",
+   "published": "2026-12-17T13:05:37Z",
+   "first_seen": "2026-12-18T07:44:43Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Saudi Arabia",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Sofitel",
+   "client": "",
+   "why": "New project in Saudi Arabia: a new site will need communications. Reach Sofitel while they are still buying.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sofitel%20Procurement%20Manager",
+    "website": "https://sofitel.accor.com",
+    "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
+   }
+  },
   {
    "id": "e8ddb8b61276",
    "title": "Oman turns landfill methane into renewable electricity",
@@ -31,8 +131,8 @@
    "client": "",
    "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.zawya.com/en/business/commodities/oman-turns-landfill-methane-into-renewable-electricity-2996449",
-    "excerpt": "The projects stem from an engineering, procurement and construction (EPC) contract awarded by be’ah to Veolia in December 2024"
+    "excerpt": "The projects stem from an engineering, procurement and construction (EPC) contract awarded by be’ah to Veolia in December 2024",
+    "url": "https://www.zawya.com/en/business/commodities/oman-turns-landfill-methane-into-renewable-electricity-2996449"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
@@ -102,11 +202,11 @@
    "lead": "Carlyle",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
-   "also": 3,
+   "also": 2,
    "preview": {
-    "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
+    "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
     "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
-    "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…"
+    "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -114,6 +214,36 @@
     "website": "http://www.carlyle.com",
     "phone": "+1 202 729 5626",
     "phone_source": "https://www.wikidata.org/wiki/Q926806"
+   }
+  },
+  {
+   "id": "9d42f2edebd9",
+   "title": "UAE-backed heart hospital opens in Cairo",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlNUUXhkU1pySkMzNk9QY3N3eFRpY3MtVDM5TkRJUEtoS25XalFBa3BNVkkyQ2R3X01XVVFDWnlvWlA2bldBUF9faGVsdmNEM295aS1STUtYQzdKMmFLMG8tQnhPbXY5ZTdJNGVqcDVqSWdxZWFxeEtsWmEtSHlTVDdoY3R5ek8xaGc1MnN5aktyUQ?oc=5",
+   "source": "The National",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-16T14:27:00Z",
+   "first_seen": "2026-12-18T07:44:43Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "UAE-backed",
+   "client": "",
+   "why": "New project in UAE: hospital security, porters and facilities teams use radios. Reach UAE-backed while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UAE-backed%20Facilities%20Manager"
    }
   },
   {
@@ -145,9 +275,9 @@
    "why": "Royal Development Holding just won work in the region: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
    "also": 1,
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-awards-main-construction-contracts-on-al-reem-island-with-a-combined-value-exceeding-aed-1bln-2976752",
+    "excerpt": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North",
     "image": "https://media.zawya.com/prod/images/gm_preview/e882303ed362-main-works-award-press-image.jpg",
-    "excerpt": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North"
+    "url": "https://www.zawya.com/en/press-release/companies-news/royal-development-holding-awards-main-construction-contracts-on-al-reem-island-with-a-combined-value-exceeding-aed-1bln-2976752"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -217,38 +347,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=PDO%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "68b4ed875874",
-   "title": "Ascott opens its first all-villa property in Saudi Arabia",
-   "link": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development",
-   "published": "2026-12-16T09:34:12Z",
-   "first_seen": "2026-12-17T08:03:18Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Saudi Arabia",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ascott",
-   "client": "",
-   "why": "New project in Saudi Arabia: a new site will need communications. Reach Ascott while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
-    "excerpt": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ascott%20Procurement%20Manager"
    }
   },
   {
@@ -553,7 +651,7 @@
    "lead": "Meraas",
    "client": "",
    "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 2,
+   "also": 3,
    "preview": {
     "excerpt": "Construction is under way, with completion scheduled for 2028",
     "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
@@ -667,14 +765,14 @@
    "lead": "",
    "client": "",
    "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
     "excerpt": "Saudi Arabia opens the first 2034 World Cup venue in Al Khobar, a 47,000-seat stadium completed in under 2.5 years as bids advance"
    },
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "ababe29687d6",
@@ -709,6 +807,38 @@
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=THE%20VEGETARIAN%20ROOM%20Facilities%20Manager"
+   }
+  },
+  {
+   "id": "a1d9b08d0ace",
+   "title": "Valor Hospitality Expands Dubai Portfolio With Opening of 388-Key Apartment Collection by Hilton",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0t3azNFWW4zRmV1LWphTk83dUtqVmRFYk1HWm40QXp3STk5SlA5Q19wdFRCdWZrRnhfNHN3Y2Q0Zy15c2JHTjdDeUZLZXV0ZHdKMmFIVUZaNWJ6dFpzNklORHQ5UjFualRmXzdmaktWQ082bzNrWmtEdHJPX2xSTTNZMjB5TzFTR0J4VXM5NWJ2MTZMUlk2UmpsZUtLZ21nRGhvZkRPbXo2Q3lfY1FMNEpmdGx1eUkxLUxYaXo1NC1Qd1lvd3dLeHRR?oc=5",
+   "source": "Hotel Online",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-14T02:20:53Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "Hilton",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
+   "also": 2,
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
+    "website": "https://www.hilton.com"
    }
   },
   {
@@ -977,7 +1107,6 @@
    "lead": "Radisson",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Radisson while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
     "excerpt": "Opening on 14 December, the property will have a dedicated conference floor with capacity for up to 695 guests"
@@ -986,7 +1115,8 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Radisson%20Pre-opening%20General%20Manager",
     "website": "https://www.radissonhotelgroup.com"
-   }
+   },
+   "also": 1
   },
   {
    "id": "965e8bf8e669",
@@ -1106,7 +1236,7 @@
     "email_source": "https://meraas.com/en/contact-us",
     "contact_page": "https://meraas.com/en/contact-us"
    },
-   "also": 1
+   "also": 2
   },
   {
    "id": "dc740c07f5fc",
@@ -1134,6 +1264,7 @@
    "lead": "Al Ashram",
    "client": "Meraas",
    "why": "Al Ashram just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram",
     "image": "https://www.bing.com/th?id=ONUT.WS0jaXmOmkixwe5-ClDy-A&w=640&h=360&c=7&rs=1&pid=News",
@@ -1586,7 +1717,6 @@
    "lead": "FAENA",
    "client": "Red Sea Global",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach FAENA while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/saudi-gigaproject-faena-opens-first-middle-east-resort-on-red-sea-globals-shura-island",
     "excerpt": "The 150-key resort brings the hospitality brand's art, gastronomy, cultural programming and wellness concept to The Red Sea"
@@ -1598,7 +1728,8 @@
     "phone": "+966 14 5050 300",
     "phone_source": "https://www.faena.com/contact-us",
     "contact_page": "https://www.faena.com/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "773f1a35989d",
@@ -1669,49 +1800,6 @@
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Darayya%20Hospital%20Facilities%20Manager"
    }
-  },
-  {
-   "id": "940f238c5483",
-   "title": "Valor Hospitality Opens Apartment Collection by Hilton in Downtown Dubai",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mbjBfOExzUDY1b3hDN0ZjQlRTeGRJaUNPMTNLanNtbFVYMTQ0b2t0RUhicUswbXFVUFVOT0ppWUVTTDlCQ1lfaUo5elJzQ25BQTNNVHdlc3ZJZjNWcllKTE5n?oc=5",
-   "source": "Hotel News Resource",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-07T17:48:36Z",
-   "first_seen": "2026-12-08T12:49:15Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Valor Hospitality",
-   "client": "Hilton",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Valor Hospitality while they are still buying.",
-   "preview": {
-    "excerpt": "Valor Hospitality Partners has opened the Middle East’s first Apartment Collection by Hilton in Downtown Dubai, marking the hospitality management company's third hotel opening in the region this…",
-    "image": "https://www.bing.com/th?id=ONUT.Mub6mLCFaC-9KgsP_YXOdg&w=640&h=360&c=7&rs=1&pid=News",
-    "url": "https://www.ttnworldwide.com/ArticleTA/490948/valor-hospitality-opens-middle-east%E2%80%99s-first-apartment-collection-by-hilton-in-dubai"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Valor%20Hospitality%20Pre-opening%20General%20Manager",
-    "website": "https://www.valorhospitality.com/",
-    "guessed": true,
-    "phone": "+971 52 923 0820",
-    "phone_source": "https://www.valorhospitality.com/contact",
-    "email": "businessdevelopment@valorhospitality.com",
-    "email_source": "https://www.valorhospitality.com/",
-    "contact_page": "https://www.valorhospitality.com/contact"
-   },
-   "also": 1
   },
   {
    "id": "5dd58323ff48",
@@ -1851,11 +1939,9 @@
    "published": "2026-12-04T15:43:11Z",
    "first_seen": "2026-12-05T10:11:37Z",
    "section": "awards",
-   "score": "medium",
+   "score": "low",
    "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
+   "sectors": [],
    "matched": {
     "product": [],
     "trigger": [
@@ -1865,15 +1951,15 @@
    "compliance": [],
    "lead": "MYSTIC MIST – HOUSE OF RITUALS",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "why": "New project in UAE: a new site will need communications. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
     "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
     "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Procurement%20Manager"
    }
   },
   {
@@ -1911,8 +1997,7 @@
     "website": "https://www.gitex.com/",
     "guessed": true,
     "contact_page": "https://mktg.gitex.com/2026-press-enquiry"
-   },
-   "also": 1
+   }
   },
   {
    "id": "f3f7e2d9e60c",
@@ -2110,7 +2195,7 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 8,
+   "also": 9,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
@@ -2391,8 +2476,7 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "ca85e3499ae6",
@@ -2426,8 +2510,7 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "8400afa4dc07",
@@ -2907,7 +2990,7 @@
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
    },
-   "also": 3
+   "also": 2
   },
   {
    "id": "bb882615b6a3",
@@ -3248,7 +3331,6 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
     "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
@@ -3260,7 +3342,8 @@
     "phone": "00-800-2413-3333",
     "phone_source": "https://www.ritzcarlton.com/en/contact/",
     "contact_page": "https://www.ritzcarlton.com/en/contact/"
-   }
+   },
+   "also": 1
   },
   {
    "id": "eb637c194a1d",
@@ -3338,7 +3421,7 @@
     "email_source": "https://www.gasarabian.com/",
     "contact_page": "https://www.gasarabian.com/contact-us.html"
    },
-   "also": 3
+   "also": 2
   },
   {
    "id": "7c6ee651e477",
@@ -3483,37 +3566,6 @@
    }
   },
   {
-   "id": "57f2886a0432",
-   "title": "Ashoka Buildcon Wins ₹846 Crore Diriyah Hotel Contract | Market News & Analysis",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3AtSEJBZ0xWT3ZCU3JuVmxqT2hEWkVqQ2lPQ2xsRVBScmpuU0poTURtdDF6dWFYVm5NRU1abXhOaTRXdXplNFJENEJZQkdnQzh1TldJNWpXQWxrVGg3NS1BcDZjVHNXRWlkei1rRlMtNHZrZUhxaWNwSGJub0o4SUJSM3VIa0pTVFhBcFBOdXZUYV9ERGhkRi1SWkVQdVZLc29VOXhYMk8zT3hTenlXRA?oc=5",
-   "source": "Multibagg AI",
-   "feed": "GN: Saudi giga-project contracts",
-   "summary": "",
-   "published": "2026-11-19T10:53:41Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ashoka Buildcon",
-   "client": "",
-   "why": "Ashoka Buildcon just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ashoka%20Buildcon%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
    "id": "2c1537f25299",
    "title": "Altec Secures $96M EPC Contract In Saudi Arabia",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUZ5X1FJZTZKU3B5UUlqQU5Pc3p1ZnNWa0YtN0x6Z3VaUFAxTGFsZktHcXc0SE5wcnhna1RDX2pJXzlyRDVhV1huVmhyRTlhOU9zNVdiWUdmdXNvai1TSHZUOHpuMGQ1cTkxc19mcTRjeGo1UGtOemtWWXJYTHJiTw?oc=5",
@@ -3546,6 +3598,37 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Altec%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "57f2886a0432",
+   "title": "Ashoka Buildcon Wins ₹846 Crore Diriyah Hotel Contract | Market News & Analysis",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3AtSEJBZ0xWT3ZCU3JuVmxqT2hEWkVqQ2lPQ2xsRVBScmpuU0poTURtdDF6dWFYVm5NRU1abXhOaTRXdXplNFJENEJZQkdnQzh1TldJNWpXQWxrVGg3NS1BcDZjVHNXRWlkei1rRlMtNHZrZUhxaWNwSGJub0o4SUJSM3VIa0pTVFhBcFBOdXZUYV9ERGhkRi1SWkVQdVZLc29VOXhYMk8zT3hTenlXRA?oc=5",
+   "source": "Multibagg AI",
+   "feed": "GN: Saudi giga-project contracts",
+   "summary": "",
+   "published": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-11-24T07:45:27Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Ashoka Buildcon",
+   "client": "",
+   "why": "Ashoka Buildcon just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ashoka%20Buildcon%20Pre-opening%20General%20Manager"
    }
   },
   {

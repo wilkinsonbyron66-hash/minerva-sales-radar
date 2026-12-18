@@ -8,7 +8,7 @@
  },
  "021670756643": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "02d4ea680708": {
@@ -65,7 +65,7 @@
  },
  "20b86c54c975": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "215d26d300a5": {
@@ -154,6 +154,11 @@
   "tries": 2,
   "v": 2
  },
+ "37605dafa721": {
+  "d": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
+  "v": 2
+ },
  "38ddd0649eb5": {
   "d": 1,
   "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
@@ -169,6 +174,15 @@
   "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
   "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/27/thumbs/600x600/3592878.jpg",
   "url": "https://www.omanobserver.om/article/1200296/business/oman-breaks-ground-on-500-mw-al-kamil-solar-ipp",
+  "v": 2
+ },
+ "4146b6893fd2": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "With construction expected to commence in February, the development moves closer to execution as the district continues to establish itself as one of ...",
+  "image": "",
+  "snippet": "With construction expected to commence in February, the development moves closer to execution as the district continues to establish itself as one of ...",
+  "url": "https://www.zawya.com/en/business/construction/zazen-awards-construction-contract-for-dubai-south-residential-project-3034431",
   "v": 2
  },
  "438d8bb50773": {
@@ -275,12 +289,6 @@
   "url": "https://www.marketscreener.com/news/motorola-solutions-wins-a-us-military-counter-drone-contract-worth-up-to-200-million-with-an-order-ce7850dcdd8cf027",
   "v": 2
  },
- "68b4ed875874": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
-  "v": 2
- },
  "68ec458f45fe": {
   "b": 1,
   "d": 1,
@@ -379,16 +387,6 @@
   "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
   "v": 2
  },
- "940f238c5483": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "",
-  "snippet": "Valor Hospitality Partners has opened the Middle East’s first Apartment Collection by Hilton in Downtown Dubai, marking the hospitality management company's third hotel opening in the region this year ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.Mub6mLCFaC-9KgsP_YXOdg&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.ttnworldwide.com/ArticleTA/490948/valor-hospitality-opens-middle-east%E2%80%99s-first-apartment-collection-by-hilton-in-dubai",
-  "v": 2
- },
  "95fe8e7ff37a": {
   "d": 1,
   "tries": 1,
@@ -432,6 +430,11 @@
   "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
   "v": 2
  },
+ "9d42f2edebd9": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "9eeea2430d14": {
   "d": 1,
   "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
@@ -452,6 +455,11 @@
  "a0ef6a2bd2da": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "a1d9b08d0ace": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "a211ffd4e96b": {
@@ -645,6 +653,11 @@
   "url": "https://www.zawya.com/en/projects/construction/saudi-arabia-launches-eoi-for-umm-al-qura-university-hospital-ppp-project-330352",
   "v": 2
  },
+ "da5ecf9cd1b2": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "dacc6dc5df01": {
   "d": 1,
   "excerpt": "Dutch Foundation & Concrete Processing appointed to deliver enabling works across the entire AED 3 billion master-planned community in DHCC Phase 2",
@@ -707,7 +720,7 @@
  },
  "f3f7e2d9e60c": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "f48626b0d1a4": {
