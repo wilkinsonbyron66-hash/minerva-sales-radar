@@ -723,6 +723,11 @@
   "v": 2,
   "website": "https://www.mvcr.cz/"
  },
+ "mission critical resilience": {
+  "checked": "2026-12-20T07:36:12Z",
+  "name": "Mission-Critical Resilience",
+  "v": 2
+ },
  "modon": {
   "checked": "2026-12-15T21:12:34Z",
   "contact_page": "https://www.modon.com/contact-us",
@@ -943,6 +948,11 @@
   "v": 2,
   "website": "https://www.roveredo.ch"
  },
+ "rove hotels": {
+  "checked": "2026-12-20T07:36:12Z",
+  "name": "Rove Hotels",
+  "v": 2
+ },
  "royal development holding": {
   "checked": "2026-12-16T13:11:07Z",
   "name": "Royal Development Holding",
@@ -1086,6 +1096,18 @@
   "checked": "2026-11-24T10:35:58Z",
   "name": "UN Tourism Executive Council 127th Session",
   "v": 2
+ },
+ "urban capital": {
+  "checked": "2026-12-20T07:36:12Z",
+  "contact_page": "https://www.urban-capital.ae/contact-us",
+  "email": "info@urban-capital.ae",
+  "email_source": "https://www.urban-capital.ae/contact-us",
+  "guessed": true,
+  "name": "Urban Capital",
+  "phone": "+971 56 398 7518",
+  "phone_source": "https://www.urban-capital.ae/",
+  "v": 2,
+  "website": "https://www.urban-capital.ae/"
  },
  "valor hospitality": {
   "checked": "2026-12-08T12:49:15Z",

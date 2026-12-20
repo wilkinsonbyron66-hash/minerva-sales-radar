@@ -1,8 +1,80 @@
 {
- "generated": "2026-12-19T07:27:39Z",
- "count": 106,
- "feeds_checked": 42,
+ "generated": "2026-12-20T07:36:12Z",
+ "count": 105,
+ "feeds_checked": 43,
  "items": [
+  {
+   "id": "a6f378764d3c",
+   "title": "EPC contractors in Saudi Arabia: the ranked firms building Aramco’s offshore, gas and chemicals projects",
+   "link": "https://www.oilandgasmiddleeast.com/news/epc-contractors-in-saudi-arabia",
+   "source": "Oil & Gas Middle East",
+   "feed": "Bing: Saudi EPC contracts",
+   "summary": "EPC contractors in Saudi Arabia have added offshore and gas work through 2026. In November 2026, Saipem, ranked second, won two Aramco contracts worth about $650m (about AED 2.39bn) for production ...",
+   "image": "https://www.bing.com/th?id=ONUT.uvjvMWwxFE3kDNm84_z82A&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-19T16:00:00Z",
+   "first_seen": "2026-12-20T07:36:12Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "EPC"
+    ]
+   },
+   "compliance": [],
+   "lead": "Aramco",
+   "client": "",
+   "why": "Aramco just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 2,
+   "preview": {
+    "url": "https://www.oilandgasmiddleeast.com/news/epc-contractors-in-saudi-arabia",
+    "image": "https://www.bing.com/th?id=ONUT.uvjvMWwxFE3kDNm84_z82A&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "EPC contractors in Saudi Arabia have added offshore and gas work through 2026. In November 2026, Saipem, ranked second, won two Aramco contracts worth about $650m (about AED 2.39bn) for production ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Procurement%20Manager",
+    "website": "https://www.aramco.com//"
+   }
+  },
+  {
+   "id": "11569cd824ca",
+   "title": "Rove Hotels and IRTH Group launch branded residences in The Greens, Dubai",
+   "link": "https://www.hoteliermiddleeast.com/branded-residences/rove-hotels-and-irth-group-launch-branded-residences-in-the-greens-dubai",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "Scheduled for handover in December 2029, the development will feature 40,000 sq ft of amenities and three managed ownership options.",
+   "published": "2026-12-18T09:23:18Z",
+   "first_seen": "2026-12-15T21:12:34Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "project launch"
+    ]
+   },
+   "compliance": [],
+   "lead": "Rove Hotels",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach Rove Hotels while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/branded-residences/rove-hotels-and-irth-group-launch-branded-residences-in-the-greens-dubai",
+    "excerpt": "Scheduled for handover in December 2029, the development will feature 40,000 sq ft of amenities and three managed ownership options."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rove%20Hotels%20Procurement%20Manager"
+   }
+  },
   {
    "id": "4146b6893fd2",
    "title": "ZāZEN awards construction contract for Dubai South residential project",
@@ -43,7 +115,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemhRdm80aDc4cUlzZjN2N2lMcmJDaVZSRUJ3T19KQU9DMk1LaHhQMGQ1TmtkTG9lcDYwekhVTldyVUxXa3BWWmxJLV9pMWZHakJIZzhabElfRndHaVJOWnlhTVYzaUlzY0NwaDRjUW8tYnhhaXgtUTd3bE9jcFk4Mm9KTFZocTBHVWdkN0xsSnNkZk9yV3QwaEswMV9nZ292VFUwNg?oc=5",
    "source": "CairoScene",
    "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
+   "summary": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development",
    "published": "2026-12-17T13:09:52Z",
    "first_seen": "2026-12-17T08:03:18Z",
    "section": "awards",
@@ -62,8 +134,11 @@
    "lead": "Singaporean Hotelier Ascott",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Singaporean Hotelier Ascott while they are still buying.",
+   "direct_url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
+   "also": 1,
    "preview": {
-    "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia"
+    "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
+    "excerpt": "The 90-villa development in Riyadh’s Hittin district brings the operator’s Saudi portfolio to five properties, with a further seven under development"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -71,12 +146,12 @@
    }
   },
   {
-   "id": "da5ecf9cd1b2",
+   "id": "25ab382865f7",
    "title": "World’s largest Sofitel opens its first tower in Makkah",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa2Z4VFhIVnRhOTlSMHlyN0U0Vmx5NWJCLUR4dHFYZGhGVFNUOTlpcjlqZElVbzQwakF6V3BmaVN5M2sxVXBLM0lNVEdiTEEwX1JLWDV0NVV0ZENBZUFxM0d3WThOVE1jQTZ0RmVEb0tXcEFUZE0wWDd6ck9YcExiQVpjRkI3QjctMzF6NVRMZVUtbm80Vl9nRG1n?oc=5",
-   "source": "Hotelier Middle East",
-   "feed": "GN via Hotelier ME: openings",
-   "summary": "",
+   "link": "https://www.hoteliermiddleeast.com/news/worlds-largest-sofitel-opens-its-first-tower-in-makkah",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "The four-tower development is welcoming guests to 290 of its planned 1,141 rooms and suites",
    "published": "2026-12-17T13:05:37Z",
    "first_seen": "2026-12-18T07:44:43Z",
    "section": "awards",
@@ -93,11 +168,57 @@
    "lead": "Sofitel",
    "client": "",
    "why": "New project in Saudi Arabia: a new site will need communications. Reach Sofitel while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/news/worlds-largest-sofitel-opens-its-first-tower-in-makkah",
+    "excerpt": "The four-tower development is welcoming guests to 290 of its planned 1,141 rooms and suites"
+   },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sofitel%20Procurement%20Manager",
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
+   }
+  },
+  {
+   "id": "fc8f6d48d372",
+   "title": "Urban Capital launches Aram Tower in Abu Dhabi debut project",
+   "link": "https://www.constructionweekonline.com/news/urban-capital-launches-aram-tower-in-abu-dhabi-debut-project",
+   "source": "Construction Week (direct RSS)",
+   "feed": "Construction Week (direct RSS)",
+   "summary": "Urban Capital launches Aram Tower on Al Reem Island, with 16.4% construction complete and handover due in 2028, signalling its Abu Dhabi push",
+   "published": "2026-12-17T07:35:53Z",
+   "first_seen": "2026-12-20T07:36:12Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "project launch"
+    ]
+   },
+   "compliance": [],
+   "lead": "Urban Capital",
+   "client": "",
+   "why": "New project in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach Urban Capital while they are still buying.",
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/urban-capital-launches-aram-tower-in-abu-dhabi-debut-project",
+    "excerpt": "Urban Capital launches Aram Tower on Al Reem Island, with 16.4% construction complete and handover due in 2028, signalling its Abu Dhabi push"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Urban%20Capital%20Procurement%20Manager",
+    "website": "https://www.urban-capital.ae/",
+    "guessed": true,
+    "phone": "+971 56 398 7518",
+    "phone_source": "https://www.urban-capital.ae/",
+    "email": "info@urban-capital.ae",
+    "email_source": "https://www.urban-capital.ae/contact-us",
+    "contact_page": "https://www.urban-capital.ae/contact-us"
    }
   },
   {
@@ -199,7 +320,7 @@
    "lead": "Carlyle",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
-   "also": 2,
+   "also": 1,
    "preview": {
     "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
     "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
@@ -762,14 +883,14 @@
    "lead": "",
    "client": "",
    "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
     "excerpt": "Saudi Arabia opens the first 2034 World Cup venue in Al Khobar, a 47,000-seat stadium completed in under 2.5 years as bids advance"
    },
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "ababe29687d6",
@@ -1137,6 +1258,7 @@
    "lead": "Radisson",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Radisson while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
     "excerpt": "Opening on 14 December, the property will have a dedicated conference floor with capacity for up to 695 guests"
@@ -1145,8 +1267,7 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Radisson%20Pre-opening%20General%20Manager",
     "website": "https://www.radissonhotelgroup.com"
-   },
-   "also": 1
+   }
   },
   {
    "id": "965e8bf8e669",
@@ -1185,43 +1306,6 @@
     "guessed": true,
     "email": "info@beachncanteen.ae",
     "email_source": "https://www.beachcanteen.ae/"
-   }
-  },
-  {
-   "id": "f48626b0d1a4",
-   "title": "Rove launches its first branded residences in Oman",
-   "link": "https://www.hoteliermiddleeast.com/branded-residences/rove-launches-its-first-branded-residences-in-oman",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The 205-home development near Muscat Hills is the first project in a long-term partnership with LEO Development",
-   "published": "2026-12-10T06:12:24Z",
-   "first_seen": "2026-12-15T21:12:34Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "project launch"
-    ]
-   },
-   "compliance": [],
-   "lead": "Rove",
-   "client": "",
-   "why": "New project in Oman: a new site will need communications. Reach Rove while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/branded-residences/rove-launches-its-first-branded-residences-in-oman",
-    "excerpt": "The 205-home development near Muscat Hills is the first project in a long-term partnership with LEO Development"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rove%20Procurement%20Manager",
-    "website": "https://www.roveredo.ch",
-    "phone": "+41918203311",
-    "phone_source": "https://www.roveredo.ch",
-    "email": "cancelleria@roveredo.ch",
-    "email_source": "https://www.roveredo.ch"
    }
   },
   {
@@ -1385,6 +1469,39 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
+  {
+   "id": "d99af712fa83",
+   "title": "Ericsson and etisalat UAE to Explore 5G Airborne Networks for Mission-Critical Resilience",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVGNLUHJRSHh1WUcxaU9XeHl1SFBwZUFOa25GUmR2WmxFa2hVNjA0YjA2dDk1aTZKWEwwRTFSOVdrVURydDIwYmEzem9NcHpPVGRmSkRQWXB5SFVsWjBzOFl3QjhjQTJycjVCMU1vX2diMXZjS05ZWFV5WDctMlVFdGtTS3RIVnNmbnI3Zy01cF9KOWRoRmdxY3JmaW9Yb1c0WVIxeGE2NmpNTXhScEJwWlkzWDgzZTJMSUl1VksxR3ozWDg1cGxQZE5XRFZwb3lCVi1LMXBkOWwyZ09YbFlFaG96cFlocndFNzEybA?oc=5",
+   "source": "The Critical Communications Review",
+   "feed": "GN: Radio communication system",
+   "summary": "",
+   "published": "2026-12-09T14:29:55Z",
+   "first_seen": "2026-12-20T07:36:12Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [
+     "critical communications"
+    ],
+    "trigger": []
+   },
+   "compliance": [],
+   "lead": "Mission-Critical Resilience",
+   "client": "",
+   "why": "New project in UAE: a new site will need communications. Reach Mission-Critical Resilience while they are still buying.",
+   "preview": {
+    "url": "https://www.criticalcommunicationsreview.com/ccr/other-news/120931/ericsson-and-etisalat-uae-to-explore-5g-airborne-networks-for-mission-critical-resilience",
+    "image": "https://www.bing.com/th?id=ONUT.4L5rzeHRxxkts8GfO7oGOg&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Ericsson and etisalat UAE, the telecommunications arm of the e& group, have signed a memorandum of understanding at GITEX Global 2026 in Dubai to ..."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mission-Critical%20Resilience%20Procurement%20Manager"
    }
   },
   {
@@ -1689,6 +1806,40 @@
    }
   },
   {
+   "id": "438d8bb50773",
+   "title": "Al Seeb opens Dubai experience centre for Chedi’s first standalone residences",
+   "link": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
+   "source": "Hotelier Middle East (direct RSS)",
+   "feed": "Hotelier Middle East (direct RSS)",
+   "summary": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool",
+   "published": "2026-12-08T05:43:46Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Al Seeb",
+   "client": "",
+   "why": "New project in UAE: event operations, stewards and security need radio fleets (rental or purchase). Reach Al Seeb while they are still buying.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
+    "excerpt": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool"
+   },
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Seeb%20Operations%20Manager"
+   }
+  },
+  {
    "id": "25076c1f44d9",
    "title": "Saudi gigaproject: FAENA opens first Middle East resort on Red Sea Global’s Shura Island",
    "link": "https://www.constructionweekonline.com/news/saudi-gigaproject-faena-opens-first-middle-east-resort-on-red-sea-globals-shura-island",
@@ -1714,6 +1865,7 @@
    "lead": "FAENA",
    "client": "Red Sea Global",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach FAENA while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.constructionweekonline.com/news/saudi-gigaproject-faena-opens-first-middle-east-resort-on-red-sea-globals-shura-island",
     "excerpt": "The 150-key resort brings the hospitality brand's art, gastronomy, cultural programming and wellness concept to The Red Sea"
@@ -1725,8 +1877,7 @@
     "phone": "+966 14 5050 300",
     "phone_source": "https://www.faena.com/contact-us",
     "contact_page": "https://www.faena.com/contact-us"
-   },
-   "also": 1
+   }
   },
   {
    "id": "773f1a35989d",
@@ -1766,42 +1917,6 @@
     "phone": "80066366",
     "phone_source": "https://www.modon.com/contact-us",
     "contact_page": "https://www.modon.com/contact-us"
-   }
-  },
-  {
-   "id": "438d8bb50773",
-   "title": "Al Seeb opens Dubai experience centre for Chedi’s first standalone residences",
-   "link": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
-   "source": "Hotelier Middle East",
-   "feed": "Bing: Hotelier ME: openings",
-   "summary": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool. Al Seeb opens Dubai experience centre for Chedi’s first ...",
-   "image": "https://www.bing.com/th?id=ONUT.lA3TJ5BidbjxdUcoH6iUmQ&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-08T01:42:00Z",
-   "first_seen": "2026-12-08T12:49:15Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Seeb",
-   "client": "",
-   "why": "New project in UAE: event operations, stewards and security need radio fleets (rental or purchase). Reach Al Seeb while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
-    "image": "https://www.bing.com/th?id=ONUT.lA3TJ5BidbjxdUcoH6iUmQ&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "The 117-home development will offer concierge, private dining and event-planning services, alongside a spa and a 60-metre swimming pool. Al Seeb opens Dubai experience centre for Chedi’s first ..."
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Event Production Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Seeb%20Operations%20Manager"
    }
   },
   {
@@ -2088,7 +2203,6 @@
    "lead": "UAE EPC Activity Driven by ADNOC Offshore",
    "client": "",
    "why": "UAE EPC Activity Driven by ADNOC Offshore just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…",
     "image": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
@@ -2545,7 +2659,8 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8400afa4dc07",
@@ -3025,7 +3140,7 @@
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
    },
-   "also": 2
+   "also": 3
   },
   {
    "id": "bb882615b6a3",
@@ -3228,7 +3343,7 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "also": 1,
+   "also": 3,
    "preview": {
     "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
     "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
@@ -3366,6 +3481,7 @@
    "lead": "Ritz-Carlton",
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
     "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
@@ -3377,8 +3493,7 @@
     "phone": "00-800-2413-3333",
     "phone_source": "https://www.ritzcarlton.com/en/contact/",
     "contact_page": "https://www.ritzcarlton.com/en/contact/"
-   },
-   "also": 1
+   }
   },
   {
    "id": "eb637c194a1d",
@@ -3456,7 +3571,7 @@
     "email_source": "https://www.gasarabian.com/",
     "contact_page": "https://www.gasarabian.com/contact-us.html"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "7c6ee651e477",
@@ -3534,9 +3649,11 @@
    "published": "2026-11-20T08:00:00Z",
    "first_seen": "2026-11-24T07:49:29Z",
    "section": "awards",
-   "score": "low",
+   "score": "medium",
    "country": "UAE",
-   "sectors": [],
+   "sectors": [
+    "hospitality"
+   ],
    "matched": {
     "product": [],
     "trigger": [
@@ -3546,162 +3663,15 @@
    "compliance": [],
    "lead": "ROCAMBOLESCO",
    "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach ROCAMBOLESCO while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach ROCAMBOLESCO while they are still buying.",
    "preview": {
     "excerpt": "On Friday, 23rd October 2026, Rocambolesco’s first floor officially opened as the Piano Room. Part of the Rocambolesco experience, the",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/11/Piano-Room-Interiors-5-1-1-1024x678-1.jpg",
     "url": "https://hotelandcatering.com/news/rocambolesco-opens-the-piano-room-its-after-dark-hideaway-in-uptown-dubai"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "69ec4f9159d8",
-   "title": "Hytera Gives DIB-R6 SMART TETRA Base Station Its Middle East Debut at World Police Summit in Dubai",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVZmbzRvb1FOWDBFenVqWlQ4QzE1NmZpcHVYNVZsR2gtSmVlNDlzeVZMMjhmOUhRVWlXM3pEaUF6VFVYYTgxV2Zwb0FtSjN5U0xVLUtpT2pfRFNQdkowUzBISThZdDJjMDk5Nnl0aHBpNzQteTMtWHdIVl85aFg4alBOaU9hZkVvRmxuRkFqT2J5Y3BjNVdnSFB2S0psbEp1RUZKcTV0ME80MUZSVlFIZU5ZX2VhY20xdHBBZE1LQXB0SXQ1V2Ytb29NQ1pxZGpIR0V2SjBqMGRlMnNvcktsWWczbkNTS2Nzb0F4dHhkR1R2S3V4QTZIZg?oc=5",
-   "source": "The Critical Communications Review",
-   "feed": "GN: Radio communication system",
-   "summary": "",
-   "published": "2026-11-19T15:24:18Z",
-   "first_seen": "2026-11-24T08:32:32Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "security"
-   ],
-   "matched": {
-    "product": [
-     "TETRA"
-    ],
-    "trigger": []
-   },
-   "compliance": [],
-   "lead": "Hytera",
-   "client": "",
-   "why": "New project in UAE: guards need radios and body cameras on day one. Reach Hytera while they are still buying.",
-   "preview": {
-    "excerpt": "Hytera Communications, a leading global provider of critical communications technologies and solutions, concluded its participation at the World Polic ...",
-    "image": "https://www.criticalcommunicationsreview.com/afbeelding/resize/120396/hytera-world-police-summit-2026-1",
-    "url": "https://www.criticalcommunicationsreview.com/ccr/other-news/120395/hytera-gives-dib-r6-smart-tetra-base-station-its-middle-east-debut-at-world-police-summit-in-dubai"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hytera%20Operations%20Manager",
-    "website": "https://www.hytera.com/",
-    "phone": "+971 4 431 3969",
-    "phone_source": "https://www.hytera.com/en/about-hytera/contact-us.html",
-    "email": "info@hytera.co.id",
-    "email_source": "https://www.hytera.com/en/about-hytera/contact-us.html",
-    "contact_page": "https://www.hytera.com/en/about-hytera/contact-us.html"
-   }
-  },
-  {
-   "id": "2c1537f25299",
-   "title": "Altec Secures $96M EPC Contract In Saudi Arabia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUZ5X1FJZTZKU3B5UUlqQU5Pc3p1ZnNWa0YtN0x6Z3VaUFAxTGFsZktHcXc0SE5wcnhna1RDX2pJXzlyRDVhV1huVmhyRTlhOU9zNVdiWUdmdXNvai1TSHZUOHpuMGQ1cTkxc19mcTRjeGo1UGtOemtWWXJYTHJiTw?oc=5",
-   "source": "MEP Middle East",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-11-19T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "EPC"
-    ]
-   },
-   "compliance": [],
-   "lead": "Altec",
-   "client": "",
-   "why": "Altec just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.mepmiddleeast.com/business/contracts/altec-secures-epc-contract",
-    "image": "https://www.bing.com/th?id=ONUT.FQ8oI94pMza2fDYUoGBv1w&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "The project scope covers the design, procurement, construction, testing, commissioning and handover of a 33kV network. Altec Secures Major $96 M Power EPC Contract by Jadco in Saudi Arabia. Altec, ..."
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Altec%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "57f2886a0432",
-   "title": "Ashoka Buildcon Wins ₹846 Crore Diriyah Hotel Contract | Market News & Analysis",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3AtSEJBZ0xWT3ZCU3JuVmxqT2hEWkVqQ2lPQ2xsRVBScmpuU0poTURtdDF6dWFYVm5NRU1abXhOaTRXdXplNFJENEJZQkdnQzh1TldJNWpXQWxrVGg3NS1BcDZjVHNXRWlkei1rRlMtNHZrZUhxaWNwSGJub0o4SUJSM3VIa0pTVFhBcFBOdXZUYV9ERGhkRi1SWkVQdVZLc29VOXhYMk8zT3hTenlXRA?oc=5",
-   "source": "Multibagg AI",
-   "feed": "GN: Saudi giga-project contracts",
-   "summary": "",
-   "published": "2026-11-19T08:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ashoka Buildcon",
-   "client": "",
-   "why": "Ashoka Buildcon just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ashoka%20Buildcon%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "a011ed1c96c7",
-   "title": "Global Partners awards AED 100mln contract as Dubai Creek Gardens moves into construction",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN1FZVVNhbURBU1QyOUZDM2hvTEZpUlozNjdNN3RabUtveUlNN09BR0FoSV80WVAwR2hWdXFVZ2NMcXRzbHZ2Rm8yTDFiUHVXaVZRSUsxQUlrM2Uyd1RTZXdDek5PU2ZPRnJxQUJrMVI5eGZCeVJFaGEzNU9ueFpqWDhSTHQwRUU2aU50NUVKR1F2Q1Ezdk4ydVRXLWhLSm9iUll3dU53Q21tSm52QVBGbHZ5TTZ3cGQxOTZaeXJCVGQ1eGRsQUY5blRjQnplYkxDd3RUUlgzOXRTRXlxd2xLdS1faHhxZw?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-19T08:00:00Z",
-   "first_seen": "2026-12-19T07:27:39Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Global Partners",
-   "client": "",
-   "why": "Global Partners just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.zawya.com/en/press-release/companies-news/global-partners-awards-aed-100mln-contract-as-dubai-creek-gardens-moves-into-construction-2395330",
-    "image": "https://media.zawya.com/prod/images/gm_preview/adcb41535d82-mirage-dcg-003-masterplan-aerial-copyright-plomp-large.jpeg",
-    "excerpt": "Dutch Foundation & Concrete Processing appointed to deliver enabling works across the entire AED 3 billion master-planned community in DHCC Phase 2"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Global%20Partners%20Procurement%20Manager",
-    "website": "http://www.gppac.net",
-    "phone": "+31 (0)70 311 0970",
-    "phone_source": "https://www.gppac.net/",
-    "email": "info@gppac.net",
-    "email_source": "https://www.gppac.net/"
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ROCAMBOLESCO%20Pre-opening%20General%20Manager"
    }
   }
  ]
