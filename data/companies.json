@@ -804,6 +804,11 @@
   "v": 2,
   "website": "https://www.nmdc-energy.com/en/"
  },
+ "oetc": {
+  "checked": "2026-12-21T08:23:26Z",
+  "name": "OETC",
+  "v": 2
+ },
  "oil": {
   "checked": "2026-11-24T11:25:41Z",
   "name": "Oil",
