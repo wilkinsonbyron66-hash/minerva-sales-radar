@@ -36,6 +36,11 @@
   "url": "https://www.zawya.com/en/press-release/ssh-designed-sheraton-madinah-hotel-opens-its-doors-in-saudi-arabia-2945558",
   "v": 2
  },
+ "0c194832e8dd": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "0cd2d5f4dd01": {
   "b": 1,
   "d": 1,
@@ -86,6 +91,15 @@
   "snippet": "The Red Hotel, an original immersive theater production from the Saudi studio Experience Creation, has opened at Le Château in Jeddah, Saudi Arabia. Audiences ...",
   "thumb": "https://www.bing.com/th?id=ONUT.bxJTieoMwrjucQpiStvkPA&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.inparkmagazine.com/immersive-theater-production-the-red-hotel-opens-in-jeddah/",
+  "v": 2
+ },
+ "21cd87f578bc": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "LEC Holdings, a leading construction group, has announced that one",
+  "image": "https://www.gdnonline.com/gdnimages/20261222\\TA_20261222101739.jpg",
+  "snippet": "ALEC Holdings, a leading construction group, has announced that one of its key units - Target Engineering Construction Company - has secured engineering, procurement and construction (EPC) contracts ...",
+  "url": "https://www.gdnonline.com/Details/1416577/Alec-unit-Target-Engineering-wins-$293m-EPC-contracts-in-UAE-energy-sector-",
   "v": 2
  },
  "25076c1f44d9": {
@@ -178,6 +192,11 @@
   "tries": 2,
   "v": 2
  },
+ "3c7121c0aa81": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "3eb1d87cce53": {
   "d": 1,
   "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
@@ -256,16 +275,6 @@
   "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
   "v": 2
  },
- "61e3480acb18": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
-  "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
-  "snippet": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.KwDPC3YPj41qFOVfPMUcRA&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
-  "v": 2
- },
  "62b7820f0a58": {
   "b": 1,
   "tries": 2,
@@ -320,12 +329,6 @@
   "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
   "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
   "url": "https://www.spa.gov.sa/en/w2571620",
-  "v": 2
- },
- "7c6ee651e477": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
   "v": 2
  },
  "80e4178bb1b3": {
@@ -576,6 +579,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
+  "v": 2
+ },
+ "d0328beb19b6": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "d30ddd898017": {

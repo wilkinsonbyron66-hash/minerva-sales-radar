@@ -1,8 +1,141 @@
 {
- "generated": "2026-12-21T08:23:26Z",
- "count": 106,
- "feeds_checked": 42,
+ "generated": "2026-12-22T08:28:19Z",
+ "count": 108,
+ "feeds_checked": 41,
  "items": [
+  {
+   "id": "0c194832e8dd",
+   "title": "Saudi Arabia’s EDARAT wins two GPU-as-a-service contracts worth $40.6mln",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDRYa2ZGSUpKRE5DQzRjUmllR29XREY4NDF4Um53Q2poLW9xbmFKejJhcjcxdmstNS1ueHhWZ0RkcnZWVDIzVUxmV2ZYMFBBWUFYd3hWUU42M3pLcjZWSjNyNXJUSElKT2xSM3JfaEZzdjVNM3lncko0NTY4akZrVDlJUWlCYlZaMFZpTXhnakU2dGxjUWZucy1CZm4zS0JuWW4tZ0dDY2ItWGlrRXRaRzh3T2F2YkVTM3p6b1pR?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-12-22T07:18:00Z",
+   "first_seen": "2026-12-22T08:28:19Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Saudi Arabia",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "EDARAT",
+   "client": "",
+   "why": "EDARAT just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=EDARAT%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "3c7121c0aa81",
+   "title": "New York’s The Carlyle Hotel to Open in Dubai in 2029",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUt0dHBNenRGY3FuNTRFb1lDVl94U05jTjZoX0swSThoWFJ6VVVpQkVwZFZUYmtwV1pwOFI0d0JvdGdjeUxJRUlQSW95MXRKQXcxb0JQNHlxcHdZS25PTFd3R2hJSzN4UE1KWVhuelUyMzFHRUpZR0RlY285b1hBQW9CZ18zdUxZZ1JRZzBlQQ?oc=5",
+   "source": "CairoScene",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-21T15:57:03Z",
+   "first_seen": "2026-12-16T13:11:07Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "York's The Carlyle Hotel",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach York's The Carlyle Hotel while they are still buying.",
+   "also": 2,
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=York%27s%20The%20Carlyle%20Hotel%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "21cd87f578bc",
+   "title": "Target Engineering Wins $293M Contracts in UAE Energy Sector",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUpyNkc0MjltMV9TSXNPR1hOS1JJU0J1WU5fZ051Q04zcGtkOXdtcks0M1ZQdkFhN1BKQlc1Q1ZYc2g2LXpkdzJYMDN1NzZ1MWRfcV9seU9PU1dZcUlMcnBZcWo1OVU5VzZTQ2ZFUmNRUmx1VEVCbmN6WDBhYk83QkpoZ0NSQjRzdDR2RmFpZmRCQ3pxdkFIQzJwQlBnQmZyUEFiRjlFYmlFVjNBREs1elRXY0tRcFU?oc=5",
+   "source": "SaudiGulf Projects",
+   "feed": "GN: UAE oil & gas contracts",
+   "summary": "",
+   "published": "2026-12-21T14:53:56Z",
+   "first_seen": "2026-12-22T08:28:19Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Target Engineering",
+   "client": "",
+   "why": "Target Engineering just won work in UAE: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.gdnonline.com/Details/1416577/Alec-unit-Target-Engineering-wins-$293m-EPC-contracts-in-UAE-energy-sector-",
+    "image": "https://www.gdnonline.com/gdnimages/20261222\\TA_20261222101739.jpg",
+    "excerpt": "LEC Holdings, a leading construction group, has announced that one"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Target%20Engineering%20Procurement%20Manager",
+    "website": "https://www.target.ae/",
+    "guessed": true,
+    "phone": "02-2052222",
+    "phone_source": "https://www.target.ae/contact-us",
+    "email": "mechanical@target.ae",
+    "email_source": "https://www.target.ae/contact-us",
+    "contact_page": "https://www.target.ae/contact-us"
+   }
+  },
+  {
+   "id": "d0328beb19b6",
+   "title": "Alec Fitout lands $109mln UAE project contracts in Q4",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkNoM3RWQXA1TkZINHRMUlUwYkF1UjJXU2pGQ1MzVklEdUxBeVBzcGF3OXBDUjgyWTVaR2JvQWhxdVFBbWNXdW56U2lPWWNNRUV5SDVXUmNnWFBMTm1lX2otbHJ4WUFtLVU3UG1Yc0E0NUlEMVhuTWVxWHc1aVl6cklkNE1Qa05iN1NVYnQ5alJ6d0htVG5DQk5sR2tpeGUyUWx6X1lR?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-12-21T10:18:00Z",
+   "first_seen": "2026-12-22T08:28:19Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Alec Fitout",
+   "client": "",
+   "why": "Alec Fitout just won work in UAE: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Alec%20Fitout%20Procurement%20Manager",
+    "website": "https://www.alecfitout.ae/",
+    "guessed": true,
+    "phone": "+971 4 429 0599",
+    "phone_source": "https://www.alecfitout.ae/",
+    "email": "info@alecfitout.ae",
+    "email_source": "https://www.alecfitout.ae/"
+   }
+  },
   {
    "id": "1249d8e1a34c",
    "title": "Oman awards $2bln in government tenders in 2026",
@@ -28,8 +161,8 @@
    "client": "",
    "why": "Tender in Oman: check if comms/radios are in scope. Ask who handles communications packages.",
    "preview": {
-    "url": "https://www.zawya.com/en/economy/oman-awards-2bln-in-government-tenders-in-2026-3085117",
-    "excerpt": "The latest figures follow an earlier tally of 74 government contracts worth RO734 million awarded during the first seven months of 2026"
+    "excerpt": "The latest figures follow an earlier tally of 74 government contracts worth RO734 million awarded during the first seven months of 2026",
+    "url": "https://www.zawya.com/en/economy/oman-awards-2bln-in-government-tenders-in-2026-3085117"
    },
    "contact": {
     "ask_for": "Procurement / Tenders department (quote the tender reference)"
@@ -359,45 +492,6 @@
    }
   },
   {
-   "id": "61e3480acb18",
-   "title": "New York’s storied Carlyle to open a Dubai hotel branch in 2029",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlxYTY1OW85dHpnUzdKVUxncUpmaHd3U0xyMjZZRGxiT2JpdXBpaXlaZDFNMlFPVjdfZEVYVGxsa1BoOWxNM0dOaGJaVFBHbFNOakdrUVR5ckVEcDFEalY3X0dXQ2JKbTFrNFZmZ1FvSHQwRnlTcjIxcnh1NFpFUFZEMVJDNDJPeWJlQTFMLTRDZXhsOGtsMTRPUQ?oc=5",
-   "source": "The Circuit",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-16T17:31:40Z",
-   "first_seen": "2026-12-16T13:11:07Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Carlyle",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
-   "also": 1,
-   "preview": {
-    "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
-    "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
-    "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Carlyle%20Pre-opening%20General%20Manager",
-    "website": "http://www.carlyle.com",
-    "phone": "+1 202 729 5626",
-    "phone_source": "https://www.wikidata.org/wiki/Q926806"
-   }
-  },
-  {
    "id": "9d42f2edebd9",
    "title": "UAE-backed heart hospital opens in Cairo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlNUUXhkU1pySkMzNk9QY3N3eFRpY3MtVDM5TkRJUEtoS25XalFBa3BNVkkyQ2R3X01XVVFDWnlvWlA2bldBUF9faGVsdmNEM295aS1STUtYQzdKMmFLMG8tQnhPbXY5ZTdJNGVqcDVqSWdxZWFxeEtsWmEtSHlTVDdoY3R5ek8xaGc1MnN5aktyUQ?oc=5",
@@ -561,6 +655,37 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Emirates%20Stallions%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "a211ffd4e96b",
+   "title": "Hilton Opens 210-Room Canopy Hotel in Dubai’s The Greens",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUNwSEw5VE1TYXZuZlBVSGhBYzViZW03M2xpUHBDOU83T0dtcHFBVzlvWXlEUmhyOEhhYnJJa2U4MGdZc0JBLUt3MXlHQl9iS2ozX08tUUMtU3k5RVlMOUFtdjRSa1NfWDFmOVYzbUF6TWFmTS0wMzN3TkMtSXJpUDBoUmxuaFpaamRBMU1Jc0hCZG8?oc=5",
+   "source": "CairoScene",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-16T06:38:48Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Hilton",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
+    "website": "https://www.hilton.com"
    }
   },
   {
@@ -1263,7 +1388,7 @@
    "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
    "source": "Construction Week Online",
-   "feed": "GN: Oman contracts awarded",
+   "feed": "GN via Construction Week: awards",
    "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
    "published": "2026-12-10T13:05:30Z",
    "first_seen": "2026-12-10T16:22:04Z",
@@ -1690,9 +1815,9 @@
    "client": "",
    "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.spa.gov.sa/en/N2228819",
+    "excerpt": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According…",
     "image": "https://portalcdn.spa.gov.sa/backend/original/202305/ZX1romRxp19Z9er2vabqb9FKW568E83SYH5rgaap.png",
-    "excerpt": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According…"
+    "url": "https://www.spa.gov.sa/en/N2228819"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
@@ -1729,37 +1854,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=COYA%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "a211ffd4e96b",
-   "title": "Hilton Opens 210-Room Canopy Hotel in Dubai’s The Greens",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUNwSEw5VE1TYXZuZlBVSGhBYzViZW03M2xpUHBDOU83T0dtcHFBVzlvWXlEUmhyOEhhYnJJa2U4MGdZc0JBLUt3MXlHQl9iS2ozX08tUUMtU3k5RVlMOUFtdjRSa1NfWDFmOVYzbUF6TWFmTS0wMzN3TkMtSXJpUDBoUmxuaFpaamRBMU1Jc0hCZG8?oc=5",
-   "source": "CairoScene",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-08T11:07:36Z",
-   "first_seen": "2026-12-08T12:49:15Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Hilton",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
-    "website": "https://www.hilton.com"
    }
   },
   {
@@ -2211,7 +2305,8 @@
     "website": "https://www.gitex.com/",
     "guessed": true,
     "contact_page": "https://mktg.gitex.com/2026-press-enquiry"
-   }
+   },
+   "also": 1
   },
   {
    "id": "579ead2e5132",
@@ -2443,7 +2538,7 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 7,
+   "also": 8,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
@@ -2661,8 +2756,7 @@
     "website": "https://sofitel.accor.com",
     "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
    },
-   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah",
-   "also": 1
+   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah"
   },
   {
    "id": "a9279a61449a",
@@ -3420,7 +3514,7 @@
    "id": "f6f6ed689d19",
    "title": "Six Senses Opens Its First UAE Hotel on Dubai’s Palm Jumeirah",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82X1RVOGpMTEt5Z040Y3NYMjRaaXFGWkJzbk4yajg2aHpRb1N0Y2d3eWc3R2g1cy1GNW1oX1ZPeGJoOUNOTkFMTzlNUVFQa05nS1ZvelozNDdyRFotQVg0aUxodFM1eEliZUs1bDluallzd3ZyLVE?oc=5",
-   "source": "Oui Speak Fashion (OSF)",
+   "source": "Oui Speak Fashion",
    "feed": "GN: Hotel openings UAE",
    "summary": "",
    "published": "2026-11-25T08:00:00Z",
@@ -3590,8 +3684,7 @@
     "phone": "00-800-2413-3333",
     "phone_source": "https://www.ritzcarlton.com/en/contact/",
     "contact_page": "https://www.ritzcarlton.com/en/contact/"
-   },
-   "also": 1
+   }
   },
   {
    "id": "eb637c194a1d",
@@ -3670,42 +3763,6 @@
     "contact_page": "https://www.gasarabian.com/contact-us.html"
    },
    "also": 1
-  },
-  {
-   "id": "7c6ee651e477",
-   "title": "Marriott signs deal for first Fairfield hotel in the UAE",
-   "link": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027",
-   "published": "2026-11-22T05:00:00Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality",
-    "retail"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Marriott",
-   "client": "",
-   "why": "Marriott just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/news/marriott-signs-deal-for-first-fairfield-hotel-in-the-uae",
-    "excerpt": "The 216-key Abu Dhabi property is scheduled to open next to Dalma Mall in Musaffah in 2027"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Marriott%20Pre-opening%20General%20Manager",
-    "website": "https://www.marriott.com/"
-   }
   }
  ]
 }

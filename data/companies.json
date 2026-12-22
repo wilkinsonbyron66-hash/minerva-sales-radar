@@ -77,6 +77,17 @@
   "v": 2,
   "website": "https://www.aldar.com/en"
  },
+ "alec fitout": {
+  "checked": "2026-12-22T08:28:19Z",
+  "email": "info@alecfitout.ae",
+  "email_source": "https://www.alecfitout.ae/",
+  "guessed": true,
+  "name": "Alec Fitout",
+  "phone": "+971 4 429 0599",
+  "phone_source": "https://www.alecfitout.ae/",
+  "v": 2,
+  "website": "https://www.alecfitout.ae/"
+ },
  "altec": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Altec",
@@ -361,6 +372,11 @@
   "phone_source": "https://www.eastpipes.com/",
   "v": 2,
   "website": "https://www.eastpipes.com/"
+ },
+ "edarat": {
+  "checked": "2026-12-22T08:28:19Z",
+  "name": "EDARAT",
+  "v": 2
  },
  "edecs group": {
   "checked": "2026-11-24T10:35:58Z",
@@ -1049,6 +1065,18 @@
   "checked": "2026-12-15T21:12:34Z",
   "name": "SSH-designed Sheraton Madinah Hotel",
   "v": 2
+ },
+ "target engineering": {
+  "checked": "2026-12-22T08:28:19Z",
+  "contact_page": "https://www.target.ae/contact-us",
+  "email": "mechanical@target.ae",
+  "email_source": "https://www.target.ae/contact-us",
+  "guessed": true,
+  "name": "Target Engineering",
+  "phone": "02-2052222",
+  "phone_source": "https://www.target.ae/contact-us",
+  "v": 2,
+  "website": "https://www.target.ae/"
  },
  "the red hotel": {
   "checked": "2026-12-11T17:38:38Z",
