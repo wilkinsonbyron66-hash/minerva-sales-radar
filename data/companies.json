@@ -1,4 +1,11 @@
 {
+ "accor": {
+  "checked": "2026-12-23T08:19:32Z",
+  "contact_page": "https://group.accor.com/en/contact/newsletter",
+  "name": "Accor",
+  "v": 2,
+  "website": "https://group.accor.com/en"
+ },
  "adnoc": {
   "checked": "2026-11-29T09:51:01Z",
   "name": "ADNOC",
@@ -212,6 +219,11 @@
  "cannon artes": {
   "checked": "2026-11-30T11:02:33Z",
   "name": "CANNON Artes",
+  "v": 2
+ },
+ "canopy dubai the greens hotel": {
+  "checked": "2026-12-23T08:19:32Z",
+  "name": "Canopy Dubai The Greens Hotel",
   "v": 2
  },
  "capella": {
@@ -488,6 +500,11 @@
   "phone_source": "https://www.gasarabian.com/",
   "v": 2,
   "website": "https://www.gasarabian.com/"
+ },
+ "gas arabian services": {
+  "checked": "2026-12-23T08:19:32Z",
+  "name": "GAS Arabian Services",
+  "v": 2
  },
  "ginco": {
   "checked": "2026-11-27T10:30:59Z",
@@ -918,6 +935,11 @@
  "red sea global": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Red Sea Global",
+  "v": 2
+ },
+ "resilient": {
+  "checked": "2026-12-23T08:19:32Z",
+  "name": "Resilient",
   "v": 2
  },
  "ritz carlton": {

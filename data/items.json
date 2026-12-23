@@ -1,8 +1,149 @@
 {
- "generated": "2026-12-22T08:28:19Z",
- "count": 108,
- "feeds_checked": 41,
+ "generated": "2026-12-23T08:19:32Z",
+ "count": 110,
+ "feeds_checked": 42,
  "items": [
+  {
+   "id": "21cd87f578bc",
+   "title": "Target Engineering Wins $293M Contracts in UAE Energy Sector",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUpyNkc0MjltMV9TSXNPR1hOS1JJU0J1WU5fZ051Q04zcGtkOXdtcks0M1ZQdkFhN1BKQlc1Q1ZYc2g2LXpkdzJYMDN1NzZ1MWRfcV9seU9PU1dZcUlMcnBZcWo1OVU5VzZTQ2ZFUmNRUmx1VEVCbmN6WDBhYk83QkpoZ0NSQjRzdDR2RmFpZmRCQ3pxdkFIQzJwQlBnQmZyUEFiRjlFYmlFVjNBREs1elRXY0tRcFU?oc=5",
+   "source": "Saudi Gulf Projects",
+   "feed": "GN: UAE oil & gas contracts",
+   "summary": "",
+   "published": "2026-12-23T06:08:50Z",
+   "first_seen": "2026-12-22T08:28:19Z",
+   "section": "awards",
+   "score": "low",
+   "country": "UAE",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Target Engineering",
+   "client": "",
+   "why": "Target Engineering just won work in UAE: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "preview": {
+    "excerpt": "LEC Holdings, a leading construction group, has announced that one",
+    "image": "https://www.gdnonline.com/gdnimages/20261222\\TA_20261222101739.jpg",
+    "url": "https://www.gdnonline.com/Details/1416577/Alec-unit-Target-Engineering-wins-$293m-EPC-contracts-in-UAE-energy-sector-"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Target%20Engineering%20Procurement%20Manager",
+    "website": "https://www.target.ae/",
+    "guessed": true,
+    "phone": "02-2052222",
+    "phone_source": "https://www.target.ae/contact-us",
+    "email": "mechanical@target.ae",
+    "email_source": "https://www.target.ae/contact-us",
+    "contact_page": "https://www.target.ae/contact-us"
+   }
+  },
+  {
+   "id": "3c7121c0aa81",
+   "title": "New York’s The Carlyle Hotel to Open in Dubai in 2029",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUt0dHBNenRGY3FuNTRFb1lDVl94U05jTjZoX0swSThoWFJ6VVVpQkVwZFZUYmtwV1pwOFI0d0JvdGdjeUxJRUlQSW95MXRKQXcxb0JQNHlxcHdZS25PTFd3R2hJSzN4UE1KWVhuelUyMzFHRUpZR0RlY285b1hBQW9CZ18zdUxZZ1JRZzBlQQ?oc=5",
+   "source": "CairoScene",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-22T23:05:22Z",
+   "first_seen": "2026-12-16T13:11:07Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "York's The Carlyle Hotel",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach York's The Carlyle Hotel while they are still buying.",
+   "also": 2,
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=York%27s%20The%20Carlyle%20Hotel%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "8354f3bc6193",
+   "title": "Canopy Dubai The Greens Hotel Opens",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53aE42eUd6NWZoQ3VnenJSRkVqeWIzdUxlRjZQS2E1bWJLNmlQbndSVW4taVhENEdfSnhhZVBmOTBNazR0d3dSdHd6VU52eEhlZF9DelJSaEF0enBXXy1aN0VB?oc=5",
+   "source": "Hotel News Resource",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-22T16:06:16Z",
+   "first_seen": "2026-12-08T12:49:15Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Canopy Dubai The Greens Hotel",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Canopy Dubai The Greens Hotel while they are still buying.",
+   "also": 1,
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Canopy%20Dubai%20The%20Greens%20Hotel%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "cf39698eb76b",
+   "title": "Accor signs deal for 185-key Novotel in Jeddah",
+   "link": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings, jeddah, ...",
+   "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-22T11:00:00Z",
+   "first_seen": "2026-12-23T08:19:32Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Accor",
+   "client": "",
+   "why": "Accor just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
+    "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings…"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Accor%20Pre-opening%20General%20Manager",
+    "website": "https://group.accor.com/en",
+    "contact_page": "https://group.accor.com/en/contact/newsletter"
+   }
+  },
   {
    "id": "0c194832e8dd",
    "title": "Saudi Arabia’s EDARAT wins two GPU-as-a-service contracts worth $40.6mln",
@@ -32,45 +173,14 @@
    }
   },
   {
-   "id": "3c7121c0aa81",
-   "title": "New York’s The Carlyle Hotel to Open in Dubai in 2029",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUt0dHBNenRGY3FuNTRFb1lDVl94U05jTjZoX0swSThoWFJ6VVVpQkVwZFZUYmtwV1pwOFI0d0JvdGdjeUxJRUlQSW95MXRKQXcxb0JQNHlxcHdZS25PTFd3R2hJSzN4UE1KWVhuelUyMzFHRUpZR0RlY285b1hBQW9CZ18zdUxZZ1JRZzBlQQ?oc=5",
-   "source": "CairoScene",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-21T15:57:03Z",
-   "first_seen": "2026-12-16T13:11:07Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "York's The Carlyle Hotel",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach York's The Carlyle Hotel while they are still buying.",
-   "also": 2,
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=York%27s%20The%20Carlyle%20Hotel%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "21cd87f578bc",
-   "title": "Target Engineering Wins $293M Contracts in UAE Energy Sector",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUpyNkc0MjltMV9TSXNPR1hOS1JJU0J1WU5fZ051Q04zcGtkOXdtcks0M1ZQdkFhN1BKQlc1Q1ZYc2g2LXpkdzJYMDN1NzZ1MWRfcV9seU9PU1dZcUlMcnBZcWo1OVU5VzZTQ2ZFUmNRUmx1VEVCbmN6WDBhYk83QkpoZ0NSQjRzdDR2RmFpZmRCQ3pxdkFIQzJwQlBnQmZyUEFiRjlFYmlFVjNBREs1elRXY0tRcFU?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: UAE oil & gas contracts",
-   "summary": "",
-   "published": "2026-12-21T14:53:56Z",
-   "first_seen": "2026-12-22T08:28:19Z",
+   "id": "0689fa6a93e1",
+   "title": "UAE 2026 in review: Resilient economy adapts to change, opens new avenues for growth",
+   "link": "https://www.wam.ae/en/article/c3vp0a2-uae-2026-review-resilient-economy-adapts-change",
+   "source": "Emirates News Agency",
+   "feed": "Bing: UAE oil & gas contracts",
+   "summary": "The UAE delivered an exceptional economic performance in 2026, reflecting the strength of its development model, economic competitiveness, and capacity for sustainable growth.Strong indicators across ...",
+   "published": "2026-12-22T02:12:00Z",
+   "first_seen": "2026-12-23T08:19:32Z",
    "section": "awards",
    "score": "low",
    "country": "UAE",
@@ -78,28 +188,20 @@
    "matched": {
     "product": [],
     "trigger": [
-     "contract win"
+     "opens"
     ]
    },
    "compliance": [],
-   "lead": "Target Engineering",
+   "lead": "Resilient",
    "client": "",
-   "why": "Target Engineering just won work in UAE: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "why": "New project in UAE: a new site will need communications. Reach Resilient while they are still buying.",
    "preview": {
-    "url": "https://www.gdnonline.com/Details/1416577/Alec-unit-Target-Engineering-wins-$293m-EPC-contracts-in-UAE-energy-sector-",
-    "image": "https://www.gdnonline.com/gdnimages/20261222\\TA_20261222101739.jpg",
-    "excerpt": "LEC Holdings, a leading construction group, has announced that one"
+    "url": "https://www.wam.ae/en/article/c3vp0a2-uae-2026-review-resilient-economy-adapts-change",
+    "excerpt": "The UAE delivered an exceptional economic performance in 2026, reflecting the strength of its development model, economic competitiveness, and capacity for sustainable growth.Strong indicators across…"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Target%20Engineering%20Procurement%20Manager",
-    "website": "https://www.target.ae/",
-    "guessed": true,
-    "phone": "02-2052222",
-    "phone_source": "https://www.target.ae/contact-us",
-    "email": "mechanical@target.ae",
-    "email_source": "https://www.target.ae/contact-us",
-    "contact_page": "https://www.target.ae/contact-us"
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Resilient%20Procurement%20Manager"
    }
   },
   {
@@ -495,7 +597,7 @@
    "id": "9d42f2edebd9",
    "title": "UAE-backed heart hospital opens in Cairo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlNUUXhkU1pySkMzNk9QY3N3eFRpY3MtVDM5TkRJUEtoS25XalFBa3BNVkkyQ2R3X01XVVFDWnlvWlA2bldBUF9faGVsdmNEM295aS1STUtYQzdKMmFLMG8tQnhPbXY5ZTdJNGVqcDVqSWdxZWFxeEtsWmEtSHlTVDdoY3R5ek8xaGc1MnN5aktyUQ?oc=5",
-   "source": "The National",
+   "source": "thenationalnews.com",
    "feed": "GN: Hospital projects",
    "summary": "",
    "published": "2026-12-16T14:27:00Z",
@@ -655,37 +757,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Emirates%20Stallions%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "a211ffd4e96b",
-   "title": "Hilton Opens 210-Room Canopy Hotel in Dubai’s The Greens",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUNwSEw5VE1TYXZuZlBVSGhBYzViZW03M2xpUHBDOU83T0dtcHFBVzlvWXlEUmhyOEhhYnJJa2U4MGdZc0JBLUt3MXlHQl9iS2ozX08tUUMtU3k5RVlMOUFtdjRSa1NfWDFmOVYzbUF6TWFmTS0wMzN3TkMtSXJpUDBoUmxuaFpaamRBMU1Jc0hCZG8?oc=5",
-   "source": "CairoScene",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-16T06:38:48Z",
-   "first_seen": "2026-12-08T12:49:15Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Hilton",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
-    "website": "https://www.hilton.com"
    }
   },
   {
@@ -1078,7 +1149,7 @@
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
    },
-   "also": 1
+   "also": 2
   },
   {
    "id": "ababe29687d6",
@@ -1140,12 +1211,12 @@
    "lead": "Hilton",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hilton while they are still buying.",
+   "also": 2,
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Pre-opening%20General%20Manager",
     "website": "https://www.hilton.com"
-   },
-   "also": 2
+   }
   },
   {
    "id": "d6417c5bab52",
@@ -1384,44 +1455,6 @@
    }
   },
   {
-   "id": "38ddd0649eb5",
-   "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
-   "source": "Construction Week Online",
-   "feed": "GN via Construction Week: awards",
-   "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
-   "published": "2026-12-10T13:05:30Z",
-   "first_seen": "2026-12-10T16:22:04Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Muscat Downtown",
-   "client": "",
-   "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
-   "direct_url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
-   "also": 1,
-   "preview": {
-    "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
-    "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al…"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
-   }
-  },
-  {
    "id": "612effe39a10",
    "title": "Radisson to open five-star hotel in Fujairah",
    "link": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
@@ -1494,6 +1527,44 @@
     "guessed": true,
     "email": "info@beachncanteen.ae",
     "email_source": "https://www.beachcanteen.ae/"
+   }
+  },
+  {
+   "id": "38ddd0649eb5",
+   "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
+   "source": "Construction Week Online",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al ...",
+   "published": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Muscat Downtown",
+   "client": "",
+   "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
+   "direct_url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
+   "also": 1,
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali",
+    "image": "https://www.bing.com/th?id=ONUT.9f0vJVNh0Uk64YgmUCe3kQ&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Agreements cover a new waterfront business district in Muscat and a major mountain development in the Hajar Mountains. Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali. Al Jabal Al…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
    }
   },
   {
@@ -2525,8 +2596,7 @@
    "score": "medium",
    "country": "Saudi Arabia",
    "sectors": [
-    "oil & gas",
-    "construction"
+    "oil & gas"
    ],
    "matched": {
     "product": [],
@@ -2538,7 +2608,6 @@
    "lead": "Saipem",
    "client": "Aramco",
    "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 8,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
@@ -2548,7 +2617,8 @@
     "email": "organismodivigilanza@saipem.com",
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
+   },
+   "also": 8
   },
   {
    "id": "3698bba8ed4a",
@@ -2591,7 +2661,7 @@
    "source": "SteelOrbis",
    "feed": "GN: Saudi EPC contracts",
    "summary": "",
-   "published": "2026-12-02T08:21:54Z",
+   "published": "2026-12-02T08:00:00Z",
    "first_seen": "2026-12-02T23:53:10Z",
    "section": "awards",
    "score": "medium",
@@ -2609,6 +2679,7 @@
    "lead": "East Pipes",
    "client": "Aramco",
    "why": "East Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 1,
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=East%20Pipes%20Procurement%20Manager",
@@ -3057,6 +3128,36 @@
    }
   },
   {
+   "id": "014bd423db03",
+   "title": "GAS Arabian Services Secures Saudi Aramco Order Worth Over $38.4M",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjctd1drZFBKa21OQTZjN0hBOUpaaUdVN24yYW85QndsWG5raVJMVUJ6TVNCLTNXQ25fSUNyOEZRN2xGQlRhYUNTNXpFN2FlYm5jNXI1R2ZidllyLTUxVThubFlKbER1czRhWENObnRXdUZ4NktRZmpsOHZmSmU1bkYyZnlEdjFFN2xHOTRONGVJTS1obE1iR29kWU1HOTdXM0pVeXFkczFESmZXNUVZZHNPcw?oc=5",
+   "source": "Forbes Middle East",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-11-29T08:00:00Z",
+   "first_seen": "2026-12-23T08:19:32Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "GAS Arabian Services",
+   "client": "Saudi Aramco",
+   "why": "GAS Arabian Services just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=GAS%20Arabian%20Services%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "02d4ea680708",
    "title": "Dubai awards $21.8bln in airport contracts as UAE aviation expands",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWJmYm5hZE01MHEzOUlScGNfM3lpdjZqMlZSVWxOTUU1RS01dFR5Q2Q5anM0SmxVQkg1N2NvZEFqRTE5QkJOcVVnREZPT2FuV0pndmF2aXR1UjRTUk80WkpJR3dVMzhFNVd1YWcyLV8zTkZURnZqTVo4N3Y5UmRWNWp1djZUY2sybXJkTXdiUnNkaW5NNnZjUW81TlRHRXZibGpUY3FITGVHdHJDUUJpRUpDYlZoRGI5TEE4dg?oc=5",
@@ -3252,7 +3353,7 @@
    "lead": "Al Maktoum International Airport",
    "client": "",
    "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "also": 1,
+   "also": 2,
    "preview": {
     "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
     "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31"
@@ -3535,7 +3636,7 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "also": 3,
+   "also": 2,
    "preview": {
     "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
     "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
@@ -3720,49 +3821,6 @@
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hoxton%20Pre-opening%20General%20Manager"
    }
-  },
-  {
-   "id": "fca7a8a05ce7",
-   "title": "GAS Arabian signs three-year unit-rate pipeline installation contract with Saudi Aramco",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZWllnaHpVMVZ0dmVjOEVYSnc1WEdCaTBGcm5RaVNBcjMwaDF3aVBfU2oycnBBMmprdW00SkhKc3BpTkM3Q1pzZDRwaW9vQV9RdERtbjJoYkphbDBodUZHX2NTdEtkNUxKTng5MENWMTg5M2Z2VWpPVw?oc=5",
-   "source": "Oil & Gas Middle East",
-   "feed": "GN: Utilities projects",
-   "summary": "",
-   "published": "2026-11-23T04:12:05Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "GAS Arabian",
-   "client": "Saudi Aramco",
-   "why": "GAS Arabian just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.oilandgasmiddleeast.com/news/gas-arabian-aramco-unit-rate",
-    "image": "https://www.bing.com/th?id=ONUT.YO8OQ7TTcuCAT-yQwNbIyQ&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "GAS Arabian has signed a unit-rate pipeline installation contract with Saudi Aramco, with a three-year term and a 24-month extension option."
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=GAS%20Arabian%20Procurement%20Manager",
-    "website": "https://www.gasarabian.com/",
-    "guessed": true,
-    "phone": "+966 13 835 1500",
-    "phone_source": "https://www.gasarabian.com/",
-    "email": "sales@gasarabian.com",
-    "email_source": "https://www.gasarabian.com/",
-    "contact_page": "https://www.gasarabian.com/contact-us.html"
-   },
-   "also": 1
   }
  ]
 }

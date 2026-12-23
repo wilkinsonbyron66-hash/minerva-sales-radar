@@ -1,4 +1,9 @@
 {
+ "014bd423db03": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "0198ea7a787c": {
   "d": 1,
   "excerpt": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised the...",
@@ -26,6 +31,13 @@
   "url": "https://www.constructionweekonline.com/news/emaar-signs-alibaba-cloud-deal-to-speed-ai-and-cloud-overhaul",
   "v": 2
  },
+ "0689fa6a93e1": {
+  "d": 1,
+  "excerpt": "",
+  "image": "",
+  "url": "https://www.wam.ae/en/article/c3vp0a2-uae-2026-review-resilient-economy-adapts-change",
+  "v": 2
+ },
  "0a358b8881e1": {
   "b": 1,
   "d": 1,
@@ -38,7 +50,7 @@
  },
  "0c194832e8dd": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "0cd2d5f4dd01": {
@@ -194,7 +206,7 @@
  },
  "3c7121c0aa81": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "3eb1d87cce53": {
@@ -337,6 +349,11 @@
   "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
   "v": 2
  },
+ "8354f3bc6193": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "8400afa4dc07": {
   "b": 1,
   "d": 1,
@@ -425,11 +442,6 @@
   "v": 2
  },
  "a1d9b08d0ace": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "a211ffd4e96b": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -581,9 +593,15 @@
   "url": "https://www.constructionweekonline.com/news/saudi-arabia-opens-first-stadium-for-2034-fifa-world-cup",
   "v": 2
  },
+ "cf39698eb76b": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
+  "v": 2
+ },
  "d0328beb19b6": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "d30ddd898017": {
@@ -717,14 +735,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/urban-capital-launches-aram-tower-in-abu-dhabi-debut-project",
-  "v": 2
- },
- "fca7a8a05ce7": {
-  "b": 1,
-  "d": 1,
-  "snippet": "GAS Arabian has signed a unit-rate pipeline installation contract with Saudi Aramco, with a three-year term and a 24-month extension option.",
-  "thumb": "https://www.bing.com/th?id=ONUT.YO8OQ7TTcuCAT-yQwNbIyQ&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.oilandgasmiddleeast.com/news/gas-arabian-aramco-unit-rate",
   "v": 2
  }
 }
