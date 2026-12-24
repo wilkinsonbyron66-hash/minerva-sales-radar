@@ -11,6 +11,16 @@
   "name": "ADNOC",
   "v": 2
  },
+ "adnoc drilling": {
+  "checked": "2026-12-24T08:18:02Z",
+  "contact_page": "https://www.adnocdrilling.ae/en/contact-us",
+  "guessed": true,
+  "name": "Adnoc Drilling",
+  "phone": "+971 2 677 6100",
+  "phone_source": "https://www.adnocdrilling.ae/en/contact-us",
+  "v": 2,
+  "website": "https://www.adnocdrilling.ae/"
+ },
  "aecom": {
   "checked": "2026-11-29T09:51:01Z",
   "contact_page": "https://aecom.com/contact-us/",
@@ -646,6 +656,11 @@
   "v": 2,
   "website": "http://www.kbr.com/"
  },
+ "kec": {
+  "checked": "2026-12-24T08:18:02Z",
+  "name": "KEC",
+  "v": 2
+ },
  "longevity and wellness clinic shookra": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Longevity and wellness clinic Shookra",
@@ -845,6 +860,11 @@
  "oil": {
   "checked": "2026-11-24T11:25:41Z",
   "name": "Oil",
+  "v": 2
+ },
+ "oneic": {
+  "checked": "2026-12-24T08:18:02Z",
+  "name": "ONEIC",
   "v": 2
  },
  "oppenheim group": {

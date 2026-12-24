@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T08:19:32Z",
- "count": 110,
+ "generated": "2026-12-24T08:18:02Z",
+ "count": 112,
  "feeds_checked": 42,
  "items": [
   {
@@ -10,7 +10,7 @@
    "source": "Saudi Gulf Projects",
    "feed": "GN: UAE oil & gas contracts",
    "summary": "",
-   "published": "2026-12-23T06:08:50Z",
+   "published": "2026-12-24T06:29:19Z",
    "first_seen": "2026-12-22T08:28:19Z",
    "section": "awards",
    "score": "low",
@@ -44,34 +44,142 @@
    }
   },
   {
-   "id": "3c7121c0aa81",
-   "title": "New York’s The Carlyle Hotel to Open in Dubai in 2029",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUt0dHBNenRGY3FuNTRFb1lDVl94U05jTjZoX0swSThoWFJ6VVVpQkVwZFZUYmtwV1pwOFI0d0JvdGdjeUxJRUlQSW95MXRKQXcxb0JQNHlxcHdZS25PTFd3R2hJSzN4UE1KWVhuelUyMzFHRUpZR0RlY285b1hBQW9CZ18zdUxZZ1JRZzBlQQ?oc=5",
-   "source": "CairoScene",
-   "feed": "GN: Hotel openings UAE",
+   "id": "9c301fbfdf47",
+   "title": "Saudi Arabia’s KEC awards design contract for $2bln Knowledge Gardens project",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXZTTUVVU214cnBxLVE3S0x5bUdscDZ6YkRYd0FlTm5vVEFMT0ltTzgxU3ZKSEN6cWt0dXBpTnduOUtwZk10UWxlQ1B5VTVxVkdwNEFBYXRtaktwM3A0UUQzODRaWGRoam9ZX2xrZUVKV0JpdmhUaGw5SW15VUVCM2FCUjlRY1NMUkJ1UEZiVmJNYUpQbE5VSWItMHdiaTU5OWFnQ01vMzdHdWNFVlZKMFduRWhjTnBuUXlWUndvUjR6R2U1THlrRHhR?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
    "summary": "",
-   "published": "2026-12-22T23:05:22Z",
-   "first_seen": "2026-12-16T13:11:07Z",
+   "published": "2026-12-23T17:07:13Z",
+   "first_seen": "2026-12-24T08:18:02Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Saudi Arabia",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "KEC",
+   "client": "",
+   "why": "KEC just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=KEC%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "4ef9cc7147ea",
+   "title": "Saudi Aramco awards another steel pipe supply contract to Arabian Pipes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJYZ1FkcUw1Wlp3Sm5SSE5ncmoya0YwU29MY0pMWG15eWNraFhmV3VYaDNqcldORGhHT0pZQ3R3X0ExYk1OTmNoaXJrWnhuZGpaRlpWOHpzOEtWa2psdlY4VjV6ZlVUR3RqcEJlMU93R1R0bWpNUjVjZ3hndEFZVXd4OFdXWVgtRGlmd3lKWlp4THduY2c5aGtSTVBHQkdVX0ZGWEhfYU82MmtlekEycGEyWUFmMVJqY3JSMHNsLVd1YVU2WkQ3cXpfc0lMdw?oc=5",
+   "source": "SteelOrbis",
+   "feed": "GN: Saudi EPC contracts",
+   "summary": "",
+   "published": "2026-12-23T08:25:43Z",
+   "first_seen": "2026-12-24T08:18:02Z",
    "section": "awards",
    "score": "medium",
-   "country": "UAE",
+   "country": "Saudi Arabia",
    "sectors": [
-    "hospitality"
+    "oil & gas"
    ],
    "matched": {
     "product": [],
     "trigger": [
-     "to open"
+     "contract win"
     ]
    },
    "compliance": [],
-   "lead": "York's The Carlyle Hotel",
+   "lead": "Arabian Pipes",
+   "client": "Aramco",
+   "why": "Arabian Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Arabian%20Pipes%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "cf39698eb76b",
+   "title": "Accor signs deal for 185-key Novotel in Jeddah",
+   "link": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings, jeddah, ...",
+   "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-23T01:00:00Z",
+   "first_seen": "2026-12-23T08:19:32Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Accor",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach York's The Carlyle Hotel while they are still buying.",
-   "also": 2,
+   "why": "Accor just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
+    "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings…"
+   },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=York%27s%20The%20Carlyle%20Hotel%20Pre-opening%20General%20Manager"
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Accor%20Pre-opening%20General%20Manager",
+    "website": "https://group.accor.com/en",
+    "contact_page": "https://group.accor.com/en/contact/newsletter"
+   }
+  },
+  {
+   "id": "23e0e3abf269",
+   "title": "Adnoc Drilling secures first major Drill-to-Operate contract worth $1.2bn",
+   "link": "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
+   "source": "The National",
+   "feed": "Bing: UAE oil & gas contracts",
+   "summary": "Four-year deal from Adnoc Onshore to provide wellhead tie-in services across five oil and gasfields in Abu Dhabi ...",
+   "image": "https://www.bing.com/th?id=ONUT.nEgMJhRuGOwLaSpwF14y0g&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-22T21:23:00Z",
+   "first_seen": "2026-12-24T08:18:02Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "oil & gas"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Adnoc Drilling",
+   "client": "",
+   "why": "Adnoc Drilling just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
+    "image": "https://www.thenationalnews.com/resizer/v2/DOCBC56Y35DVXGFLY7HYJBOBBM.jpg?auth=8cd6d749d66046840e6191a84eb257c2c34bea96fc36ec79e991b47e7634f5ad&smart=true&width=1200&height=630",
+    "excerpt": "Four-year deal from Adnoc Onshore to provide wellhead tie-in services across five oil and gasfields in Abu Dhabi"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Adnoc%20Drilling%20Procurement%20Manager",
+    "website": "https://www.adnocdrilling.ae/",
+    "guessed": true,
+    "phone": "+971 2 677 6100",
+    "phone_source": "https://www.adnocdrilling.ae/en/contact-us",
+    "contact_page": "https://www.adnocdrilling.ae/en/contact-us"
    }
   },
   {
@@ -103,45 +211,6 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Canopy%20Dubai%20The%20Greens%20Hotel%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "cf39698eb76b",
-   "title": "Accor signs deal for 185-key Novotel in Jeddah",
-   "link": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
-   "source": "Hotelier Middle East",
-   "feed": "Bing: Hotelier ME: openings",
-   "summary": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings, jeddah, ...",
-   "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-22T11:00:00Z",
-   "first_seen": "2026-12-23T08:19:32Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Accor",
-   "client": "",
-   "why": "Accor just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/hme/accor-signs-deal-for-185-key-novotel-in-jeddah",
-    "image": "https://www.bing.com/th?id=ONUT.ZNpOG2uw3G76qmqhhCI5ig&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "Construction of the property is already complete as the group continues to expand its midscale portfolio in Saudi Arabia. Accor signs deal for 185-key Novotel in Jeddah. accor, hotel openings…"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Accor%20Pre-opening%20General%20Manager",
-    "website": "https://group.accor.com/en",
-    "contact_page": "https://group.accor.com/en/contact/newsletter"
    }
   },
   {
@@ -196,12 +265,47 @@
    "client": "",
    "why": "New project in UAE: a new site will need communications. Reach Resilient while they are still buying.",
    "preview": {
-    "url": "https://www.wam.ae/en/article/c3vp0a2-uae-2026-review-resilient-economy-adapts-change",
-    "excerpt": "The UAE delivered an exceptional economic performance in 2026, reflecting the strength of its development model, economic competitiveness, and capacity for sustainable growth.Strong indicators across…"
+    "excerpt": "The UAE delivered an exceptional economic performance in 2026, reflecting the strength of its development model, economic competitiveness, and capacity for sustainable growth.Strong indicators across…",
+    "url": "https://www.wam.ae/en/article/c3vp0a2-uae-2026-review-resilient-economy-adapts-change"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Resilient%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "2b7f1b3a8aef",
+   "title": "Diriyah Company Awards $202.2 Million Contract to China Harbour Engineering Company for Major Excavation Works Driving Diriyah's Development",
+   "link": "https://www.spa.gov.sa/en/N2228819",
+   "source": "Saudi Press Agency",
+   "feed": "Bing: Saudi giga-project contracts",
+   "summary": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According to ...",
+   "published": "2026-12-21T16:00:00Z",
+   "first_seen": "2026-12-21T08:23:26Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Diriyah Company",
+   "client": "",
+   "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "excerpt": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According…",
+    "image": "https://portalcdn.spa.gov.sa/backend/original/202305/ZX1romRxp19Z9er2vabqb9FKW568E83SYH5rgaap.png",
+    "url": "https://www.spa.gov.sa/en/N2228819"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Diriyah%20Company%20Procurement%20Manager"
    }
   },
   {
@@ -268,6 +372,42 @@
    },
    "contact": {
     "ask_for": "Procurement / Tenders department (quote the tender reference)"
+   }
+  },
+  {
+   "id": "8f08ac25665a",
+   "title": "Oman engineering firm ONEIC wins power infrastructure deal from PDO",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEJ5THVVMFRwTE0zcGMxdUtpN3RCbG1MZW9RYkdjLTRITTNCWXVPWEZENUZVc0pXTlhYVUNObVY4TEIxTEpxQUtBbEFGSHg2UnV5U2JLeTJqRzNWNjJsX21aQTZzeVNESkhlX1E5Z2U0dU9BcEZVRVY2enRNUGJldFpLV0JtSWVNYi1iY2VXTEpNdmprXzgwRUZfd0hrVGR4Q1N5M2pzN08wWVhwdGc?oc=5",
+   "source": "Zawya",
+   "feed": "GN via Zawya: contracts",
+   "summary": "",
+   "published": "2026-12-21T06:25:00Z",
+   "first_seen": "2026-12-24T08:18:02Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "oil & gas",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "ONEIC",
+   "client": "PDO",
+   "why": "ONEIC just won work in Oman: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.gdnonline.com/Details/1416391/Oman-engineering-firm-ONEIC-wins-power-infrastructure-deal-from-PDO",
+    "image": "https://www.gdnonline.com/gdnimages/20261220\\TA_20261220163241.jpg",
+    "excerpt": "man National Engineering &amp; Investment Company (ONEIC) has secured a"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ONEIC%20Procurement%20Manager"
    }
   },
   {
@@ -594,10 +734,49 @@
    }
   },
   {
+   "id": "61e3480acb18",
+   "title": "New York’s storied Carlyle to open a Dubai hotel branch in 2029",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlxYTY1OW85dHpnUzdKVUxncUpmaHd3U0xyMjZZRGxiT2JpdXBpaXlaZDFNMlFPVjdfZEVYVGxsa1BoOWxNM0dOaGJaVFBHbFNOakdrUVR5ckVEcDFEalY3X0dXQ2JKbTFrNFZmZ1FvSHQwRnlTcjIxcnh1NFpFUFZEMVJDNDJPeWJlQTFMLTRDZXhsOGtsMTRPUQ?oc=5",
+   "source": "The Circuit",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-16T17:31:40Z",
+   "first_seen": "2026-12-16T13:11:07Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Carlyle",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
+   "also": 2,
+   "preview": {
+    "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
+    "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
+    "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Carlyle%20Pre-opening%20General%20Manager",
+    "website": "http://www.carlyle.com",
+    "phone": "+1 202 729 5626",
+    "phone_source": "https://www.wikidata.org/wiki/Q926806"
+   }
+  },
+  {
    "id": "9d42f2edebd9",
    "title": "UAE-backed heart hospital opens in Cairo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlNUUXhkU1pySkMzNk9QY3N3eFRpY3MtVDM5TkRJUEtoS25XalFBa3BNVkkyQ2R3X01XVVFDWnlvWlA2bldBUF9faGVsdmNEM295aS1STUtYQzdKMmFLMG8tQnhPbXY5ZTdJNGVqcDVqSWdxZWFxeEtsWmEtSHlTVDdoY3R5ek8xaGc1MnN5aktyUQ?oc=5",
-   "source": "thenationalnews.com",
+   "source": "The National",
    "feed": "GN: Hospital projects",
    "summary": "",
    "published": "2026-12-16T14:27:00Z",
@@ -650,7 +829,6 @@
    "lead": "Royal Development Holding",
    "client": "",
    "why": "Royal Development Holding just won work in the region: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "Al Diyar General Contracting Company appointed to deliver the main construction works for Rotana Residences North",
     "image": "https://media.zawya.com/prod/images/gm_preview/e882303ed362-main-works-award-press-image.jpg",
@@ -816,7 +994,7 @@
     ]
    },
    "compliance": [],
-   "lead": "",
+   "lead": "Al Maktoum",
    "client": "",
    "why": "New project in UAE: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
    "preview": {
@@ -825,39 +1003,10 @@
     "url": "https://www.msn.com/en-ae/news/national/heart-hospital-backed-by-mohammed-bin-rashid-al-maktoum-global-initiatives-opens-in-cairo/ar-AA2jDBiZ"
    },
    "contact": {
-    "ask_for": "Facilities Manager or Security Manager"
-   }
-  },
-  {
-   "id": "881401e88c4e",
-   "title": "Rosewood Hotel Group to open The Carlyle in Dubai, Tokyo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdU1aNmJSY21RVlJaMWs5MW1fNk16LVN3eF9neUF2NDBxZDBvdUJydmgySGExSURPa1RVd0k0NWxPVmctVkM3Sm8zV0V0Z0k5SktqQWhUZjY0aDd0N2VkT1d4MjNlc2c4a1FFTFRBUTZEWi1aMVV3dUxLamxvbGRpaEdlYzF2bG5iZGFHSHIzVDRQeUlWbE9QQ19aOXBZR1VVV0lxZTJXcndkSERySFk4?oc=5",
-   "source": "The Standard (HK)",
-   "feed": "GN: Hotel openings UAE",
-   "summary": "",
-   "published": "2026-12-15T11:57:20Z",
-   "first_seen": "2026-12-15T21:12:34Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Facilities%20Manager"
    },
-   "compliance": [],
-   "lead": "Rosewood Hotel Group",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Rosewood Hotel Group while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rosewood%20Hotel%20Group%20Pre-opening%20General%20Manager",
-    "website": "https://www.rosewoodhotelgroup.com"
-   }
+   "also": 1
   },
   {
    "id": "0a358b8881e1",
@@ -931,6 +1080,37 @@
     "phone": "+44 020 7341 7052",
     "phone_source": "https://www.chevalcollection.com/en/",
     "contact_page": "https://www.chevalcollection.com/en/contact/"
+   }
+  },
+  {
+   "id": "881401e88c4e",
+   "title": "Rosewood Hotel Group to open The Carlyle in Dubai, Tokyo",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdU1aNmJSY21RVlJaMWs5MW1fNk16LVN3eF9neUF2NDBxZDBvdUJydmgySGExSURPa1RVd0k0NWxPVmctVkM3Sm8zV0V0Z0k5SktqQWhUZjY0aDd0N2VkT1d4MjNlc2c4a1FFTFRBUTZEWi1aMVV3dUxLamxvbGRpaEdlYzF2bG5iZGFHSHIzVDRQeUlWbE9QQ19aOXBZR1VVV0lxZTJXcndkSERySFk4?oc=5",
+   "source": "The Standard (HK)",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2026-12-15T08:00:00Z",
+   "first_seen": "2026-12-15T21:12:34Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "to open"
+    ]
+   },
+   "compliance": [],
+   "lead": "Rosewood Hotel Group",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Rosewood Hotel Group while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rosewood%20Hotel%20Group%20Pre-opening%20General%20Manager",
+    "website": "https://www.rosewoodhotelgroup.com"
    }
   },
   {
@@ -1028,7 +1208,7 @@
    "lead": "Meraas",
    "client": "",
    "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 3,
+   "also": 2,
    "preview": {
     "excerpt": "Construction is under way, with completion scheduled for 2028",
     "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
@@ -1609,7 +1789,7 @@
     "email_source": "https://meraas.com/en/contact-us",
     "contact_page": "https://meraas.com/en/contact-us"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "dc740c07f5fc",
@@ -1857,42 +2037,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Critical%20Communications%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "2b7f1b3a8aef",
-   "title": "Diriyah Company Awards $202.2 Million Contract to China Harbour Engineering Company for Major Excavation Works Driving Diriyah's Development",
-   "link": "https://www.spa.gov.sa/en/N2228819",
-   "source": "Saudi Press Agency",
-   "feed": "Bing: Saudi giga-project contracts",
-   "summary": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According to ...",
-   "image": "https://www.bing.com/th?id=ONUT.hsGhcz-3sEJar3n1gjZBCA&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-08T16:01:00Z",
-   "first_seen": "2026-12-21T08:23:26Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Diriyah Company",
-   "client": "",
-   "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According…",
-    "image": "https://portalcdn.spa.gov.sa/backend/original/202305/ZX1romRxp19Z9er2vabqb9FKW568E83SYH5rgaap.png",
-    "url": "https://www.spa.gov.sa/en/N2228819"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Diriyah%20Company%20Procurement%20Manager"
    }
   },
   {
@@ -2389,11 +2533,9 @@
    "published": "2026-12-04T08:00:00Z",
    "first_seen": "2026-12-05T10:11:37Z",
    "section": "awards",
-   "score": "medium",
+   "score": "low",
    "country": "UAE",
-   "sectors": [
-    "hospitality"
-   ],
+   "sectors": [],
    "matched": {
     "product": [],
     "trigger": [
@@ -2403,15 +2545,15 @@
    "compliance": [],
    "lead": "MYSTIC MIST – HOUSE OF RITUALS",
    "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "why": "New project in UAE: a new site will need communications. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
     "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
     "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Procurement%20Manager"
    }
   },
   {
@@ -2618,7 +2760,7 @@
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
    },
-   "also": 8
+   "also": 6
   },
   {
    "id": "3698bba8ed4a",
@@ -3433,7 +3575,7 @@
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
    },
-   "also": 3
+   "also": 4
   },
   {
    "id": "bb882615b6a3",
@@ -3636,7 +3778,6 @@
    "lead": "Six Senses",
    "client": "Jumeirah",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Six Senses while they are still buying.",
-   "also": 2,
    "preview": {
     "excerpt": "Six Senses opens Six Senses The Palm, Dubai on Palm Jumeirah, its first UAE property, with 61 suites, 172 private residences, and a 5,500 sqm spa and Longevity Clinic.",
     "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/six-senses-the-palm-dubai-pool.jpg",
@@ -3747,79 +3888,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BEYOND%20Developments%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "a4d4a2cde9c6",
-   "title": "The Ritz-Carlton opens at AMAALA on Saudi Arabia’s Red Sea coast",
-   "link": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests",
-   "published": "2026-11-24T05:43:32Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ritz-Carlton",
-   "client": "",
-   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Ritz-Carlton while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
-    "excerpt": "The resort overlooks the Triple Bay marina and has a 1,225 sq m spa and a ballroom that can host up to 1,200 guests"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ritz-Carlton%20Pre-opening%20General%20Manager",
-    "website": "http://www.ritzcarlton.com/",
-    "phone": "00-800-2413-3333",
-    "phone_source": "https://www.ritzcarlton.com/en/contact/",
-    "contact_page": "https://www.ritzcarlton.com/en/contact/"
-   }
-  },
-  {
-   "id": "eb637c194a1d",
-   "title": "The Hoxton to open its first Abu Dhabi hotel and debut branded residences",
-   "link": "https://www.hoteliermiddleeast.com/news/the-hoxton-to-open-its-first-abu-dhabi-hotel-and-debut-branded-residences",
-   "source": "Hotelier Middle East (direct RSS)",
-   "feed": "Hotelier Middle East (direct RSS)",
-   "summary": "The hotel and residences will form part of NOMA, a new 88,000-square-metre neighbourhood planned by Aldar in Saadiyat Cultural District",
-   "published": "2026-11-23T13:20:41Z",
-   "first_seen": "2026-11-24T10:35:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Hoxton",
-   "client": "",
-   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Hoxton while they are still buying.",
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/news/the-hoxton-to-open-its-first-abu-dhabi-hotel-and-debut-branded-residences",
-    "excerpt": "The hotel and residences will form part of NOMA, a new 88,000-square-metre neighbourhood planned by Aldar in Saadiyat Cultural District"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hoxton%20Pre-opening%20General%20Manager"
    }
   }
  ]

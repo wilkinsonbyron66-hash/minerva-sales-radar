@@ -1,7 +1,7 @@
 {
  "014bd423db03": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "0198ea7a787c": {
@@ -114,6 +114,13 @@
   "url": "https://www.gdnonline.com/Details/1416577/Alec-unit-Target-Engineering-wins-$293m-EPC-contracts-in-UAE-energy-sector-",
   "v": 2
  },
+ "23e0e3abf269": {
+  "d": 1,
+  "excerpt": "Four-year deal from Adnoc Onshore to provide wellhead tie-in services across five oil and gasfields in Abu Dhabi",
+  "image": "https://www.thenationalnews.com/resizer/v2/DOCBC56Y35DVXGFLY7HYJBOBBM.jpg?auth=8cd6d749d66046840e6191a84eb257c2c34bea96fc36ec79e991b47e7634f5ad&smart=true&width=1200&height=630",
+  "url": "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
+  "v": 2
+ },
  "25076c1f44d9": {
   "d": 1,
   "tries": 1,
@@ -204,11 +211,6 @@
   "tries": 2,
   "v": 2
  },
- "3c7121c0aa81": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "3eb1d87cce53": {
   "d": 1,
   "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
@@ -251,6 +253,11 @@
   "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
   "v": 2
  },
+ "4ef9cc7147ea": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "50d3e77b0e84": {
   "b": 1,
   "tries": 2,
@@ -285,6 +292,16 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/properties/radisson-to-open-five-star-hotel-in-fujairah",
+  "v": 2
+ },
+ "61e3480acb18": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
+  "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
+  "snippet": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.KwDPC3YPj41qFOVfPMUcRA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
   "v": 2
  },
  "62b7820f0a58": {
@@ -351,7 +368,7 @@
  },
  "8354f3bc6193": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "8400afa4dc07": {
@@ -380,6 +397,16 @@
   "excerpt": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing",
   "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-26/azestmp9/Imageal-Zahra.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
   "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
+  "v": 2
+ },
+ "8f08ac25665a": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "man National Engineering &amp; Investment Company (ONEIC) has secured a",
+  "image": "https://www.gdnonline.com/gdnimages/20261220\\TA_20261220163241.jpg",
+  "snippet": "Oman National Engineering & Investment Company (ONEIC) has secured a five-year framework agreement from Petroleum Development Oman to carry out work on 132kV and 33kV overhead power lines and ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.45hc_u7cDJ3IX1vGPtQv4Q&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.gdnonline.com/Details/1416391/Oman-engineering-firm-ONEIC-wins-power-infrastructure-deal-from-PDO",
   "v": 2
  },
  "95fe8e7ff37a": {
@@ -412,6 +439,11 @@
   "image": "",
   "snippet": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
   "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
+  "v": 2
+ },
+ "9c301fbfdf47": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "9d42f2edebd9": {
@@ -454,12 +486,6 @@
   "snippet": "UNIQUBE to construct staff accommodation and spa buildings for the prestigious island development led by Nadia Zaal ...",
   "thumb": "https://www.bing.com/th?id=ONUT.NwDwaOWpcrEHKkk8aCiCEA&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.zawya.com/en/press-release/companies-news/mulk-international-signs-multimillion-dollar-contract-for-zuha-island-2518293",
-  "v": 2
- },
- "a4d4a2cde9c6": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/news/the-ritz-carlton-opens-at-amaala-on-saudi-arabias-red-sea-coast",
   "v": 2
  },
  "a623c0fa6409": {
@@ -683,12 +709,6 @@
   "excerpt": "The projects stem from an engineering, procurement and construction (EPC) contract awarded by be’ah to Veolia in December 2024",
   "image": "",
   "url": "https://www.zawya.com/en/business/commodities/oman-turns-landfill-methane-into-renewable-electricity-2996449",
-  "v": 2
- },
- "eb637c194a1d": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/news/the-hoxton-to-open-its-first-abu-dhabi-hotel-and-debut-branded-residences",
   "v": 2
  },
  "f3d190e95d18": {
