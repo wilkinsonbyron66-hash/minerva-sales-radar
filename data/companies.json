@@ -63,7 +63,7 @@
   "v": 2
  },
  "al maktoum international airport": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "name": "Al Maktoum International Airport",
   "v": 2
  },
@@ -128,7 +128,7 @@
   "v": 2
  },
  "arabian pipes": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "name": "Arabian Pipes",
   "v": 2
  },
@@ -626,7 +626,7 @@
   "v": 2
  },
  "jumeirah": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "contact_page": "https://www.jumeirah.com/en/jumeirah-group/contact-us",
   "email": "info@jumeirah.com",
   "email_source": "https://www.jumeirah.com/en/jumeirah-group/contact-us/faq",
@@ -659,6 +659,11 @@
  "kec": {
   "checked": "2026-12-24T08:18:02Z",
   "name": "KEC",
+  "v": 2
+ },
+ "kfaed": {
+  "checked": "2026-12-25T08:34:22Z",
+  "name": "KFAED",
   "v": 2
  },
  "longevity and wellness clinic shookra": {
@@ -787,7 +792,7 @@
   "website": "https://www.modon.com/"
  },
  "motorola solutions": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "contact_page": "https://support.motorolasolutions.com/s/contact-us?language=en_US&region=NA",
   "name": "Motorola Solutions",
   "v": 2,
@@ -899,7 +904,7 @@
   "website": "https://palmadevelopment.ae/"
  },
  "pdo": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "name": "PDO",
   "v": 2
  },
@@ -931,7 +936,7 @@
   "website": "https://www.qiddiya.com"
  },
  "radisson": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-25T08:34:22Z",
   "name": "Radisson",
   "v": 2,
   "website": "https://www.radissonhotelgroup.com"
