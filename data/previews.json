@@ -127,13 +127,6 @@
   "url": "https://www.hoteliermiddleeast.com/news/worlds-largest-sofitel-opens-its-first-tower-in-makkah",
   "v": 2
  },
- "2821acd9d349": {
-  "d": 1,
-  "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion",
-  "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-01-20/7w2m5w8q/al-maktoum2.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=99,0,1745,1163",
-  "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion",
-  "v": 2
- },
  "2a8d4315f2ab": {
   "d": 1,
   "tries": 1,
@@ -153,11 +146,24 @@
   "url": "https://www.spa.gov.sa/en/N2228819",
   "v": 2
  },
+ "2cb390d2de62": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.timeoutabudhabi.com/news/the-mangroves-abu-dhabi-hotel",
+  "v": 2
+ },
  "2ed9e5d9a735": {
   "d": 1,
   "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
   "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
   "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
+  "v": 2
+ },
+ "328a13cefc18": {
+  "d": 1,
+  "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
+  "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
+  "url": "https://www.spa.gov.sa/en/N2571620",
   "v": 2
  },
  "32b3ac0ce91a": {
@@ -231,6 +237,12 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
+  "v": 2
+ },
+ "4508bda574f8": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
   "v": 2
  },
  "4703bfaf1aa1": {
@@ -347,13 +359,6 @@
   "tries": 2,
   "v": 2
  },
- "7c0e76609127": {
-  "d": 1,
-  "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
-  "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
-  "url": "https://www.spa.gov.sa/en/w2571620",
-  "v": 2
- },
  "80e4178bb1b3": {
   "d": 1,
   "tries": 1,
@@ -378,13 +383,6 @@
  "881401e88c4e": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "895e499c6c77": {
-  "d": 1,
-  "excerpt": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing",
-  "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-26/azestmp9/Imageal-Zahra.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
-  "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
   "v": 2
  },
  "8d020433587f": {
@@ -471,16 +469,6 @@
  "a1d9b08d0ace": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "a42ebead2ed0": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "UNIQUBE to construct staff accommodation and spa buildings for the prestigious island development led by Nadia Zaal",
-  "image": "https://media.zawya.com/prod/images/gm_preview/a7a7036a5bec-image-4.jpeg",
-  "snippet": "UNIQUBE to construct staff accommodation and spa buildings for the prestigious island development led by Nadia Zaal ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.NwDwaOWpcrEHKkk8aCiCEA&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.zawya.com/en/press-release/companies-news/mulk-international-signs-multimillion-dollar-contract-for-zuha-island-2518293",
   "v": 2
  },
  "a623c0fa6409": {
@@ -586,6 +574,20 @@
   "snippet": "Professional Communication Corporation – Nedaa, the sole and exclusive security network provider for the Government of Dubai, has announced its participation in GITEX GLOBAL 2026, taking place from 8 ...",
   "thumb": "https://www.bing.com/th?id=ONUT.OHuAg0_u448f-JTE3-3DKA&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.gdnonline.com/Details/1414862/Nedaa-to-showcase-evolution-of-mission-critical-communications-at-GITEX-Global",
+  "v": 2
+ },
+ "be69f5f66ced": {
+  "d": 1,
+  "excerpt": "Hotel Trinity, Autograph Collection has opened in downtown Austin with 258 rooms, a guest-only rooftop pool, an oyster bar and live music from next-door Antone's Nightclub.",
+  "image": "https://media.oftmw.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/2026/12/10c0d18b5db6-hotel-trinity-rooftop-view-2-resized-69bdad5888088.jpg",
+  "url": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/",
+  "v": 2
+ },
+ "c2076c54938e": {
+  "d": 1,
+  "excerpt": "Q4 awards cover a luxury Dubai hotel refit and theming for a brand-led UAE attraction",
+  "image": "https://media.assettype.com/gulfnews%2F2026-10-05%2F1b7gkqa7%2FWynn-Al-Marjan-IslandWynn-Marina-Ariel.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+  "url": "https://gulfnews.com/business/company-releases/dubai-fit-out-firm-lands-dh400m-in-hotel-and-attraction-contracts-1.500791361",
   "v": 2
  },
  "c30490ea7788": {

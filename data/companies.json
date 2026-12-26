@@ -574,6 +574,11 @@
   "v": 2,
   "website": "https://www.hilton.com"
  },
+ "hotel trinity": {
+  "checked": "2026-12-26T08:09:33Z",
+  "name": "Hotel Trinity",
+  "v": 2
+ },
  "hoxton": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Hoxton",
@@ -958,7 +963,7 @@
   "website": "http://www.rakairport.com/"
  },
  "red sea global": {
-  "checked": "2026-11-24T08:44:46Z",
+  "checked": "2026-12-26T08:09:33Z",
   "name": "Red Sea Global",
   "v": 2
  },
@@ -1037,7 +1042,7 @@
   "v": 2
  },
  "saipem": {
-  "checked": "2026-11-25T10:51:58Z",
+  "checked": "2026-12-26T08:09:33Z",
   "contact_page": "https://www.saipem.com/en/offices-contacts",
   "email": "organismodivigilanza@saipem.com",
   "email_source": "https://www.saipem.com/en/offices-contacts",

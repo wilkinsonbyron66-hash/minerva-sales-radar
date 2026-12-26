@@ -1,8 +1,44 @@
 {
- "generated": "2026-12-25T08:34:22Z",
- "count": 109,
+ "generated": "2026-12-26T08:09:33Z",
+ "count": 110,
  "feeds_checked": 42,
  "items": [
+  {
+   "id": "4508bda574f8",
+   "title": "Red Sea Global opens 159-berth Shura Island Marina in Saudi Arabia",
+   "link": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "The marina provides direct access to seven resorts and forms part of a waterfront development featuring 10 dining venues and 40 boutiques. Red Sea Global opens 159-berth Shura Island Marina in Saudi ...",
+   "image": "https://www.bing.com/th?id=ONUT.zzvqEcn-3aZO3t0oc1cThw&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-25T11:00:00Z",
+   "first_seen": "2026-12-26T08:09:33Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Red Sea Global",
+   "client": "",
+   "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach Red Sea Global while they are still buying.",
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
+    "image": "https://www.bing.com/th?id=ONUT.zzvqEcn-3aZO3t0oc1cThw&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "The marina provides direct access to seven resorts and forms part of a waterfront development featuring 10 dining venues and 40 boutiques. Red Sea Global opens 159-berth Shura Island Marina in Saudi…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Red%20Sea%20Global%20Procurement%20Manager"
+   }
+  },
   {
    "id": "5b9ab7587765",
    "title": "Saudi Arabia awards Abha airport PPP deal",
@@ -29,12 +65,85 @@
    "client": "",
    "why": "the company just won work in Saudi Arabia: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.meed.com/saudi-arabia-awards-abha-airport-ppp-deal",
+    "excerpt": "The Vision Invest-led consortium will finance, build and operate the new passenger terminal under a 30-year concession agreement",
     "image": "https://www.meed.com//Uploads/NewsArticle/23559810/main.jpg",
-    "excerpt": "The Vision Invest-led consortium will finance, build and operate the new passenger terminal under a 30-year concession agreement"
+    "url": "https://www.meed.com/saudi-arabia-awards-abha-airport-ppp-deal"
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager"
+   }
+  },
+  {
+   "id": "be69f5f66ced",
+   "title": "Hotel Trinity officially opens as downtown Austin's only Autograph Collection hotel",
+   "link": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/",
+   "source": "oftmw.com",
+   "feed": "Bing: Hotel openings Saudi & Oman",
+   "summary": "Hotel Trinity, Autograph Collection has opened in downtown Austin with 258 rooms, a guest-only rooftop pool, an oyster bar and live music from next-door Antone's Nightclub.",
+   "image": "https://www.bing.com/th?id=ONUT.UlV2hz1memhY1r5GB29f4g&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-25T05:18:00Z",
+   "first_seen": "2026-12-26T08:09:33Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Hotel Trinity",
+   "client": "",
+   "why": "New project in the region: hotel ops, security and housekeeping teams run on two-way radios. Reach Hotel Trinity while they are still buying.",
+   "preview": {
+    "url": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/",
+    "image": "https://media.oftmw.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/2026/12/10c0d18b5db6-hotel-trinity-rooftop-view-2-resized-69bdad5888088.jpg",
+    "excerpt": "Hotel Trinity, Autograph Collection has opened in downtown Austin with 258 rooms, a guest-only rooftop pool, an oyster bar and live music from next-door Antone's Nightclub."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hotel%20Trinity%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "328a13cefc18",
+   "title": "Diriyah Company Awards $490 Million Construction Contract for Iconic Saudi Arabia Museum of Contemporary Art",
+   "link": "https://www.spa.gov.sa/en/N2571620",
+   "source": "Saudi Press Agency",
+   "feed": "Bing: Saudi giga-project contracts",
+   "summary": "Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to a joint venture between Hassan ...",
+   "image": "https://www.bing.com/th?id=ONUT.v1mAKUGuP2Az_TJJBlM_qA&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-24T16:00:00Z",
+   "first_seen": "2026-12-06T09:52:52Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Diriyah Company",
+   "client": "",
+   "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.spa.gov.sa/en/N2571620",
+    "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
+    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Diriyah%20Company%20Procurement%20Manager"
    }
   },
   {
@@ -64,14 +173,15 @@
    "client": "",
    "why": "KFAED just won work in Oman: hospital security, porters and facilities teams use radios. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://www.arabtimesonline.com/news/kfaed-inks-kd-3125m-loan-deal-for-hospital-in-oman/",
+    "excerpt": "MUSCAT, Oman, Dec 24: The Kuwait Fund for Arab Economic Development (KFAED) signed a loan agreement on Thursday with the Omani government to the tune of KD 31.2...",
     "image": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/24/thumbs/400x400/155212.jpg",
-    "excerpt": "MUSCAT, Oman, Dec 24: The Kuwait Fund for Arab Economic Development (KFAED) signed a loan agreement on Thursday with the Omani government to the tune of KD 31.2..."
+    "url": "https://www.arabtimesonline.com/news/kfaed-inks-kd-3125m-loan-deal-for-hospital-in-oman/"
    },
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=KFAED%20Facilities%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "9c301fbfdf47",
@@ -445,6 +555,41 @@
    }
   },
   {
+   "id": "c2076c54938e",
+   "title": "Dubai fit-out firm lands Dh400m in hotel and attraction contracts",
+   "link": "https://gulfnews.com/business/company-releases/dubai-fit-out-firm-lands-dh400m-in-hotel-and-attraction-contracts-1.500791361",
+   "source": "Gulf News",
+   "feed": "Bing: Hotel openings Saudi & Oman",
+   "summary": "Dubai: Fit-out, theming and museum specialist ALEC Fitout has won contracts worth about Dh400 million in the UAE in the fourth quarter of 2026. The awards cover the refurbishment of a luxury hotel in ...",
+   "image": "https://www.bing.com/th?id=ONUT.wcU_h6_youPWyNLjxrsUGw&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-21T06:31:00Z",
+   "first_seen": "2026-12-26T08:09:33Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "the company just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://gulfnews.com/business/company-releases/dubai-fit-out-firm-lands-dh400m-in-hotel-and-attraction-contracts-1.500791361",
+    "image": "https://media.assettype.com/gulfnews%2F2026-10-05%2F1b7gkqa7%2FWynn-Al-Marjan-IslandWynn-Marina-Ariel.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "excerpt": "Q4 awards cover a luxury Dubai hotel refit and theming for a brand-led UAE attraction"
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
+   }
+  },
+  {
    "id": "8f08ac25665a",
    "title": "Oman engineering firm ONEIC wins power infrastructure deal from PDO",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEJ5THVVMFRwTE0zcGMxdUtpN3RCbG1MZW9RYkdjLTRITTNCWXVPWEZENUZVc0pXTlhYVUNObVY4TEIxTEpxQUtBbEFGSHg2UnV5U2JLeTJqRzNWNjJsX21aQTZzeVNESkhlX1E5Z2U0dU9BcEZVRVY2enRNUGJldFpLV0JtSWVNYi1iY2VXTEpNdmprXzgwRUZfd0hrVGR4Q1N5M2pzN08wWVhwdGc?oc=5",
@@ -478,6 +623,41 @@
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ONEIC%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "2cb390d2de62",
+   "title": "Look inside: A gorgeous new hotel has opened overlooking Abu Dhabi’s mangroves",
+   "link": "https://www.timeoutabudhabi.com/news/the-mangroves-abu-dhabi-hotel",
+   "source": "Time Out Abu Dhabi",
+   "feed": "Bing: Hotel openings Saudi & Oman",
+   "summary": "A new luxury hotel has opened its doors in Abu Dhabi, and it’s got one of the prettiest backdrops in the capital.",
+   "image": "https://www.bing.com/th?id=ONUT.XrzPYNAH-US1wpoqUTtJ1w&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-21T01:14:00Z",
+   "first_seen": "2026-12-26T08:09:33Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "new hotel"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach the company while they are still buying.",
+   "preview": {
+    "url": "https://www.timeoutabudhabi.com/news/the-mangroves-abu-dhabi-hotel",
+    "image": "https://www.bing.com/th?id=ONUT.XrzPYNAH-US1wpoqUTtJ1w&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "A new luxury hotel has opened its doors in Abu Dhabi, and it’s got one of the prettiest backdrops in the capital."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
    }
   },
   {
@@ -828,7 +1008,7 @@
    "lead": "Carlyle",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
-   "also": 2,
+   "also": 1,
    "preview": {
     "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
     "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
@@ -2488,35 +2668,6 @@
    }
   },
   {
-   "id": "e3f57a048460",
-   "title": "New Murabba Hospital: Almana Medical Gets Land for $267m",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdl9EWE8tSkRFY3Ruc3pTZW5LbnY1bEJjTlZXSW9LNVpuSG5US2tFczM4aElteDFOYlV0SlE3aHVLekRER05ZeXdOUER6OUU0cHFPbko4OTRLMDNkMmpMYjlCNGpYcHR4Qi1VV25jc3NpMFpvQXp2OTlwVnVyTjhWNG4tUTZraFgtbHpjSlRya3EwdU51Y0Z0R3dYTlVnTl9JZXhaOVpUQQ?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Hospital projects",
-   "summary": "",
-   "published": "2026-12-06T15:53:36Z",
-   "first_seen": "2026-12-11T17:38:38Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Other",
-   "sectors": [
-    "healthcare"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "new build"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
-   "contact": {
-    "ask_for": "Facilities Manager or Security Manager"
-   }
-  },
-  {
    "id": "d9a4a0a22eb9",
    "title": "Saudi Arabia Launches RFQ for Umm Al-Qura University Hospital PPP",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQU9CMTVhUzkwRnlsaVJ3VXNmOFN5UnExRUl0SUxDYm1XcUhoOVN0ZzMwYmM3dVFabGE5QmJSWHBxNndZYW9Bb016bUVfS2xZTU44TG5HS3VneUd5NFhFbkJ4RkJtNWJIMzUtRHpoa3l6WmhhbTlXVVNRZnMxUFJMZGRyekNfYndZNWlXS1ZpcDNpV0E?oc=5",
@@ -2548,6 +2699,35 @@
    "contact": {
     "ask_for": "Procurement / Tenders department (quote the tender reference)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Umm%20Al-Qura%20University%20Hospital%20PPP%20Procurement"
+   }
+  },
+  {
+   "id": "e3f57a048460",
+   "title": "New Murabba Hospital: Almana Medical Gets Land for $267m",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdl9EWE8tSkRFY3Ruc3pTZW5LbnY1bEJjTlZXSW9LNVpuSG5US2tFczM4aElteDFOYlV0SlE3aHVLekRER05ZeXdOUER6OUU0cHFPbko4OTRLMDNkMmpMYjlCNGpYcHR4Qi1VV25jc3NpMFpvQXp2OTlwVnVyTjhWNG4tUTZraFgtbHpjSlRya3EwdU51Y0Z0R3dYTlVnTl9JZXhaOVpUQQ?oc=5",
+   "source": "Saudi Gulf Projects",
+   "feed": "GN: Hospital projects",
+   "summary": "",
+   "published": "2026-12-06T08:00:00Z",
+   "first_seen": "2026-12-11T17:38:38Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "new build"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager"
    }
   },
   {
@@ -2720,42 +2900,6 @@
    }
   },
   {
-   "id": "7c0e76609127",
-   "title": "Diriyah Company Awards $490 Million Construction Contract for Iconic Saudi Arabia Museum of Contemporary Art",
-   "link": "https://www.spa.gov.sa/en/w2571620",
-   "source": "Saudi Press Agency",
-   "feed": "Bing: Saudi giga-project contracts",
-   "summary": "Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to a joint venture between Hassan ...",
-   "image": "https://www.bing.com/th?id=ONUT.tBdA61jx72WtaITWjl08HQ&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-03T16:00:00Z",
-   "first_seen": "2026-12-06T09:52:52Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Diriyah Company",
-   "client": "",
-   "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
-    "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
-    "url": "https://www.spa.gov.sa/en/w2571620"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Diriyah%20Company%20Procurement%20Manager"
-   }
-  },
-  {
    "id": "0cd2d5f4dd01",
    "title": "Woodside, Petrosen and Ministry of Energy Sign Memorandum of Understanding (MoU) to Advance Sangomar Phase 2 at MSGBC Oil, Gas & Power 2026",
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNLV8zTTc3TlR6NzVUUFZ6T05ucVR0VW9yLTRxOTkzc09MZmZiMnoxX3gwdHh2TE9HOEk4aXFId0R6TEotUkdEYTZnaHlneGFJc3U1VlhfRFBPdXpaeEQyejQ1RmdrZ09TWnAyRUhLLWtabXRiX2E1MFY0Y29kWEpBZGJycFQ2Yzc4RzdqOXNOdUZIbmRqSDN1X0FEX3puWkFpLWZpQlVoaVRPV2E1UUZNcHVka3doRkswVWM2ZEN3T3c0bkFiX09Dai12SFNjamxDUW9TRXdmNlF5X1ZkakpFZW9xYXJIZ05ZSXg5b3pKQUNnbW1BOS1wSzNGY2N1LVhTUWJheWFpeVB6N1NnSmNzTUtYNmNiTDZBS3ZfTGtZMkUtWnpST25ZZFpR?oc=5",
@@ -2825,7 +2969,7 @@
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
    },
-   "also": 3
+   "also": 2
   },
   {
    "id": "3698bba8ed4a",
@@ -2868,7 +3012,7 @@
    "source": "SteelOrbis",
    "feed": "GN: Saudi EPC contracts",
    "summary": "",
-   "published": "2026-12-02T08:21:54Z",
+   "published": "2026-12-02T08:00:00Z",
    "first_seen": "2026-12-02T23:53:10Z",
    "section": "awards",
    "score": "medium",
@@ -3233,7 +3377,8 @@
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duqm%20Hospital%20Facilities%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "b5d11a2bd1eb",
@@ -3558,7 +3703,6 @@
    "lead": "Al Maktoum International Airport",
    "client": "",
    "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
     "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31"
@@ -3637,8 +3781,7 @@
     "email": "info@ginco.ae",
     "email_source": "https://ginco.ae/",
     "contact_page": "https://ginco.ae/contact-us/"
-   },
-   "also": 4
+   }
   },
   {
    "id": "bb882615b6a3",
@@ -3670,116 +3813,6 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=KAHRAMAA%20Procurement%20Manager",
     "website": "http://www.kahramaa.com.qa"
    }
-  },
-  {
-   "id": "895e499c6c77",
-   "title": "Al Zahra Hospital Dubai opens integrated Diabetes and Endocrinology Centre",
-   "link": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre",
-   "source": "Khaleej Times",
-   "feed": "Bing: Hospital projects",
-   "summary": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing ...",
-   "image": "https://www.bing.com/th?id=ONUT.ReGbBK0FXp96FE2aUHElzw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-26T05:22:00Z",
-   "first_seen": "2026-11-27T10:30:59Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "healthcare"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Zahra Hospital Dubai",
-   "client": "",
-   "why": "New project in UAE: hospital security, porters and facilities teams use radios. Reach Al Zahra Hospital Dubai while they are still buying.",
-   "preview": {
-    "excerpt": "The new centre brings together specialist care, advanced diabetes management technologies and podiatry services to support early diagnosis, treatment and long-term patient wellbeing",
-    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-26/azestmp9/Imageal-Zahra.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
-    "url": "https://www.khaleejtimes.com/kt-network/al-zahra-hospital-dubai-opens-integrated-diabetes-and-endocrinology-centre"
-   },
-   "contact": {
-    "ask_for": "Facilities Manager or Security Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Zahra%20Hospital%20Dubai%20Facilities%20Manager"
-   }
-  },
-  {
-   "id": "a42ebead2ed0",
-   "title": "Mulk signs multimillion-dollar contract for Zuha Island",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT3hkZk5scW5hQXgzMU9nX3F5Q1R3NnFkUmF3b2hhc0g1clNldWRKcDVjZkIzSGZ2ZmtFd2EtYzNsejU0N1l4Y0Z3b0pwRVhzRDRiNkVEcFVMWWt6VldlSC1nX1lhSkRDWUtUU0dqZVNsUWxoSHdkRmZKaDVBNTY2QVFlTThrY3ByZWQ2bXJMNVUtR09MaV9xdm44ZW1fQQ?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-26T05:10:00Z",
-   "first_seen": "2026-11-27T10:30:59Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Other",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Mulk",
-   "client": "",
-   "why": "Mulk just won work in the region: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "UNIQUBE to construct staff accommodation and spa buildings for the prestigious island development led by Nadia Zaal",
-    "image": "https://media.zawya.com/prod/images/gm_preview/a7a7036a5bec-image-4.jpeg",
-    "url": "https://www.zawya.com/en/press-release/companies-news/mulk-international-signs-multimillion-dollar-contract-for-zuha-island-2518293"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mulk%20Procurement%20Manager",
-    "website": "https://mulk.ae/",
-    "guessed": true,
-    "contact_page": "https://mulk.ae/contact-us.html"
-   }
-  },
-  {
-   "id": "2821acd9d349",
-   "title": "Dubai awards new contracts worth Dh56.5 billion for Al Maktoum airport expansion",
-   "link": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion",
-   "source": "Khaleej Times",
-   "feed": "Bing: Saudi giga-project contracts",
-   "summary": "Sheikh Hamdan made the announcement, bringing the total value of contracts awarded for the project to more than Dh80 billion ...",
-   "image": "https://www.bing.com/th?id=ONUT.HrKvPsjjft8OmQJtqPHqOw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-26T02:10:00Z",
-   "first_seen": "2026-11-26T10:27:26Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "transport"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "airport expansion",
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Maktoum",
-   "client": "",
-   "why": "Al Maktoum just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "Sheikh Hamdan made the announcement, saying this brings the total value of contracts awarded for the project to more than Dh80 billion",
-    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-01-20/7w2m5w8q/al-maktoum2.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=99,0,1745,1163",
-    "url": "https://www.khaleejtimes.com/business/aviation/dubai-new-contracts-al-maktoum-airport-expansion"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20Operations%20Manager"
-   },
-   "also": 1
   }
  ]
 }
