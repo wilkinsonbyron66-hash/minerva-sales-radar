@@ -320,11 +320,6 @@
   "url": "https://circuit.news/2026/12/16/new-yorks-storied-carlyle-to-open-a-dubai-hotel-branch-in-2029/",
   "v": 2
  },
- "62b7820f0a58": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "673e862d8587": {
   "b": 1,
   "d": 1,
@@ -425,15 +420,6 @@
   "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
   "v": 2
  },
- "989257e15b8d": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "",
-  "image": "",
-  "snippet": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
-  "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31",
-  "v": 2
- },
  "9c301fbfdf47": {
   "b": 1,
   "tries": 2,
@@ -442,13 +428,6 @@
  "9d42f2edebd9": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "9eeea2430d14": {
-  "d": 1,
-  "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
-  "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
-  "url": "https://www.zawya.com/en/business/uae-realty-market/nakheel-awards-381mln-palm-jebel-ali-villa-contract-to-ginco-2559544",
   "v": 2
  },
  "a08cb24bf560": {
@@ -556,11 +535,6 @@
   "url": "https://www.constructionweekonline.com/news/construction-begins-on-1-28bn-mohammed-bin-rashid-endowment-district-in-dubai",
   "v": 2
  },
- "bb882615b6a3": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "bce43b3fbecd": {
   "b": 1,
   "tries": 2,
@@ -642,20 +616,22 @@
   "tries": 2,
   "v": 2
  },
+ "d58a0c82acd1": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "The exhibition gives participants an opportunity to view the latest innovations and technologies, explore possibilities for adopting and developing them",
+  "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797250318-1797250317-35csitsdefcm-700x400.jpg",
+  "snippet": "The exhibition gives participants an opportunity to view the latest innovations and technologies, explore possibilities for adopting and developing them ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.gbWRmaM2bHUUPVFF0frNvQ&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://timesofoman.com/article/180362-royal-hospital-international-congress-2026-inaugurated",
+  "v": 2
+ },
  "d6417c5bab52": {
   "b": 1,
   "d": 1,
   "snippet": "You’d hear about a new place, make a reservation, tell your friends about it and move on with your life. These days, by the time you’ve secured a table at the restaurant everyone is talking about, ...",
   "thumb": "https://www.bing.com/th?id=ONUT.8bXFLNl8oV3J9ndA6VHZBw&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.timeoutdubai.com/news/new-restaurants-coming-to-dubai-2027-guide",
-  "v": 2
- },
- "d99af712fa83": {
-  "b": 1,
-  "d": 1,
-  "snippet": "Ericsson and etisalat UAE, the telecommunications arm of the e& group, have signed a memorandum of understanding at GITEX Global 2026 in Dubai to ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.4L5rzeHRxxkts8GfO7oGOg&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.criticalcommunicationsreview.com/ccr/other-news/120931/ericsson-and-etisalat-uae-to-explore-5g-airborne-networks-for-mission-critical-resilience",
   "v": 2
  },
  "d9a4a0a22eb9": {
@@ -671,11 +647,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram",
-  "v": 2
- },
- "dfed0c518b2c": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "e21b0bc3ed0d": {

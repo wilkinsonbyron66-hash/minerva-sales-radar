@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T08:09:33Z",
- "count": 110,
- "feeds_checked": 42,
+ "generated": "2026-12-27T08:11:22Z",
+ "count": 105,
+ "feeds_checked": 41,
  "items": [
   {
    "id": "4508bda574f8",
@@ -11,7 +11,7 @@
    "feed": "Bing: Hotelier ME: openings",
    "summary": "The marina provides direct access to seven resorts and forms part of a waterfront development featuring 10 dining venues and 40 boutiques. Red Sea Global opens 159-berth Shura Island Marina in Saudi ...",
    "image": "https://www.bing.com/th?id=ONUT.zzvqEcn-3aZO3t0oc1cThw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-25T11:00:00Z",
+   "published": "2026-12-26T01:00:00Z",
    "first_seen": "2026-12-26T08:09:33Z",
    "section": "awards",
    "score": "medium",
@@ -29,6 +29,7 @@
    "lead": "Red Sea Global",
    "client": "",
    "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach Red Sea Global while they are still buying.",
+   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
     "image": "https://www.bing.com/th?id=ONUT.zzvqEcn-3aZO3t0oc1cThw&w=640&h=360&c=7&rs=1&pid=News",
@@ -100,9 +101,9 @@
    "client": "",
    "why": "New project in the region: hotel ops, security and housekeeping teams run on two-way radios. Reach Hotel Trinity while they are still buying.",
    "preview": {
-    "url": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/",
+    "excerpt": "Hotel Trinity, Autograph Collection has opened in downtown Austin with 258 rooms, a guest-only rooftop pool, an oyster bar and live music from next-door Antone's Nightclub.",
     "image": "https://media.oftmw.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/2026/12/10c0d18b5db6-hotel-trinity-rooftop-view-2-resized-69bdad5888088.jpg",
-    "excerpt": "Hotel Trinity, Autograph Collection has opened in downtown Austin with 258 rooms, a guest-only rooftop pool, an oyster bar and live music from next-door Antone's Nightclub."
+    "url": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
@@ -135,11 +136,10 @@
    "lead": "Diriyah Company",
    "client": "",
    "why": "Diriyah Company just won work in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
-    "url": "https://www.spa.gov.sa/en/N2571620",
+    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…",
     "image": "https://portalcdn.spa.gov.sa/backend/original/202605/M9867656.jpg",
-    "excerpt": "Diriyah, April 26, 2026, SPA -- Diriyah Company has awarded a $490 million construction contract for the Saudi Arabia Museum of Contemporary Art (SAMoCA), in Diriyah. The contract has been awarded to…"
+    "url": "https://www.spa.gov.sa/en/N2571620"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager",
@@ -306,7 +306,6 @@
    "lead": "Adnoc Drilling",
    "client": "",
    "why": "Adnoc Drilling just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "also": 1,
    "preview": {
     "excerpt": "Four-year deal from Adnoc Onshore to provide wellhead tie-in services across five oil and gasfields in Abu Dhabi",
     "image": "https://www.thenationalnews.com/resizer/v2/DOCBC56Y35DVXGFLY7HYJBOBBM.jpg?auth=8cd6d749d66046840e6191a84eb257c2c34bea96fc36ec79e991b47e7634f5ad&smart=true&width=1200&height=630",
@@ -320,7 +319,8 @@
     "phone": "+971 2 677 6100",
     "phone_source": "https://www.adnocdrilling.ae/en/contact-us",
     "contact_page": "https://www.adnocdrilling.ae/en/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8354f3bc6193",
@@ -581,9 +581,9 @@
    "client": "",
    "why": "the company just won work in UAE: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
    "preview": {
-    "url": "https://gulfnews.com/business/company-releases/dubai-fit-out-firm-lands-dh400m-in-hotel-and-attraction-contracts-1.500791361",
+    "excerpt": "Q4 awards cover a luxury Dubai hotel refit and theming for a brand-led UAE attraction",
     "image": "https://media.assettype.com/gulfnews%2F2026-10-05%2F1b7gkqa7%2FWynn-Al-Marjan-IslandWynn-Marina-Ariel.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-    "excerpt": "Q4 awards cover a luxury Dubai hotel refit and theming for a brand-led UAE attraction"
+    "url": "https://gulfnews.com/business/company-releases/dubai-fit-out-firm-lands-dh400m-in-hotel-and-attraction-contracts-1.500791361"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
@@ -732,8 +732,7 @@
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aramco%20Procurement%20Manager",
     "website": "https://www.aramco.com//"
-   },
-   "also": 1
+   }
   },
   {
    "id": "11569cd824ca",
@@ -1008,7 +1007,6 @@
    "lead": "Carlyle",
    "client": "",
    "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Carlyle while they are still buying.",
-   "also": 1,
    "preview": {
     "excerpt": "The Carlyle, a fixture of New York’s luxury hotel scene for nearly a century, is expanding to Dubai. Rosewood Hotel Group announced plans on Tuesday to open the hotel in the Dubai International…",
     "image": "https://circuit.news/wp-content/uploads/2026/12/93209-root-exteriors-front-facade.webp",
@@ -1020,13 +1018,14 @@
     "website": "http://www.carlyle.com",
     "phone": "+1 202 729 5626",
     "phone_source": "https://www.wikidata.org/wiki/Q926806"
-   }
+   },
+   "also": 1
   },
   {
    "id": "9d42f2edebd9",
    "title": "UAE-backed heart hospital opens in Cairo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlNUUXhkU1pySkMzNk9QY3N3eFRpY3MtVDM5TkRJUEtoS25XalFBa3BNVkkyQ2R3X01XVVFDWnlvWlA2bldBUF9faGVsdmNEM295aS1STUtYQzdKMmFLMG8tQnhPbXY5ZTdJNGVqcDVqSWdxZWFxeEtsWmEtSHlTVDdoY3R5ek8xaGc1MnN5aktyUQ?oc=5",
-   "source": "thenationalnews.com",
+   "source": "The National",
    "feed": "GN: Hospital projects",
    "summary": "",
    "published": "2026-12-16T14:27:00Z",
@@ -1477,13 +1476,13 @@
    }
   },
   {
-   "id": "62b7820f0a58",
+   "id": "d58a0c82acd1",
    "title": "Royal Hospital International Congress 2026 Opens",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JbjNfbkRaUTJJVUpiRXU1bVRRYWhKMmV5a2R1QUltVDRWTjhScGJRZXlKNVFNeXB6VmhxRWp3R0FPQUR4dkJXdUhsUzdFa21neFRjbDF6b2dxQXBw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3YW5zUHRVVTVDYnlmM29MZzZrT250VUZZeTBXM0ZnZjhZY29rbnpwY1NCNVJrX1B1SjNuUlg2QzdWMjhLU241NDNZa2dOQ3I4YmpGc29JRzA3Zk1jVmc?oc=5",
    "source": "وكالة الأنباء العمانية (العمانية)",
    "feed": "GN: Hospital projects",
    "summary": "",
-   "published": "2026-12-14T12:05:01Z",
+   "published": "2026-12-14T12:23:38Z",
    "first_seen": "2026-12-14T16:52:25Z",
    "section": "awards",
    "score": "low",
@@ -1501,6 +1500,12 @@
    "lead": "Royal Hospital International Congress 2026",
    "client": "",
    "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach Royal Hospital International Congress 2026 while they are still buying.",
+   "also": 1,
+   "preview": {
+    "url": "https://timesofoman.com/article/180362-royal-hospital-international-congress-2026-inaugurated",
+    "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797250318-1797250317-35csitsdefcm-700x400.jpg",
+    "excerpt": "The exhibition gives participants an opportunity to view the latest innovations and technologies, explore possibilities for adopting and developing them"
+   },
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Royal%20Hospital%20International%20Congress%202026%20Facilities%20Manager"
@@ -1579,7 +1584,7 @@
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "ababe29687d6",
@@ -1925,39 +1930,6 @@
    }
   },
   {
-   "id": "38ddd0649eb5",
-   "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
-   "source": "Construction Week Online",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-12-10T08:00:00Z",
-   "first_seen": "2026-12-10T16:22:04Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Muscat Downtown",
-   "client": "",
-   "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
-   }
-  },
-  {
    "id": "215d26d300a5",
    "title": "Immersive theater production The Red Hotel opens in Jeddah",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGEtS2IwdmhhMC1IU2FaVjNXOVBfNnpGVzl5aFE2STlTXzJWMnFhM1pGR2VNeU9ZNUhEbXNGWXhSWWliQVlIQkJkeEJpRmhSMVVNaFNNNml2dGlTdE4wem9ncmFaRlFSU0Q2SkdEcmRUUUFpeVlPS0xOaHQyVGdKUTVQLWFXMGJVTXpZRHlIWW9LTkwz0gGaAUFVX3lxTE1NVXZXX2s5QjlWYUx4Rm9OdzI0ZXFrOHdLR1FNMTVfcmduTFdTeGxMQlJXR3VWaWx3dkIzckl3RHdmcEkzdWcxcjRVa05QOUFBbnd3RVV6TUI4bjJWdTRPN2h3aGpqbXRILUd0UWc5VFUzcWhfX0U3cVJ2QU1qZ3BqWk8zc3l1U3JkclpqN1ZyTTJnMXpvelZ6blE?oc=5",
@@ -1990,6 +1962,39 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Red%20Hotel%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "38ddd0649eb5",
+   "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
+   "source": "Construction Week Online",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-10T16:22:04Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "Muscat Downtown",
+   "client": "",
+   "why": "Muscat Downtown just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://www.constructionweekonline.com/news/oman-awards-4-26bn-contracts-for-muscat-downtown-al-jabal-al-aali"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muscat%20Downtown%20Procurement%20Manager"
    }
   },
   {
@@ -2153,39 +2158,6 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager"
-   }
-  },
-  {
-   "id": "d99af712fa83",
-   "title": "Ericsson and etisalat UAE to Explore 5G Airborne Networks for Mission-Critical Resilience",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVGNLUHJRSHh1WUcxaU9XeHl1SFBwZUFOa25GUmR2WmxFa2hVNjA0YjA2dDk1aTZKWEwwRTFSOVdrVURydDIwYmEzem9NcHpPVGRmSkRQWXB5SFVsWjBzOFl3QjhjQTJycjVCMU1vX2diMXZjS05ZWFV5WDctMlVFdGtTS3RIVnNmbnI3Zy01cF9KOWRoRmdxY3JmaW9Yb1c0WVIxeGE2NmpNTXhScEJwWlkzWDgzZTJMSUl1VksxR3ozWDg1cGxQZE5XRFZwb3lCVi1LMXBkOWwyZ09YbFlFaG96cFlocndFNzEybA?oc=5",
-   "source": "The Critical Communications Review",
-   "feed": "GN: Radio communication system",
-   "summary": "",
-   "published": "2026-12-09T14:29:55Z",
-   "first_seen": "2026-12-20T07:36:12Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [],
-   "matched": {
-    "product": [
-     "critical communications"
-    ],
-    "trigger": []
-   },
-   "compliance": [],
-   "lead": "Mission-Critical Resilience",
-   "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach Mission-Critical Resilience while they are still buying.",
-   "preview": {
-    "url": "https://www.criticalcommunicationsreview.com/ccr/other-news/120931/ericsson-and-etisalat-uae-to-explore-5g-airborne-networks-for-mission-critical-resilience",
-    "image": "https://www.bing.com/th?id=ONUT.4L5rzeHRxxkts8GfO7oGOg&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "Ericsson and etisalat UAE, the telecommunications arm of the e& group, have signed a memorandum of understanding at GITEX Global 2026 in Dubai to ..."
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mission-Critical%20Resilience%20Procurement%20Manager"
    }
   },
   {
@@ -2559,8 +2531,7 @@
     "phone": "+966 14 5050 300",
     "phone_source": "https://www.faena.com/contact-us",
     "contact_page": "https://www.faena.com/contact-us"
-   },
-   "also": 1
+   }
   },
   {
    "id": "773f1a35989d",
@@ -2769,6 +2740,42 @@
    "also": 1
   },
   {
+   "id": "a08cb24bf560",
+   "title": "Major Boost in UAE EPC Activity Driven by ADNOC Offshore Awards",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVdicmxsUTFWaWZYR3lKVXdfTkJqNUhDTV9lbV9YVXFaSWdEZ1BIVWdVNENrelZTeHNEMTlZbWFidmZxSFFrOFpfck8xckdkZUJqaXlONDlCNjhmOU1laHVBTnp1ZzNBRUl4YU5DeEhQd3V6bHpENnBCSGhQV2xPUzlpOThwZTJaTEZ5WS14ODNfeS1kOVZr?oc=5",
+   "source": "UPPERNEWS",
+   "feed": "GN: UAE oil & gas contracts",
+   "summary": "",
+   "published": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-05T10:11:37Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "oil & gas",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "EPC"
+    ]
+   },
+   "compliance": [],
+   "lead": "UAE EPC Activity Driven by ADNOC Offshore",
+   "client": "",
+   "why": "UAE EPC Activity Driven by ADNOC Offshore just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
+   "preview": {
+    "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…",
+    "image": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
+    "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Project Manager (site communications)",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UAE%20EPC%20Activity%20Driven%20by%20ADNOC%20Offshore%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "579ead2e5132",
    "title": "MYSTIC MIST – HOUSE OF RITUALS OPENS IN DOWNTOWN DUBAI, BRINGING A NEW RHYTHM TO THE CITY’S DINING SCENE",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS25iZDF1OU1xM2VxU2hUbTRBZGlGejJreHZWN0N5RDZiM2F4dm5oZkRveS1nMDlSbW5reDBKWXFka1hKVktBdlAzQ2dUbnNETmZDQ2NiNFNhWUZQeGtYU0p4NUxmMnU0cW9LLUEwYnJqcFpfT04tRlcydzNEamJJNFhQcllBN0JOcHo4NkwwM25aa05MY1llWGtJV0hxV2hnQUJrZGxkRk9yejc0ajJ3eENBUjJxcjYxOTF3Mjg4Z1VETmREVjFzb2hNbm4wLTg?oc=5",
@@ -2827,42 +2834,6 @@
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=IT%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "a08cb24bf560",
-   "title": "Major Boost in UAE EPC Activity Driven by ADNOC Offshore Awards",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVdicmxsUTFWaWZYR3lKVXdfTkJqNUhDTV9lbV9YVXFaSWdEZ1BIVWdVNENrelZTeHNEMTlZbWFidmZxSFFrOFpfck8xckdkZUJqaXlONDlCNjhmOU1laHVBTnp1ZzNBRUl4YU5DeEhQd3V6bHpENnBCSGhQV2xPUzlpOThwZTJaTEZ5WS14ODNfeS1kOVZr?oc=5",
-   "source": "UPPERNEWS",
-   "feed": "GN: UAE oil & gas contracts",
-   "summary": "",
-   "published": "2026-12-04T04:19:15Z",
-   "first_seen": "2026-12-05T10:11:37Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "oil & gas",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "EPC"
-    ]
-   },
-   "compliance": [],
-   "lead": "UAE EPC Activity Driven by ADNOC Offshore",
-   "client": "",
-   "why": "UAE EPC Activity Driven by ADNOC Offshore just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore…",
-    "image": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
-    "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UAE%20EPC%20Activity%20Driven%20by%20ADNOC%20Offshore%20Procurement%20Manager"
    }
   },
   {
@@ -2969,7 +2940,7 @@
     "email_source": "https://www.saipem.com/en/offices-contacts",
     "contact_page": "https://www.saipem.com/en/offices-contacts"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "3698bba8ed4a",
@@ -3239,7 +3210,8 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "ca85e3499ae6",
@@ -3273,7 +3245,8 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Oppenheim%20Group%20Pre-opening%20General%20Manager"
-   }
+   },
+   "also": 1
   },
   {
    "id": "8400afa4dc07",
@@ -3651,6 +3624,7 @@
    "source": "Oman Observer",
    "feed": "Bing: Oman contracts awarded",
    "summary": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of ...",
+   "image": "https://www.bing.com/th?id=ONUT.Ezv9vGQ1tGnjnnmQ_a7PhA&w=640&h=360&c=7&rs=1&pid=News",
    "published": "2026-11-27T13:00:00Z",
    "first_seen": "2026-11-28T09:47:36Z",
    "section": "awards",
@@ -3676,142 +3650,6 @@
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations / Maintenance Manager"
-   }
-  },
-  {
-   "id": "989257e15b8d",
-   "title": "Dubai awards $15.4bln in new contracts for Al Maktoum International Airport",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWhSQXdkTHRld29tLXMzMHVkZU9ZZ1pZbzd3TUpiRzlNOHhaajVpcF8wNHY0VE8zdzhlU1lZeHVlYmQ4UUtYdnhQZXBDUkVUSU9QUmg5Zlg1cXdKWGxIZnhPRWh6NU9HUnVpMnd3b2xham9BemNMMmtwZkc4MG5hTWl6VFZla2VxTW5WaExUampQVkJ1eGJkSnhENmlHQ2hBTE1sQWIyV1NhUVZjc2VjUWJXUUJwZm8?oc=5",
-   "source": "Zawya",
-   "feed": "GN via Zawya: contracts",
-   "summary": "",
-   "published": "2026-11-27T08:00:00Z",
-   "first_seen": "2026-11-26T10:27:26Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "transport"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Al Maktoum International Airport",
-   "client": "",
-   "why": "Al Maktoum International Airport just won work in UAE: operations and maintenance teams need radio/TETRA coverage and wireless links. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "The latest awards bring the total value of contracts for the strategic aviation project to more than Dhs80bn ...",
-    "url": "https://www.msn.com/en-ae/money/news/dubai-awards-dhs565bn-in-new-contracts-for-al-maktoum-international-airport/ar-AA2igs31"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Procurement Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al%20Maktoum%20International%20Airport%20Operations%20Manager"
-   }
-  },
-  {
-   "id": "dfed0c518b2c",
-   "title": "Armani to Open New Hotels in Egypt and Saudi Arabia: Where Exactly Will the Resorts Be Located?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmlnZU5fLUxIeVlXVzQ0UHF1NmhJX0RSZnN2QkRxRjcya0Q5LXBUeEsxR3dGa2NlRXA1RHhaMlhaeUNlYTVPaGQxdXpEUkFzTFhaek1PazR4WmVSOXJDYmpQOWFwYzhPRFJfNjduT3lta19jbm5tbkhTcjFJdWowTDJmZ0FLV0pwb1g2aS1UcDJfbmctcFN2bnRqYUk0WU0?oc=5",
-   "source": "www.unian.info",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
-   "published": "2026-11-27T08:00:00Z",
-   "first_seen": "2026-11-28T09:47:36Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Saudi Arabia",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Armani",
-   "client": "",
-   "why": "New project in Saudi Arabia: a new site will need communications. Reach Armani while they are still buying.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Armani%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "9eeea2430d14",
-   "title": "Nakheel awards $381mln Palm Jebel Ali villa contract to Ginco",
-   "link": "https://www.zawya.com/en/business/uae-realty-market/nakheel-awards-381mln-palm-jebel-ali-villa-contract-to-ginco-2559544",
-   "source": "ZAWYA",
-   "feed": "Bing: Zawya: contracts",
-   "summary": "DUBAI - Nakheel, a member of Dubai Holding Real Estate, has awarded Ginco General Contracting LLC a main construction contract worth over AED 1.4 billion to deliver 176 villas across four fronds of ...",
-   "image": "https://www.bing.com/th?id=ONUT.COFVlJS4kNwTYS7E7u93RA&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-26T20:22:00Z",
-   "first_seen": "2026-11-24T07:49:29Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "awards $"
-    ]
-   },
-   "compliance": [],
-   "lead": "Ginco",
-   "client": "Nakheel",
-   "why": "Ginco just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A, B, C and D",
-    "image": "https://media.zawya.com/prod/images/gm_preview/0252347a788d-palm-springs-community.jpg",
-    "url": "https://www.zawya.com/en/business/uae-realty-market/nakheel-awards-381mln-palm-jebel-ali-villa-contract-to-ginco-2559544"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ginco%20Procurement%20Manager",
-    "website": "https://ginco.ae/",
-    "guessed": true,
-    "phone": "+971 4 320 6777",
-    "phone_source": "https://ginco.ae/",
-    "email": "info@ginco.ae",
-    "email_source": "https://ginco.ae/",
-    "contact_page": "https://ginco.ae/contact-us/"
-   }
-  },
-  {
-   "id": "bb882615b6a3",
-   "title": "KAHRAMAA Signs QAR 3bn ($824m) Power and Water Contracts",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTFHOFQ3MmR5TGxqX0d5ejdCeER5VjhJZWZ0TFpBUzZHY0ppblpjRlg0eFZJZDVfM1F5U2ZVWmtBUFBrbm9nMTYxUVNoc3RQbzJuXzJxVnhUbnJjV2llMGl0d1ZKM2sxSkl3MDNEWUVhVlo5NnhIM056VWM5WVlPWHBYVUNhbVp6UkxxZEQ0UnJISjdWUVhPamZqd0lpdUJ4NXVsNjV0blRxYm5sNHdfNVluX3FyN3dqc0Nj?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Utilities projects",
-   "summary": "",
-   "published": "2026-11-26T14:32:35Z",
-   "first_seen": "2026-11-27T10:30:59Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Other",
-   "sectors": [
-    "utilities"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "KAHRAMAA",
-   "client": "",
-   "why": "KAHRAMAA just won work in the region: field crews and plants need radio coverage and wireless backhaul. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations / Maintenance Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=KAHRAMAA%20Procurement%20Manager",
-    "website": "http://www.kahramaa.com.qa"
    }
   }
  ]
