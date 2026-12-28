@@ -133,12 +133,6 @@
   "url": "https://www.constructionweekonline.com/news/dutco-construction-awarded-main-contract-for-dubai-peninsula-development",
   "v": 2
  },
- "2b4811f37af2": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.arabianbusiness.com/business/energy/italian-company-wins-650m-aramco-contract",
-  "v": 2
- },
  "2b7f1b3a8aef": {
   "d": 1,
   "excerpt": "Diriyah, December 17, 2024, SPA -- Diriyah Company has awarded a $202.2 million contract to China Harbour Engineering Company to undertake bulk excavation works in Diriyah’s second phase. According…",
@@ -150,13 +144,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.timeoutabudhabi.com/news/the-mangroves-abu-dhabi-hotel",
-  "v": 2
- },
- "2ed9e5d9a735": {
-  "d": 1,
-  "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
-  "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
-  "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
   "v": 2
  },
  "328a13cefc18": {
@@ -209,13 +196,6 @@
  "39da35acc3a6": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "3eb1d87cce53": {
-  "d": 1,
-  "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
-  "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/27/thumbs/600x600/3592878.jpg",
-  "url": "https://www.omanobserver.om/article/1200296/business/oman-breaks-ground-on-500-mw-al-kamil-solar-ipp",
   "v": 2
  },
  "4146b6893fd2": {
@@ -682,6 +662,16 @@
  "f3f7e2d9e60c": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "f58fc6f4ac50": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Oman has awarded the 2,000 MW Wadi Dayqah pumped-storage hydro project, valued at $3.5 billion, to an EDF-led consortium for 2033 operation.",
+  "image": "https://esgnews.com/wp-content/uploads/2026/12/wadi-dayqah-dam-in-oman-planned-lower-reservoir-for-the-pump.jpg",
+  "snippet": "Oman has awarded the 2,000 MW Wadi Dayqah pumped-storage hydro project, valued at $3.5 billion, to an EDF-led consortium for 2033 operation.",
+  "thumb": "https://www.bing.com/th?id=ONUT.KWmUJTSVz2edFKE-D7BxEA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://esgnews.com/oman-wadi-dayqah-pumped-hydro-edf/",
   "v": 2
  },
  "f5ed170992aa": {

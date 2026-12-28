@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-27T08:11:22Z",
- "count": 105,
- "feeds_checked": 41,
+ "generated": "2026-12-28T09:20:58Z",
+ "count": 103,
+ "feeds_checked": 39,
  "items": [
+  {
+   "id": "f58fc6f4ac50",
+   "title": "Oman Awards $3.5 Billion Pumped Hydro Project",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WeXVobW9LczZ1OGVXemMyNHZoWHF3VS1ab3FQX1FkTnBYcnZCZUlTZGpveEM1STVyNHZyaGc1VlF2MHBPQkZocVhOTUMyQkhYMHhLSmpQRVlxeEpndDYyRDlZTnQ?oc=5",
+   "source": "ESG News",
+   "feed": "GN: Utilities projects",
+   "summary": "",
+   "published": "2026-12-28T04:20:36Z",
+   "first_seen": "2026-12-28T09:20:58Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "awards $"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "the company just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "preview": {
+    "url": "https://esgnews.com/oman-wadi-dayqah-pumped-hydro-edf/",
+    "image": "https://esgnews.com/wp-content/uploads/2026/12/wadi-dayqah-dam-in-oman-planned-lower-reservoir-for-the-pump.jpg",
+    "excerpt": "Oman has awarded the 2,000 MW Wadi Dayqah pumped-storage hydro project, valued at $3.5 billion, to an EDF-led consortium for 2033 operation."
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
   {
    "id": "4508bda574f8",
    "title": "Red Sea Global opens 159-berth Shura Island Marina in Saudi Arabia",
@@ -29,7 +61,6 @@
    "lead": "Red Sea Global",
    "client": "",
    "why": "New project in Saudi Arabia: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Reach Red Sea Global while they are still buying.",
-   "also": 1,
    "preview": {
     "url": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
     "image": "https://www.bing.com/th?id=ONUT.zzvqEcn-3aZO3t0oc1cThw&w=640&h=360&c=7&rs=1&pid=News",
@@ -319,8 +350,7 @@
     "phone": "+971 2 677 6100",
     "phone_source": "https://www.adnocdrilling.ae/en/contact-us",
     "contact_page": "https://www.adnocdrilling.ae/en/contact-us"
-   },
-   "also": 1
+   }
   },
   {
    "id": "8354f3bc6193",
@@ -1457,7 +1487,6 @@
    "lead": "Meraas",
    "client": "",
    "why": "Meraas just won work in UAE: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "also": 2,
    "preview": {
     "excerpt": "Construction is under way, with completion scheduled for 2028",
     "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
@@ -1473,7 +1502,8 @@
     "email": "customersupport@meraas.ae",
     "email_source": "https://meraas.com/en/contact-us",
     "contact_page": "https://meraas.com/en/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "d58a0c82acd1",
@@ -1500,11 +1530,10 @@
    "lead": "Royal Hospital International Congress 2026",
    "client": "",
    "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach Royal Hospital International Congress 2026 while they are still buying.",
-   "also": 1,
    "preview": {
-    "url": "https://timesofoman.com/article/180362-royal-hospital-international-congress-2026-inaugurated",
+    "excerpt": "The exhibition gives participants an opportunity to view the latest innovations and technologies, explore possibilities for adopting and developing them",
     "image": "https://shabiba.eu-central-1.linodeobjects.com/2026/12/1797250318-1797250317-35csitsdefcm-700x400.jpg",
-    "excerpt": "The exhibition gives participants an opportunity to view the latest innovations and technologies, explore possibilities for adopting and developing them"
+    "url": "https://timesofoman.com/article/180362-royal-hospital-international-congress-2026-inaugurated"
    },
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
@@ -1969,7 +1998,7 @@
    "title": "Oman awards $4.26bn contracts for Muscat Downtown, Al Jabal Al Aali",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjZsZVJ4a1FZdUkzM1VITXp2T3ZnYTY1VEl2aGRUVFo5dDliRmw0SWdtM0ZETlV6ODFWVnlnNW5VZUZNSjRfZ1JTOGRnSjE3VVB0NXQ0aXJubVVGZnFFRXdWLXZnNkpFNUpXdDBvbmdpYXZrLTQ4QW5USG1NekMzdDBSZ0pHcHp1VmY3NURfMzl4Z0NlVGJjdmx2QkRVdG1WZnc0anU5MFVqdXZ6YXc?oc=5",
    "source": "Construction Week Online",
-   "feed": "GN: Oman contracts awarded",
+   "feed": "GN via Construction Week: awards",
    "summary": "",
    "published": "2026-12-10T08:00:00Z",
    "first_seen": "2026-12-10T16:22:04Z",
@@ -2531,7 +2560,8 @@
     "phone": "+966 14 5050 300",
     "phone_source": "https://www.faena.com/contact-us",
     "contact_page": "https://www.faena.com/contact-us"
-   }
+   },
+   "also": 1
   },
   {
    "id": "773f1a35989d",
@@ -2642,7 +2672,7 @@
    "id": "d9a4a0a22eb9",
    "title": "Saudi Arabia Launches RFQ for Umm Al-Qura University Hospital PPP",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQU9CMTVhUzkwRnlsaVJ3VXNmOFN5UnExRUl0SUxDYm1XcUhoOVN0ZzMwYmM3dVFabGE5QmJSWHBxNndZYW9Bb016bUVfS2xZTU44TG5HS3VneUd5NFhFbkJ4RkJtNWJIMzUtRHpoa3l6WmhhbTlXVVNRZnMxUFJMZGRyekNfYndZNWlXS1ZpcDNpV0E?oc=5",
-   "source": "SaudiGulf Projects",
+   "source": "Saudi Gulf Projects",
    "feed": "GN: Hospital projects",
    "summary": "",
    "published": "2026-12-06T08:00:00Z",
@@ -2682,8 +2712,8 @@
    "published": "2026-12-06T08:00:00Z",
    "first_seen": "2026-12-11T17:38:38Z",
    "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
+   "score": "low",
+   "country": "Other",
    "sectors": [
     "healthcare"
    ],
@@ -2696,7 +2726,7 @@
    "compliance": [],
    "lead": "",
    "client": "",
-   "why": "New project in Saudi Arabia: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
+   "why": "New project in the region: hospital security, porters and facilities teams use radios. Reach the company while they are still buying.",
    "contact": {
     "ask_for": "Facilities Manager or Security Manager"
    }
@@ -3542,114 +3572,6 @@
    "why": "New project in Oman: hotel ops, security and housekeeping teams run on two-way radios. Reach the company while they are still buying.",
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
-   }
-  },
-  {
-   "id": "2ed9e5d9a735",
-   "title": "RTCC wins Diriyah civic quarter deal",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPakZUZjEwcnJlbE8xbmhjbFJlSy0yWHpZc3FwM1JlYXZoeTkwSTFVREVwUWVnNFFJcFMtb3J6Y280U3lCQmc0UEphaFM2LTV6RDJmOHZiWG1HZzNWcEJzZ0loT0ZOSEFoSU03alpMWHNPbXlWWUlva1U4aDVzVW9LT1RRX25TSVZlY3A0TWJGQ0xFeEpBSDdiR2pfemc0WVQ2b0NYSzNSRGd4R0NMcms3VnJ1S3JQaHpUNFRFaEpLZmNpQ1M1R0E?oc=5",
-   "source": "MEED",
-   "feed": "GN: Saudi giga-project contracts",
-   "summary": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh ...",
-   "published": "2026-11-28T05:09:26Z",
-   "first_seen": "2026-11-24T10:35:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract awarded"
-    ]
-   },
-   "compliance": [],
-   "lead": "RTCC",
-   "client": "",
-   "why": "RTCC just won work in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Call before they lock in suppliers.",
-   "image": "https://www.bing.com/th?id=ONUT.wJzjsWRmc7A8gC55FVX1iA&w=640&h=360&c=7&rs=1&pid=News",
-   "direct_url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/",
-   "preview": {
-    "excerpt": "Diriyah Company has cancelled the main construction contract awarded to a Saudi-Indian JV for a hotel at the giga-project in Riyadh",
-    "image": "https://www.agbi.com/tachyon/sites/4/2026/11/Diriyah-hotel.jpg",
-    "url": "https://www.agbi.com/giga-projects/2026/11/diriyah-cancels-200m-hotel-construction-contract/"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RTCC%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "2b4811f37af2",
-   "title": "Italian company wins $650m Aramco contract",
-   "link": "https://www.arabianbusiness.com/business/energy/italian-company-wins-650m-aramco-contract",
-   "source": "Arabian Business",
-   "feed": "Bing: Saudi EPC contracts",
-   "summary": "Italian engineering construction company Saipem has won the offshore contracts in Saudi Arabia. Aramco have confirmed that Saipem have won the offshore contracts for five oil fields in Saudi Arabia.",
-   "published": "2026-11-28T01:32:00Z",
-   "first_seen": "2026-11-28T09:47:36Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Italian",
-   "client": "Aramco",
-   "why": "Italian just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "preview": {
-    "url": "https://www.arabianbusiness.com/business/energy/italian-company-wins-650m-aramco-contract",
-    "excerpt": "Italian engineering construction company Saipem has won the offshore contracts in Saudi Arabia. Aramco have confirmed that Saipem have won the offshore contracts for five oil fields in Saudi Arabia."
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Italian%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "3eb1d87cce53",
-   "title": "Oman breaks ground on 500 MW Al Kamil Solar IPP",
-   "link": "https://www.omanobserver.om/article/1200296/business/oman-breaks-ground-on-500-mw-al-kamil-solar-ipp",
-   "source": "Oman Observer",
-   "feed": "Bing: Oman contracts awarded",
-   "summary": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of ...",
-   "image": "https://www.bing.com/th?id=ONUT.Ezv9vGQ1tGnjnnmQ_a7PhA&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-11-27T13:00:00Z",
-   "first_seen": "2026-11-28T09:47:36Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "utilities"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "breaks ground"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in Oman: field crews and plants need radio coverage and wireless backhaul. Reach the company while they are still buying.",
-   "preview": {
-    "excerpt": "MUSCAT: Development of Oman’s 500 MW Al Kamil I Solar Independent Power Project (IPP) has entered a new phase with the commencement of site...",
-    "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/27/thumbs/600x600/3592878.jpg",
-    "url": "https://www.omanobserver.om/article/1200296/business/oman-breaks-ground-on-500-mw-al-kamil-solar-ipp"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations / Maintenance Manager"
    }
   }
  ]
