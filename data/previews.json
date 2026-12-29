@@ -1,9 +1,4 @@
 {
- "014bd423db03": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "0198ea7a787c": {
   "d": 1,
   "excerpt": "At the behest of His Majesty Sultan Haitham bin Tarik, HH Sayyid Bilarab bin Haitham al Said, Minister of State and Governor of Muscat, patronised the...",
@@ -14,15 +9,6 @@
  "021670756643": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "02d4ea680708": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "DXB welcomed 50.4 million passengers during the first nine months of 2026",
-  "image": "https://media.zawya.com/prod/images/gm_preview/03150da357ba-x4r08x8p1ka137mpn.jpg",
-  "snippet": "Dubai Airports continues to implement a comprehensive programme to upgrade facilities at Dubai International and Dubai World Central, including improvements to the Terminal 3 access bridge, upgrades ...",
-  "url": "https://www.zawya.com/en/business/construction/dubai-awards-21.8bln-in-airport-contracts-as-uae-aviation-expands-2620578",
   "v": 2
  },
  "04b1f2051c8e": {
@@ -183,6 +169,11 @@
   "tries": 2,
   "v": 2
  },
+ "3727cba9c557": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "37605dafa721": {
   "d": 1,
   "url": "https://www.hoteliermiddleeast.com/branded-residences/ascott-opens-its-first-all-villa-property-in-saudi-arabia",
@@ -196,6 +187,11 @@
  "39da35acc3a6": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "3ce5cdaf4e3d": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "4146b6893fd2": {
@@ -240,11 +236,6 @@
   "v": 2
  },
  "4ef9cc7147ea": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "50d3e77b0e84": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -318,9 +309,21 @@
   "url": "https://www.meed.com/oman-awards-engineering-contract-for-al-kamil-1-solar-plant",
   "v": 2
  },
+ "714712a5534b": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/hilton-minor-hotels-and-accor-sign-deals-for-new-hotels-at-abhas-alwadi-destination",
+  "v": 2
+ },
  "71fd3ebd32bd": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "73bad211d283": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.arabnews.com/business/saudi-steel-pipe-signs-46m-contract-with-aramco-for-oil-gas-pipes-3017535",
   "v": 2
  },
  "773f1a35989d": {
@@ -430,6 +433,11 @@
   "tries": 2,
   "v": 2
  },
+ "a211ffd4e96b": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "a623c0fa6409": {
   "b": 1,
   "d": 1,
@@ -455,6 +463,11 @@
  "a9279a61449a": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "ab103400e0e8": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "ab2e42f331f9": {

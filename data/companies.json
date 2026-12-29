@@ -314,6 +314,11 @@
   "name": "Construction",
   "v": 2
  },
+ "contractor": {
+  "checked": "2026-12-29T09:05:22Z",
+  "name": "Contractor",
+  "v": 2
+ },
  "coya": {
   "checked": "2026-12-09T14:16:06Z",
   "name": "COYA",
@@ -442,9 +447,16 @@
   "v": 2
  },
  "energy": {
-  "checked": "2026-11-28T09:47:36Z",
+  "checked": "2026-12-29T09:05:22Z",
+  "contact_page": "https://energy.om/contact-us/",
+  "email": "info@energy.om",
+  "email_source": "https://energy.om/",
+  "guessed": true,
   "name": "Energy",
-  "v": 2
+  "phone": "+968 2 264 6800",
+  "phone_source": "https://energy.om/",
+  "v": 2,
+  "website": "https://energy.om/"
  },
  "energy oman": {
   "checked": "2026-11-24T08:44:46Z",
@@ -780,6 +792,15 @@
   "phone_source": "https://www.wikidata.org/wiki/Q11781499",
   "v": 2,
   "website": "https://www.mvcr.cz/"
+ },
+ "minor hotels": {
+  "checked": "2026-12-29T09:05:22Z",
+  "contact_page": "https://www.minorhotels.com/en/contact-us",
+  "name": "Minor Hotels",
+  "phone": "+61 7 2100 0577",
+  "phone_source": "https://www.minorhotels.com/en/contact-us",
+  "v": 2,
+  "website": "https://www.minorhotels.com/en/"
  },
  "mission critical resilience": {
   "checked": "2026-12-20T07:36:12Z",
@@ -1117,6 +1138,14 @@
   "checked": "2026-12-15T21:12:34Z",
   "name": "SSH-designed Sheraton Madinah Hotel",
   "v": 2
+ },
+ "steel pipe": {
+  "checked": "2026-12-29T09:05:22Z",
+  "email": "corsec@spindo.co.id",
+  "email_source": "https://www.wikidata.org/wiki/Q96100345",
+  "name": "Steel Pipe",
+  "v": 2,
+  "website": "http://www.spindo.com"
  },
  "target engineering": {
   "checked": "2026-12-22T08:28:19Z",
