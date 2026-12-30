@@ -34,6 +34,11 @@
   "url": "https://www.zawya.com/en/press-release/ssh-designed-sheraton-madinah-hotel-opens-its-doors-in-saudi-arabia-2945558",
   "v": 2
  },
+ "0b8fc51505fb": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "0c194832e8dd": {
   "b": 1,
   "tries": 2,
@@ -113,6 +118,12 @@
   "url": "https://www.hoteliermiddleeast.com/news/worlds-largest-sofitel-opens-its-first-tower-in-makkah",
   "v": 2
  },
+ "29a68a1d8d06": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/news/oman-eyes-3800-new-hotel-rooms-by-2028-as-hospitality-sector-navigates-staggered-recovery",
+  "v": 2
+ },
  "2a8d4315f2ab": {
   "d": 1,
   "tries": 1,
@@ -171,7 +182,7 @@
  },
  "3727cba9c557": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "37605dafa721": {
@@ -191,7 +202,7 @@
  },
  "3ce5cdaf4e3d": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "4146b6893fd2": {
@@ -275,6 +286,12 @@
   "url": "https://www.constructionweekonline.com/news/saudi-arabia-qualifies-15-bidders-for-national-waste-management-project",
   "v": 2
  },
+ "5e515ee4da6c": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/branded-residences/burtville-breaks-ground-on-bab-al-qasr-branded-residences-on-al-reem-island",
+  "v": 2
+ },
  "612effe39a10": {
   "d": 1,
   "tries": 1,
@@ -341,6 +358,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
+  "v": 2
+ },
+ "81920c06acdf": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "8354f3bc6193": {
@@ -435,7 +457,13 @@
  },
  "a211ffd4e96b": {
   "b": 1,
+  "tries": 2,
+  "v": 2
+ },
+ "a5a76dc4f8ac": {
+  "d": 1,
   "tries": 1,
+  "url": "https://www.constructionweekonline.com/projects-tenders/rua-al-madinah-holding-adopts-real-time-3d-masterplan-developed-by-10%e2%81%bf-tech",
   "v": 2
  },
  "a623c0fa6409": {
@@ -465,9 +493,15 @@
   "tries": 2,
   "v": 2
  },
+ "a9a2eb839d44": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.constructionweekonline.com/projects-tenders/dmt-opens-cooled-walkway-in-saadiyat-cultural-district",
+  "v": 2
+ },
  "ab103400e0e8": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "ab2e42f331f9": {
@@ -485,9 +519,11 @@
   "url": "https://hotelandcatering.com/news/chaats-curries-and-burj-khalifa-views-the-vegetarian-room-opens-at-address-dubai-mall",
   "v": 2
  },
- "acf50e0584d4": {
-  "b": 1,
-  "tries": 2,
+ "ac6716b5da92": {
+  "d": 1,
+  "excerpt": "The proposed expansion will double the terminal’s installed crude oil storage capacity to 10.4mln barrels",
+  "image": "https://media.zawya.com/prod/images/gm_preview/f7b1d86c9aae-gettyimages-1316913713-2.jpg",
+  "url": "https://www.zawya.com/en/business/oil-gas/bids-submitted-for-omans-ras-markaz-oil-storage-expansion-3326979",
   "v": 2
  },
  "b0cb632a0e2e": {
@@ -526,11 +562,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/construction-begins-on-1-28bn-mohammed-bin-rashid-endowment-district-in-dubai",
-  "v": 2
- },
- "bce43b3fbecd": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "be3c33cda6a6": {
@@ -592,6 +623,11 @@
  "d0328beb19b6": {
   "b": 1,
   "tries": 2,
+  "v": 2
+ },
+ "d18e64572734": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "d30ddd898017": {
@@ -709,6 +745,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/urban-capital-launches-aram-tower-in-abu-dhabi-debut-project",
+  "v": 2
+ },
+ "fdb1f966e274": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  }
 }

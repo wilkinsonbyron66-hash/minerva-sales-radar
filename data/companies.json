@@ -117,6 +117,15 @@
   "v": 2,
   "website": "https://patientportal.ahdubai.com/"
  },
+ "amper": {
+  "checked": "2026-12-30T08:58:49Z",
+  "contact_page": "https://www.grupoamper.com/contacto/",
+  "name": "Amper",
+  "phone": "+34917243000",
+  "phone_source": "https://www.grupoamper.com",
+  "v": 2,
+  "website": "https://www.grupoamper.com"
+ },
  "apartment collection by hilton": {
   "checked": "2026-12-17T08:03:18Z",
   "name": "Apartment Collection by Hilton",
@@ -213,6 +222,11 @@
   "name": "Big 5 Global",
   "v": 2,
   "website": "https://www.big5global.com/"
+ },
+ "burtville": {
+  "checked": "2026-12-30T08:58:49Z",
+  "name": "Burtville",
+  "v": 2
  },
  "c quest": {
   "checked": "2026-11-24T08:44:46Z",
@@ -353,6 +367,18 @@
   "checked": "2026-12-06T09:52:52Z",
   "name": "Diriyah Company",
   "v": 2
+ },
+ "dmt": {
+  "checked": "2026-12-30T08:58:49Z",
+  "contact_page": "https://dmt.com.sa/contact",
+  "email": "info@dmt.com.sa",
+  "email_source": "https://dmt.com.sa/contact",
+  "guessed": true,
+  "name": "DMT",
+  "phone": "+966 56 733 1118",
+  "phone_source": "https://dmt.com.sa/contact",
+  "v": 2,
+  "website": "https://dmt.com.sa/"
  },
  "dream of the desert luxury train": {
   "checked": "2026-11-24T08:44:46Z",
@@ -618,6 +644,11 @@
   "v": 2,
   "website": "https://www.hytera.com/"
  },
+ "icon rooftop lounge sky pool club": {
+  "checked": "2026-12-30T08:58:49Z",
+  "name": "ICON Rooftop Lounge & Sky Pool Club",
+  "v": 2
+ },
  "ihg": {
   "checked": "2026-12-08T12:49:15Z",
   "contact_page": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
@@ -681,6 +712,11 @@
  "kfaed": {
   "checked": "2026-12-25T08:34:22Z",
   "name": "KFAED",
+  "v": 2
+ },
+ "ladun": {
+  "checked": "2026-12-30T08:58:49Z",
+  "name": "Ladun",
   "v": 2
  },
  "longevity and wellness clinic shookra": {
@@ -983,6 +1019,11 @@
   "v": 2,
   "website": "http://www.rakairport.com/"
  },
+ "ras markaz": {
+  "checked": "2026-12-30T08:58:49Z",
+  "name": "Ras Markaz",
+  "v": 2
+ },
  "red sea global": {
   "checked": "2026-12-26T08:09:33Z",
   "name": "Red Sea Global",
@@ -1060,6 +1101,11 @@
  "rtcc": {
   "checked": "2026-11-29T09:51:01Z",
   "name": "RTCC",
+  "v": 2
+ },
+ "rua al madinah holding": {
+  "checked": "2026-12-30T08:58:49Z",
+  "name": "Rua Al Madinah Holding",
   "v": 2
  },
  "saipem": {
