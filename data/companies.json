@@ -394,6 +394,11 @@
   "v": 2,
   "website": "https://www.dubaiairports.ae/en"
  },
+ "dukes the palm dubai hotel": {
+  "checked": "2026-12-31T08:57:33Z",
+  "name": "Dukes The Palm Dubai Hotel",
+  "v": 2
+ },
  "duqm": {
   "checked": "2026-12-01T18:37:49Z",
   "name": "Duqm",
@@ -525,6 +530,26 @@
   "checked": "2026-12-08T12:49:15Z",
   "name": "Faena The Red Sea",
   "v": 2
+ },
+ "fairmont": {
+  "checked": "2026-12-31T08:57:33Z",
+  "name": "Fairmont",
+  "phone": "+18002577544",
+  "phone_source": "https://www.fairmont.com/en.html",
+  "v": 2,
+  "website": "https://www.fairmont.com/"
+ },
+ "first avenue": {
+  "checked": "2026-12-31T08:57:33Z",
+  "contact_page": "https://firstavenue.ae/contact-us/",
+  "email": "info@firstavenue.com",
+  "email_source": "https://www.firstavenue.ae/",
+  "guessed": true,
+  "name": "First Avenue",
+  "phone": "+971 50 45 44562",
+  "phone_source": "https://www.firstavenue.ae/",
+  "v": 2,
+  "website": "https://www.firstavenue.ae/"
  },
  "fujairah international airport": {
   "checked": "2026-11-24T08:44:46Z",
@@ -742,6 +767,11 @@
  "luxury dining guide gaya": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Luxury dining guide GAYA",
+  "v": 2
+ },
+ "maaden gold and base metals": {
+  "checked": "2026-12-31T08:57:33Z",
+  "name": "Maaden Gold and Base Metals",
   "v": 2
  },
  "madkour": {
@@ -991,6 +1021,12 @@
   "name": "Pieter Liebenberg",
   "v": 2
  },
+ "public security": {
+  "checked": "2026-12-31T08:57:33Z",
+  "name": "Public Security",
+  "v": 2,
+  "website": "https://www.moj.go.jp/psia/index.html"
+ },
  "qiddiya": {
   "checked": "2026-11-24T08:44:46Z",
   "name": "Qiddiya",
@@ -1024,6 +1060,11 @@
   "name": "Ras Markaz",
   "v": 2
  },
+ "ras markaz crude oil": {
+  "checked": "2026-12-31T08:57:33Z",
+  "name": "Ras Markaz Crude Oil",
+  "v": 2
+ },
  "red sea global": {
   "checked": "2026-12-26T08:09:33Z",
   "name": "Red Sea Global",
@@ -1052,6 +1093,20 @@
   "checked": "2026-11-24T08:44:46Z",
   "guessed": true,
   "name": "Riyadh",
+  "v": 2,
+  "website": "https://riyadh.om/"
+ },
+ "riyadh s 1943 red palace": {
+  "checked": "2026-12-31T08:57:33Z",
+  "guessed": true,
+  "name": "Riyadh's 1943 Red Palace",
+  "v": 2,
+  "website": "https://riyadh.om/"
+ },
+ "riyadh s art deco red palace": {
+  "checked": "2026-12-31T08:57:33Z",
+  "guessed": true,
+  "name": "Riyadh's Art Deco Red Palace",
   "v": 2,
   "website": "https://riyadh.om/"
  },

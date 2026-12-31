@@ -36,7 +36,7 @@
  },
  "0b8fc51505fb": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "0c194832e8dd": {
@@ -52,6 +52,13 @@
   "snippet": "Woodside Energy, Senegal’s national oil company Petrosen and the Ministry of Energy and Petroleum have signed an MoU to advance Phase 2 of the Sangomar oil field development. The agreement was ...",
   "thumb": "https://www.bing.com/th?id=ONUT.Io1c_O-8WJUO5Kit2yXvGQ&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.zawya.com/en/press-release/africa-press-releases/woodside-petrosen-and-ministry-of-energy-sign-memorandum-of-understanding-mou-to-advance-sangomar-phase-2-at-msgbc-oil-gas-power-2026-2749734",
+  "v": 2
+ },
+ "0e7ba117fb25": {
+  "d": 1,
+  "excerpt": "Oman has received overwhelming bid submissions from contractors to double the capacity of the Ras Markaz Crude Oil Storage Terminal in Duqm - Exploration-production - Oman to double capacity of ras…",
+  "image": "https://oilreviewmiddleeast.com/",
+  "url": "https://oilreviewmiddleeast.com/exploration-production/oman-to-double-capacity-of-ras-markaz-crude-oil-storage-terminal",
   "v": 2
  },
  "11569cd824ca": {
@@ -75,9 +82,12 @@
   "url": "https://www.constructionweekonline.com/news/dubai-metro-blue-line-what-the-new-trains-will-look-like-ahead-of-2029-opening",
   "v": 2
  },
- "1ea59264d555": {
+ "1fa90d0b95da": {
   "b": 1,
-  "tries": 2,
+  "d": 1,
+  "snippet": "Set to open in 2026, this mall will be home to several popular retail, dining, wellness and family life hotspots. Located near Mercato Beach, the mall will feature Watch House, Go Greek, Jon & Vinny’s ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.96Sw7NtML9JEhka9kAuhzA&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.timeoutdubai.com/news/new-dubai-malls-coming-soon-december-2026",
   "v": 2
  },
  "215d26d300a5": {
@@ -226,12 +236,6 @@
   "url": "https://www.hoteliermiddleeast.com/branded-residences/al-seeb-opens-dubai-experience-centre-for-chedis-first-standalone-residences",
   "v": 2
  },
- "4508bda574f8": {
-  "d": 1,
-  "tries": 1,
-  "url": "https://www.hoteliermiddleeast.com/ksa/red-sea-global-opens-159-berth-shura-island-marina-in-saudi-arabia",
-  "v": 2
- },
  "4703bfaf1aa1": {
   "d": 1,
   "excerpt": "",
@@ -278,6 +282,15 @@
   "snippet": "The Vision Invest-led consortium will finance, build and operate the new passenger terminal under a 30-year concession agreement ...",
   "thumb": "https://www.bing.com/th?id=ONUT._T4h6z98ANWzuScTz0u-Hg&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.meed.com/saudi-arabia-awards-abha-airport-ppp-deal",
+  "v": 2
+ },
+ "5dd3b2af9be1": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Brendan Rodgers will lead Al-Qadsiah into a new era on Friday when the Saudi Pro League title challengers play their first competitive match at the brand-new 47,000-seat Aramco Stadium. In the buil…",
+  "image": "https://talksport.com/wp-content/uploads/2026/12/crop-4761505.jpg?strip=all&quality=100&w=1448&h=964&crop=1",
+  "snippet": "Brendan Rodgers will lead Al-Qadsiah into a new era on Friday when the Saudi Pro League title challengers play their first competitive match at the brand-new 47,000-seat Aramco Stadium. In the ...",
+  "url": "https://talksport.com/football/4761287/world-cup-stadium-al-qadsiah-brendan-rodgers/",
   "v": 2
  },
  "5dd58323ff48": {
@@ -362,22 +375,12 @@
  },
  "81920c06acdf": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "8354f3bc6193": {
   "b": 1,
   "tries": 2,
-  "v": 2
- },
- "8400afa4dc07": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Jumeirah Lake Como is a 40-suite luxury hotel in the village of Torno, with every suite opening to the water.",
-  "image": "https://karryon.com.au/wp-content/uploads/2026/12/Jumeirah-Lake-Como.jpg",
-  "snippet": "Jumeirah Lake Como is a 40-suite hotel in the village of Torno, with every suite opening to the water. The all-suite waterfront property is set to open in spring 2027, the group’s first property on ...",
-  "thumb": "https://www.bing.com/th?id=ONUT.wKj0WYdwDYtF2JLAUCea5g&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://karryon.com.au/luxury/jumeirah-lake-como-to-open-2027/",
   "v": 2
  },
  "881401e88c4e": {
@@ -392,6 +395,16 @@
   "url": "https://www.arabtimesonline.com/news/kfaed-inks-kd-3125m-loan-deal-for-hospital-in-oman/",
   "v": 2
  },
+ "8de4469bc0b3": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Specialised communications enhance field teams’ operational readiness and strengthen coordination among relevant authorities",
+  "image": "https://media.zawya.com/prod/images/gm_preview/c3b6e29cc94c-he-mansoor-bu-osaiba-ceo-nedaa.jpg",
+  "snippet": "Specialised communications enhance field teams’ operational readiness and strengthen coordination among relevant authorities ...",
+  "thumb": "https://www.bing.com/th?id=ONUT._YE2oatrj7fbLG1na9KwJg&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.zawya.com/en/press-release/government-news/nedaas-networks-bolster-dubais-public-security-and-safety-framework-during-2027-new-year-celebrations-3344103",
+  "v": 2
+ },
  "8f08ac25665a": {
   "b": 1,
   "d": 1,
@@ -400,6 +413,13 @@
   "snippet": "Oman National Engineering & Investment Company (ONEIC) has secured a five-year framework agreement from Petroleum Development Oman to carry out work on 132kV and 33kV overhead power lines and ...",
   "thumb": "https://www.bing.com/th?id=ONUT.45hc_u7cDJ3IX1vGPtQv4Q&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://www.gdnonline.com/Details/1416391/Oman-engineering-firm-ONEIC-wins-power-infrastructure-deal-from-PDO",
+  "v": 2
+ },
+ "907026e22fd6": {
+  "b": 1,
+  "d": 1,
+  "snippet": "ALMAL Real Estate Development has reported 50.82% construction completion at The Unexpected Al Marjan Island Hotel & Residences in Ras Al Khaimah, with handover targeted between the second and third ...",
+  "url": "https://www.constructionweekonline.com/news/almal-hits-50-8-on-al-marjan-island-hotel-eyes-2027-opening",
   "v": 2
  },
  "95fe8e7ff37a": {
@@ -418,11 +438,9 @@
   "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival",
   "v": 2
  },
- "977c776f65b6": {
-  "d": 1,
-  "excerpt": "",
-  "image": "https://www.africa-newsroom.com/files/large/75a6495ff4e60b8",
-  "url": "https://www.zawya.com/en/press-release/africa-press-releases/emirates-crowned-worlds-best-for-inflight-entertainment-and-groundbreaking-connectivity-innovation-2667344",
+ "9b9cf6c6fa0f": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "9c301fbfdf47": {
@@ -519,18 +537,17 @@
   "url": "https://hotelandcatering.com/news/chaats-curries-and-burj-khalifa-views-the-vegetarian-room-opens-at-address-dubai-mall",
   "v": 2
  },
- "ac6716b5da92": {
-  "d": 1,
-  "excerpt": "The proposed expansion will double the terminal’s installed crude oil storage capacity to 10.4mln barrels",
-  "image": "https://media.zawya.com/prod/images/gm_preview/f7b1d86c9aae-gettyimages-1316913713-2.jpg",
-  "url": "https://www.zawya.com/en/business/oil-gas/bids-submitted-for-omans-ras-markaz-oil-storage-expansion-3326979",
-  "v": 2
- },
  "b0cb632a0e2e": {
   "d": 1,
   "excerpt": "Agreements cover 1.266bln rials for Muscat Downtown and 375mln rials for Al Jabal Al Aali",
   "image": "https://media.zawya.com/prod/images/gm_preview/d3f6cb8a7828-gettyimages-2264039346.jpg",
   "url": "https://www.zawya.com/en/business/construction/oman-signs-property-deals-worth-more-than-4bln-2902581",
+  "v": 2
+ },
+ "b217dba18f7c": {
+  "d": 1,
+  "tries": 1,
+  "url": "https://www.hoteliermiddleeast.com/saudi-arabia/fairmont-the-red-sea",
   "v": 2
  },
  "b22d5b9fb24d": {
@@ -547,15 +564,20 @@
   "url": "https://www.zawya.com/en/press-release/etihadwe-and-partners-achieve-financial-close-on-usd-2.6bln-misfah-and-duqm-power-projects-in-oman-2826117",
   "v": 2
  },
- "b5d11a2bd1eb": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "b7c81180d389": {
   "d": 1,
   "tries": 1,
   "url": "https://www.hoteliermiddleeast.com/branded-residences/cheval-collection-to-open-its-largest-property-worldwide-in-dubai-with-302-branded-residences",
+  "v": 2
+ },
+ "b9595f44942d": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Riyadh’s historic Red Palace takes its first hotel guests on 1 January 2027, with 70 rooms and suites, private spa suites and royal history.",
+  "image": "https://curlytales.com/wp-content/uploads/2026/12/Red-Palace-Saudi.jpg",
+  "snippet": "Riyadh’s historic Red Palace takes its first hotel guests on 1 January 2027, with 70 rooms and suites, private spa suites and royal history.",
+  "thumb": "https://www.bing.com/th?id=ONUT.uuFDbmCuzPcW1GbHmqJQ_A&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://curlytales.com/middle-east/trending/riyadhs-red-palace-opens-as-a-luxury-hotel-and-you-can-check-in-from-jan/",
   "v": 2
  },
  "baad499726d7": {
@@ -593,10 +615,11 @@
   "tries": 2,
   "v": 2
  },
- "ca85e3499ae6": {
+ "c7fa90199c5e": {
   "d": 1,
-  "tries": 1,
-  "url": "https://www.constructionweekonline.com/business/insights/the-oppenheim-group-uae-visits-wynn-al-marjan-island-ahead-of-2027-opening",
+  "excerpt": "MGBM drives Saudi Arabia's gold, silver, copper, and zinc exploration, extraction, and processing operations",
+  "image": "",
+  "url": "https://www.zawya.com/en/business/maaden-gold-and-base-metals-awards-314mln-makkah-pipeline-deal-3354925",
   "v": 2
  },
  "cb3d2c3a3919": {
@@ -627,7 +650,7 @@
  },
  "d18e64572734": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "d30ddd898017": {
@@ -701,6 +724,11 @@
   "url": "https://www.zawya.com/en/business/commodities/oman-turns-landfill-methane-into-renewable-electricity-2996449",
   "v": 2
  },
+ "ec47f7e90f14": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "f3d190e95d18": {
   "d": 1,
   "excerpt": "The hotel distribution landscape is evolving beyond traditional online travel agencies (OTAs) and direct booking platforms. As digital ecosystems expand into travel, mobility, payments and lifestyle…",
@@ -734,6 +762,11 @@
   "tries": 2,
   "v": 2
  },
+ "f840a8097361": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "fbc39515da00": {
   "d": 1,
   "excerpt": "Construction is under way, with completion scheduled for 2028",
@@ -749,7 +782,7 @@
  },
  "fdb1f966e274": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  }
 }
