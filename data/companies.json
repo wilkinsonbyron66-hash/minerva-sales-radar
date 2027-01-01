@@ -111,7 +111,7 @@
   "v": 2
  },
  "american hospital dubai": {
-  "checked": "2026-11-24T10:35:58Z",
+  "checked": "2027-01-01T09:18:17Z",
   "guessed": true,
   "name": "American Hospital Dubai",
   "v": 2,
@@ -1224,7 +1224,7 @@
   "v": 2
  },
  "sofitel": {
-  "checked": "2026-12-01T18:37:49Z",
+  "checked": "2027-01-01T09:18:17Z",
   "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA",
   "name": "Sofitel",
   "v": 2,
@@ -1259,6 +1259,11 @@
   "phone_source": "https://www.target.ae/contact-us",
   "v": 2,
   "website": "https://www.target.ae/"
+ },
+ "teltronic": {
+  "checked": "2027-01-01T09:18:17Z",
+  "name": "Teltronic",
+  "v": 2
  },
  "the red hotel": {
   "checked": "2026-12-11T17:38:38Z",

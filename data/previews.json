@@ -173,11 +173,6 @@
   "url": "https://www.zawya.com/en/press-release/companies-news/with-a-major-aed-320mln-contribution-from-mbrgi-the-magdi-yacoub-global-heart-centre-officially-opens-in-cairo-2955914",
   "v": 2
  },
- "353ff4e9c4d5": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "364e23b28c9d": {
   "d": 1,
   "excerpt": "The project comprises three residential buildings featuring one- to four-bedroom apartments",
@@ -241,13 +236,6 @@
   "excerpt": "",
   "image": "https://images.media-outreach.com/release.php/Thumb/1600x1067/849375/849375-WID06302-jpg-1600x1067.jpeg",
   "url": "https://www.zawya.com/en/press-release/asia-press-releases/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future-2814414",
-  "v": 2
- },
- "4ac313ad50c1": {
-  "d": 1,
-  "excerpt": "The project is scheduled to take 36 months",
-  "image": "",
-  "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
   "v": 2
  },
  "4ef9cc7147ea": {
@@ -345,11 +333,6 @@
   "url": "https://www.hoteliermiddleeast.com/branded-residences/hilton-minor-hotels-and-accor-sign-deals-for-new-hotels-at-abhas-alwadi-destination",
   "v": 2
  },
- "71fd3ebd32bd": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "73bad211d283": {
   "d": 1,
   "tries": 1,
@@ -371,11 +354,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.constructionweekonline.com/news/atkinsrealis-middlesex-university-dubai-sign-5-year-deal",
-  "v": 2
- },
- "81920c06acdf": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "8354f3bc6193": {
@@ -438,9 +416,16 @@
   "url": "https://hotelandcatering.com/news/etisalat-beach-canteen-opens-tomorrow-with-international-food-debuts-free-concerts-and-18-days-of-beachfront-experiences-as-part-of-dubai-shopping-festival",
   "v": 2
  },
+ "9a4aa5b7868b": {
+  "d": 1,
+  "excerpt": "The new facilities include a dedicated Women & Children’s Hospital, an Outpatient & Day Case Centre, and an Orthopedic & Sports Medicine Hospital to be built near American Hospital at Dubai Science…",
+  "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-16/a72ihv5m/LEAD.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1004,669",
+  "url": "https://www.khaleejtimes.com/lifestyle/health/american-hospital-dubai-announces-three-new-medical-facilities-at-dubai-science-park",
+  "v": 2
+ },
  "9b9cf6c6fa0f": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "9c301fbfdf47": {
@@ -504,11 +489,6 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.oilandgasmiddleeast.com/news/epc-contractors-in-saudi-arabia",
-  "v": 2
- },
- "a9279a61449a": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "a9a2eb839d44": {
@@ -603,6 +583,16 @@
   "url": "https://www.oftmw.com/post/hotel-trinity-officially-opens-as-downtown-austin-s-only-autograph-collection-hotel/",
   "v": 2
  },
+ "bea2b8e5684f": {
+  "b": 1,
+  "d": 1,
+  "excerpt": "Amper has announced a EUR 6 million contract to modernise Oman's national communications network through its Teltronic subsidiary. It will replace the existing infrastructure with a new nationwide…",
+  "image": "https://ik.imagekit.io/tp/20220930-office-work.png",
+  "snippet": "Amper has announced a EUR 6 million contract to modernise Oman's national communications network through its Teltronic subsidiary. It will replace the existing infrastructure with a new nationwide ...",
+  "thumb": "https://www.bing.com/th?id=ONUT.7z4OtcVhCZ9pfTroM43pKw&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.telecompaper.com/news/amper-unit-teltronic-wins-contract-to-modernise-omani-government-communications-network--1593194",
+  "v": 2
+ },
  "c2076c54938e": {
   "d": 1,
   "excerpt": "Q4 awards cover a luxury Dubai hotel refit and theming for a brand-led UAE attraction",
@@ -649,21 +639,6 @@
   "v": 2
  },
  "d18e64572734": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
- "d30ddd898017": {
-  "b": 1,
-  "d": 1,
-  "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
-  "image": "https://www.rustourismnews.com/wp-content/uploads/2021/11/mecca.jpeg",
-  "snippet": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
-  "thumb": "https://www.bing.com/th?id=ONUT.jpQyqy0rL_y8MunYf4YnsA&w=640&h=360&c=7&rs=1&pid=News",
-  "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/",
-  "v": 2
- },
- "d3d4bc6d6499": {
   "b": 1,
   "tries": 2,
   "v": 2
@@ -726,7 +701,7 @@
  },
  "ec47f7e90f14": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "f3d190e95d18": {
@@ -757,14 +732,9 @@
   "url": "https://www.constructionweekonline.com/news/uae-secures-43-2bn-in-water-financing-as-un-conference-opens-in-abu-dhabi",
   "v": 2
  },
- "f8273b8cbbf2": {
-  "b": 1,
-  "tries": 2,
-  "v": 2
- },
  "f840a8097361": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "fbc39515da00": {
@@ -772,6 +742,11 @@
   "excerpt": "Construction is under way, with completion scheduled for 2028",
   "image": "https://media.zawya.com/prod/images/gm_preview/a35c01dc8b77-generated-image.webp",
   "url": "https://www.zawya.com/en/business/construction/meraas-awards-contracts-worth-to-build-402-homes-at-nad-al-sheba-gardens-2941590",
+  "v": 2
+ },
+ "fc275f0fa475": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "fc8f6d48d372": {

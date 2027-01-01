@@ -1,8 +1,49 @@
 {
- "generated": "2026-12-31T08:57:33Z",
- "count": 117,
+ "generated": "2027-01-01T09:18:17Z",
+ "count": 112,
  "feeds_checked": 42,
  "items": [
+  {
+   "id": "b217dba18f7c",
+   "title": "Fairmont opens Shura Island’s ninth resort",
+   "link": "https://www.hoteliermiddleeast.com/saudi-arabia/fairmont-the-red-sea",
+   "source": "Hotelier Middle East",
+   "feed": "Bing: Hotelier ME: openings",
+   "summary": "Fairmont The Red Sea opens with 193 rooms, suites and villas. Red Sea Global has now opened nine of Shura Island’s 11 planned resorts.",
+   "image": "https://www.bing.com/th?id=ONUT.5ycXDzEzpJnRk_fOCTqrMQ&w=640&h=360&c=7&rs=1&pid=News",
+   "published": "2026-12-31T01:00:00Z",
+   "first_seen": "2026-12-26T08:09:33Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality",
+    "construction"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Fairmont",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Fairmont while they are still buying.",
+   "also": 2,
+   "preview": {
+    "url": "https://www.hoteliermiddleeast.com/saudi-arabia/fairmont-the-red-sea",
+    "image": "https://www.bing.com/th?id=ONUT.5ycXDzEzpJnRk_fOCTqrMQ&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Fairmont The Red Sea opens with 193 rooms, suites and villas. Red Sea Global has now opened nine of Shura Island’s 11 planned resorts."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Fairmont%20Pre-opening%20General%20Manager",
+    "website": "https://www.fairmont.com/",
+    "phone": "+18002577544",
+    "phone_source": "https://www.fairmont.com/en.html"
+   }
+  },
   {
    "id": "0e7ba117fb25",
    "title": "Oman to double capacity of Ras Markaz Crude Oil Storage Terminal",
@@ -11,7 +52,7 @@
    "feed": "Bing: Oman contracts awarded",
    "summary": "Known as Trade Bridge, the expansion project encompasses the engineering, procurement, and construction (EPC) of eight new crude oil storage tanks. Each tank will hold 650,000 barrels, lifting the ...",
    "image": "https://www.bing.com/th?id=ONUT.jzDM5uVjiaK8XF7JSlmgMw&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-30T16:00:00Z",
+   "published": "2026-12-30T21:47:00Z",
    "first_seen": "2026-12-30T08:58:49Z",
    "section": "awards",
    "score": "medium",
@@ -32,13 +73,50 @@
    "why": "Ras Markaz Crude Oil just won work in Oman: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
    "also": 1,
    "preview": {
-    "url": "https://oilreviewmiddleeast.com/exploration-production/oman-to-double-capacity-of-ras-markaz-crude-oil-storage-terminal",
+    "excerpt": "Oman has received overwhelming bid submissions from contractors to double the capacity of the Ras Markaz Crude Oil Storage Terminal in Duqm - Exploration-production - Oman to double capacity of ras…",
     "image": "https://oilreviewmiddleeast.com/",
-    "excerpt": "Oman has received overwhelming bid submissions from contractors to double the capacity of the Ras Markaz Crude Oil Storage Terminal in Duqm - Exploration-production - Oman to double capacity of ras…"
+    "url": "https://oilreviewmiddleeast.com/exploration-production/oman-to-double-capacity-of-ras-markaz-crude-oil-storage-terminal"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ras%20Markaz%20Crude%20Oil%20Procurement%20Manager"
+   }
+  },
+  {
+   "id": "9a4aa5b7868b",
+   "title": "American Hospital Dubai announces three new medical facilities at Dubai Science Park",
+   "link": "https://www.khaleejtimes.com/lifestyle/health/american-hospital-dubai-announces-three-new-medical-facilities-at-dubai-science-park",
+   "source": "Khaleej Times",
+   "feed": "Bing: Hospital projects",
+   "summary": "American Hospital Dubai Group is set to expand its world-class healthcare footprint by establishing three new specialised healthcare facilities comprising a Women & Children’s Hospital, an Outpatient ...",
+   "published": "2026-12-30T16:00:00Z",
+   "first_seen": "2027-01-01T09:18:17Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "healthcare"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "new build"
+    ]
+   },
+   "compliance": [],
+   "lead": "American Hospital Dubai",
+   "client": "",
+   "why": "New project in UAE: hospital security, porters and facilities teams use radios. Reach American Hospital Dubai while they are still buying.",
+   "preview": {
+    "url": "https://www.khaleejtimes.com/lifestyle/health/american-hospital-dubai-announces-three-new-medical-facilities-at-dubai-science-park",
+    "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-16/a72ihv5m/LEAD.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1004,669",
+    "excerpt": "The new facilities include a dedicated Women & Children’s Hospital, an Outpatient & Day Case Centre, and an Orthopedic & Sports Medicine Hospital to be built near American Hospital at Dubai Science…"
+   },
+   "contact": {
+    "ask_for": "Facilities Manager or Security Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=American%20Hospital%20Dubai%20Facilities%20Manager",
+    "website": "https://patientportal.ahdubai.com/",
+    "guessed": true
    }
   },
   {
@@ -134,56 +212,15 @@
    "client": "",
    "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Riyadh's 1943 Red Palace while they are still buying.",
    "preview": {
-    "url": "https://curlytales.com/middle-east/trending/riyadhs-red-palace-opens-as-a-luxury-hotel-and-you-can-check-in-from-jan/",
+    "excerpt": "Riyadh’s historic Red Palace takes its first hotel guests on 1 January 2027, with 70 rooms and suites, private spa suites and royal history.",
     "image": "https://curlytales.com/wp-content/uploads/2026/12/Red-Palace-Saudi.jpg",
-    "excerpt": "Riyadh’s historic Red Palace takes its first hotel guests on 1 January 2027, with 70 rooms and suites, private spa suites and royal history."
+    "url": "https://curlytales.com/middle-east/trending/riyadhs-red-palace-opens-as-a-luxury-hotel-and-you-can-check-in-from-jan/"
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Riyadh%27s%201943%20Red%20Palace%20Pre-opening%20General%20Manager",
     "website": "https://riyadh.om/",
     "guessed": true
-   }
-  },
-  {
-   "id": "b217dba18f7c",
-   "title": "Fairmont opens Shura Island’s ninth resort",
-   "link": "https://www.hoteliermiddleeast.com/saudi-arabia/fairmont-the-red-sea",
-   "source": "Hotelier Middle East",
-   "feed": "Bing: Hotelier ME: openings",
-   "summary": "Fairmont The Red Sea opens with 193 rooms, suites and villas. Red Sea Global has now opened nine of Shura Island’s 11 planned resorts.",
-   "image": "https://www.bing.com/th?id=ONUT.5ycXDzEzpJnRk_fOCTqrMQ&w=640&h=360&c=7&rs=1&pid=News",
-   "published": "2026-12-30T11:00:00Z",
-   "first_seen": "2026-12-26T08:09:33Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality",
-    "construction"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "Fairmont",
-   "client": "",
-   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Fairmont while they are still buying.",
-   "also": 2,
-   "preview": {
-    "url": "https://www.hoteliermiddleeast.com/saudi-arabia/fairmont-the-red-sea",
-    "image": "https://www.bing.com/th?id=ONUT.5ycXDzEzpJnRk_fOCTqrMQ&w=640&h=360&c=7&rs=1&pid=News",
-    "excerpt": "Fairmont The Red Sea opens with 193 rooms, suites and villas. Red Sea Global has now opened nine of Shura Island’s 11 planned resorts."
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Fairmont%20Pre-opening%20General%20Manager",
-    "website": "https://www.fairmont.com/",
-    "phone": "+18002577544",
-    "phone_source": "https://www.fairmont.com/en.html"
    }
   },
   {
@@ -212,9 +249,9 @@
    "client": "",
    "why": "New project in UAE: guards need radios and body cameras on day one. Reach Public Security while they are still buying.",
    "preview": {
-    "url": "https://www.zawya.com/en/press-release/government-news/nedaas-networks-bolster-dubais-public-security-and-safety-framework-during-2027-new-year-celebrations-3344103",
+    "excerpt": "Specialised communications enhance field teams’ operational readiness and strengthen coordination among relevant authorities",
     "image": "https://media.zawya.com/prod/images/gm_preview/c3b6e29cc94c-he-mansoor-bu-osaiba-ceo-nedaa.jpg",
-    "excerpt": "Specialised communications enhance field teams’ operational readiness and strengthen coordination among relevant authorities"
+    "url": "https://www.zawya.com/en/press-release/government-news/nedaas-networks-bolster-dubais-public-security-and-safety-framework-during-2027-new-year-celebrations-3344103"
    },
    "contact": {
     "ask_for": "Operations Manager or Procurement Manager",
@@ -253,6 +290,72 @@
    }
   },
   {
+   "id": "fc275f0fa475",
+   "title": "Amper Signs €6 Million Oman Network Modernization Contract; Deployment Expected in 18-24 Months",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanh1ODZ3dXhNampDRnlpRkNrbjFBNHF6cUt3bjBPVlA4eUxiSnJ5UjFmdlRvU25EZEo4ODBWTVNYY29tU0dtTmh5RFl2Mi1ZbGVwZUg2N3p0S1VSNWpjWkYwRDk2a0toVmtCbGFCS3BNVnJpX1NQbzIxSkFubk1fbkgxeUdCVHlLZzRhVzJyQzlHRDY4ZkM2NkF0dko3enNjVTkwVFJXRlAwckhyMWdvajVDT2VBaUxIN3lUTzk0VWJQcFFEWTk2TldGMHhPWmVhWWFiNTZvODBqVFIyT2ow?oc=5",
+   "source": "TipRanks",
+   "feed": "GN: Radio communication system",
+   "summary": "",
+   "published": "2026-12-30T08:26:15Z",
+   "first_seen": "2027-01-01T09:18:17Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Amper",
+   "client": "",
+   "why": "Amper just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Amper%20Procurement%20Manager",
+    "website": "https://www.grupoamper.com",
+    "phone": "+34917243000",
+    "phone_source": "https://www.grupoamper.com",
+    "contact_page": "https://www.grupoamper.com/contacto/"
+   }
+  },
+  {
+   "id": "bea2b8e5684f",
+   "title": "Amper unit Teltronic wins contract to modernise Omani government communications network",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTHdyVmlRTm5QNW12T0lsVFdFckJFRkdXZmJBZDZlbU1naHRpME9wMDBaWVVVVXIwdU1JX0RzN0t2TU4xb3poUlZXTmlUMlc1dWE3ZkZJcXN3TWJBTjlmZTRGNkpDcUVWemlBVXhraUdTeFJIbExaalhhYUh3bzZ1Z0hfRndfY3laN1dIbmd5QTVNUGhJdzlfcWNtaU5JRUphNHB0ZU0yWGdGRS1ubGFtdExtdjJJZEE4YzR1MzhCY2xzYlZPX1VUMDFB?oc=5",
+   "source": "Telecompaper",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-12-30T08:00:00Z",
+   "first_seen": "2026-12-30T08:58:49Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Oman",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "wins contract"
+    ]
+   },
+   "compliance": [],
+   "lead": "Teltronic",
+   "client": "",
+   "why": "Teltronic just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
+   "also": 1,
+   "preview": {
+    "url": "https://www.telecompaper.com/news/amper-unit-teltronic-wins-contract-to-modernise-omani-government-communications-network--1593194",
+    "image": "https://ik.imagekit.io/tp/20220930-office-work.png",
+    "excerpt": "Amper has announced a EUR 6 million contract to modernise Oman's national communications network through its Teltronic subsidiary. It will replace the existing infrastructure with a new nationwide…"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Teltronic%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "c7fa90199c5e",
    "title": "Maaden Gold and Base Metals awards $314mln Makkah pipeline deal",
    "link": "https://www.zawya.com/en/business/maaden-gold-and-base-metals-awards-314mln-makkah-pipeline-deal-3354925",
@@ -280,44 +383,12 @@
    "why": "Maaden Gold and Base Metals just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
    "also": 2,
    "preview": {
-    "url": "https://www.zawya.com/en/business/maaden-gold-and-base-metals-awards-314mln-makkah-pipeline-deal-3354925",
-    "excerpt": "MGBM drives Saudi Arabia's gold, silver, copper, and zinc exploration, extraction, and processing operations"
+    "excerpt": "MGBM drives Saudi Arabia's gold, silver, copper, and zinc exploration, extraction, and processing operations",
+    "url": "https://www.zawya.com/en/business/maaden-gold-and-base-metals-awards-314mln-makkah-pipeline-deal-3354925"
    },
    "contact": {
     "ask_for": "Procurement Manager or Project Manager (site communications)",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Maaden%20Gold%20and%20Base%20Metals%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "81920c06acdf",
-   "title": "Amper rises 4.97% on the stock market after being awarded a six million contract in Oman",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXB0S1VvQmx1azRlVFM4eUpaWGlNTmNfbFFzdXNFVWJJSnNVY2hPQUdKaWpIVWVsQlZ6VWc0cGpJMWRwMy1HWEp6b3pMbmdIVk5xaHpNcUxtcTM4eG9ZLUVtU2tZbXJNZnYyMGZVbHpMTmh5OTBtZGNoNTdrcm04NlhJcWlNdE1Fam1Ba2N3SWRpNXpCNEU1NGh0ak9FbkE5MHNmaVFzajRyMDQ4WGhTek5JZXNNcktqalNpZnNfQUw0Z9IBxwFBVV95cUxPMjBLZXRwUTl4M2dfaktRd0U5a2M5RlBObVNHX3lUa1NNNU8wd1hDYmtCRHZaS25QMm41RmU4NjdiMmZHcXNnaEgwM3diWFYyeGtKVUk0SjUtaEtQT0IzanNSRVI5SmhGWVNJOXFUWGMwT0w1WEpsRGxlNzB3WGpBU0xCZkpyQ1FNTEkweEdNTi1nbTJaQXBKTU52T2djVk9CTWZ3bXJ1UEtJb2FYcnN4ckkyZTlVaV8zb0VibEJBQkxzSEp6VzVV?oc=5",
-   "source": "Demócrata",
-   "feed": "GN: Radio communication system",
-   "summary": "",
-   "published": "2026-12-29T17:26:46Z",
-   "first_seen": "2026-12-30T08:58:49Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Oman",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Amper",
-   "client": "",
-   "why": "Amper just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Amper%20Procurement%20Manager",
-    "website": "https://www.grupoamper.com",
-    "phone": "+34917243000",
-    "phone_source": "https://www.grupoamper.com",
-    "contact_page": "https://www.grupoamper.com/contacto/"
    }
   },
   {
@@ -1802,42 +1873,8 @@
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Royal%20Development%20Holding%20Pre-opening%20General%20Manager"
-   }
-  },
-  {
-   "id": "68ec458f45fe",
-   "title": "Oman awards engineering contract for Al-Kamil 1 solar plant",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPazFsWHVoajhKRS1WSWJwdldiUWFFdDJXRmZlNmhNWGYyenkzZ2ZjeF83djZfSzBORFJkaEVjUDQyN2FocVdTeTRDMWlJdkExRTFFa3lHT1NkNnpUN0I5MllwUFFaZ2w5dElxS0V1elNOZVBpR2NpXzJRaGhYSUM1UWlUSUxVdDQ?oc=5",
-   "source": "MEED",
-   "feed": "GN: Oman contracts awarded",
-   "summary": "",
-   "published": "2026-12-16T10:12:46Z",
-   "first_seen": "2026-12-16T13:11:07Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "utilities"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
    },
-   "compliance": [],
-   "lead": "Al-Kamil 1",
-   "client": "",
-   "why": "Al-Kamil 1 just won work in Oman: field crews and plants need radio coverage and wireless backhaul. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "The project is being developed by a consortium comprising France’s EDF Power Solutions, Oman’s National Engineering & Investment Company and OQ Alternative Energy",
-    "image": "https://www.meed.com//Uploads/NewsArticle/22738218/main.jpg",
-    "url": "https://www.meed.com/oman-awards-engineering-contract-for-al-kamil-1-solar-plant"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Operations / Maintenance Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al-Kamil%201%20Procurement%20Manager"
-   }
+   "also": 1
   },
   {
    "id": "021670756643",
@@ -1870,13 +1907,48 @@
    }
   },
   {
+   "id": "68ec458f45fe",
+   "title": "Oman awards engineering contract for Al-Kamil 1 solar plant",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPazFsWHVoajhKRS1WSWJwdldiUWFFdDJXRmZlNmhNWGYyenkzZ2ZjeF83djZfSzBORFJkaEVjUDQyN2FocVdTeTRDMWlJdkExRTFFa3lHT1NkNnpUN0I5MllwUFFaZ2w5dElxS0V1elNOZVBpR2NpXzJRaGhYSUM1UWlUSUxVdDQ?oc=5",
+   "source": "MEED",
+   "feed": "GN: Oman contracts awarded",
+   "summary": "",
+   "published": "2026-12-16T08:00:00Z",
+   "first_seen": "2026-12-16T13:11:07Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Oman",
+   "sectors": [
+    "utilities"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "contract win"
+    ]
+   },
+   "compliance": [],
+   "lead": "Al-Kamil 1",
+   "client": "",
+   "why": "Al-Kamil 1 just won work in Oman: field crews and plants need radio coverage and wireless backhaul. Call before they lock in suppliers.",
+   "preview": {
+    "excerpt": "The project is being developed by a consortium comprising France’s EDF Power Solutions, Oman’s National Engineering & Investment Company and OQ Alternative Energy",
+    "image": "https://www.meed.com//Uploads/NewsArticle/22738218/main.jpg",
+    "url": "https://www.meed.com/oman-awards-engineering-contract-for-al-kamil-1-solar-plant"
+   },
+   "contact": {
+    "ask_for": "Procurement Manager or Operations / Maintenance Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Al-Kamil%201%20Procurement%20Manager"
+   }
+  },
+  {
    "id": "54fb9cfd4293",
    "title": "Emirates Stallions unit awards contracts for Al Reem Island residences",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZjZKejdNeGF0Y2ZpdzFKWVI2UFZmdEkxUThydHFTTEMtTlpaeE04S2xOcFZiaUU4cjNTTTI1c1ZwU09pblZlVkF4ZnBuN2NKTXN6LXRaZ1N6WXFUc0NxYlJTWkhCVUlWbUhMOWxpWmV4SnJpTE14bENKeUdXdkJXdld4UEFCa0pzOEktT0pWNDZBMTkzQnlldHdhV1M1UmFCbnNxSGc4XzBTUkw3dDZHZzJ2eFhtOEtadGlYX2Z5dXlzTjZlSHFWcFR3?oc=5",
    "source": "Zawya",
    "feed": "GN via Zawya: contracts",
    "summary": "",
-   "published": "2026-12-16T09:24:00Z",
+   "published": "2026-12-16T08:00:00Z",
    "first_seen": "2026-12-16T13:11:07Z",
    "section": "awards",
    "score": "low",
@@ -2295,7 +2367,7 @@
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
    },
-   "also": 2
+   "also": 1
   },
   {
    "id": "ababe29687d6",
@@ -2452,8 +2524,7 @@
    "why": "New project in Saudi Arabia: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
    "contact": {
     "ask_for": "Operations Manager or Event Production Manager"
-   },
-   "also": 1
+   }
   },
   {
    "id": "77f032be0cec",
@@ -2490,6 +2561,40 @@
    }
   },
   {
+   "id": "5dd3b2af9be1",
+   "title": "$1billion spiral-shaped World Cup stadium opens with Brendan Rodgers match",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXN4YmRwZWVVZVVlcTNzNnZibTZxU1U5UkI0cEFFampsWUFNSmk1ZDNHMko1dG5RZVJUazFzODNTeDhkT2JMU0dMdU9TcF9FbjItNWVVeFFIT0g5cVR6WUYtMnRPNzhpdGVROXNqbDJ5dEwtT1UzbW1iSWZhOFoxZ0h0cDRrOURxaXJYQg?oc=5",
+   "source": "talkSPORT",
+   "feed": "GN: Malls, stadiums, arenas",
+   "summary": "",
+   "published": "2026-12-11T08:00:00Z",
+   "first_seen": "2026-12-31T08:57:33Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Other",
+   "sectors": [
+    "events"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in the region: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
+   "preview": {
+    "excerpt": "Brendan Rodgers will lead Al-Qadsiah into a new era on Friday when the Saudi Pro League title challengers play their first competitive match at the brand-new 47,000-seat Aramco Stadium. In the buil…",
+    "image": "https://talksport.com/wp-content/uploads/2026/12/crop-4761505.jpg?strip=all&quality=100&w=1448&h=964&crop=1",
+    "url": "https://talksport.com/football/4761287/world-cup-stadium-al-qadsiah-brendan-rodgers/"
+   },
+   "contact": {
+    "ask_for": "Operations Manager or Event Production Manager"
+   }
+  },
+  {
    "id": "907026e22fd6",
    "title": "ALMAL hits 50.8% on Al Marjan Island hotel, eyes 2027 opening",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWlmNktPb25DZjFYaVpNOTE3c3lyWTlXQlVQUGtVMUtJNDRzWmRqdDN2TXZtb3o3ZzR0VWl1Mi1GVUtWYm5tVFJMUy1oM3c2MHJ1ZjJpS1lyY3M4emlJNnNOT0ViQUxhdzdLODFYUFh1eGVTa2ZYQmhOV1d0a1NjNlRoWXFiRFVRd2xQTDB2WnhLTDBLM21YanZfVWdxNWdxQWJVX3Nn?oc=5",
@@ -2521,40 +2626,6 @@
    },
    "contact": {
     "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager"
-   }
-  },
-  {
-   "id": "5dd3b2af9be1",
-   "title": "$1billion spiral-shaped World Cup stadium opens with Brendan Rodgers match",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXN4YmRwZWVVZVVlcTNzNnZibTZxU1U5UkI0cEFFampsWUFNSmk1ZDNHMko1dG5RZVJUazFzODNTeDhkT2JMU0dMdU9TcF9FbjItNWVVeFFIT0g5cVR6WUYtMnRPNzhpdGVROXNqbDJ5dEwtT1UzbW1iSWZhOFoxZ0h0cDRrOURxaXJYQg?oc=5",
-   "source": "talkSPORT",
-   "feed": "GN: Malls, stadiums, arenas",
-   "summary": "",
-   "published": "2026-12-11T08:00:00Z",
-   "first_seen": "2026-12-31T08:57:33Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Other",
-   "sectors": [
-    "events"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opens"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "New project in the region: event operations, stewards and security need radio fleets (rental or purchase). Reach the company while they are still buying.",
-   "preview": {
-    "url": "https://talksport.com/football/4761287/world-cup-stadium-al-qadsiah-brendan-rodgers/",
-    "image": "https://talksport.com/wp-content/uploads/2026/12/crop-4761505.jpg?strip=all&quality=100&w=1448&h=964&crop=1",
-    "excerpt": "Brendan Rodgers will lead Al-Qadsiah into a new era on Friday when the Saudi Pro League title challengers play their first competitive match at the brand-new 47,000-seat Aramco Stadium. In the buil…"
-   },
-   "contact": {
-    "ask_for": "Operations Manager or Event Production Manager"
    }
   },
   {
@@ -3821,249 +3892,6 @@
     "phone": "+44 (0) 1753 972 000",
     "phone_source": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
     "contact_page": "https://www.ihgplc.com/en/contact-us/regional-headquarters"
-   }
-  },
-  {
-   "id": "d3d4bc6d6499",
-   "title": "East Pipes secures $124 million in steel pipe contracts from Aramco",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkFGbm9vUGhOV2NRQjVkU3l2UldBeTh2c1FNRm1MbTJBMVZReEZpeEdSQXhNY1dQR3d6bndWVXpfLW9aa2MyUU5Vamp0elhZYk10eUZOTzkzRV9SalhXMDNiX2VjXzNzNHdqdHlTTlNfeXI4ZG45aTdlZDhqcDhUVFBCSmItdF92bnhUSWhrMzhxdm94cjZTeDBxNm50cWpMdWFmcnkyOHViZDY5ZnVJUHExREJXcHQ1ZDJxYTdNQV9wNXZvUC1F?oc=5",
-   "source": "SteelOrbis",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-12-02T08:00:00Z",
-   "first_seen": "2026-12-02T23:53:10Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "East Pipes",
-   "client": "Aramco",
-   "why": "East Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=East%20Pipes%20Procurement%20Manager",
-    "website": "https://www.eastpipes.com/",
-    "guessed": true,
-    "phone": "+966 13 8616801",
-    "phone_source": "https://www.eastpipes.com/",
-    "email": "sales@eastpipes.com",
-    "email_source": "https://www.eastpipes.com/"
-   }
-  },
-  {
-   "id": "353ff4e9c4d5",
-   "title": "East Pipes Secures Multiple Aramco Contracts Worth INR 1,140 Crore",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tVmt6MG1HNFdTanU5czBaTExFRDRBU0Y5bzZBNk50Y2JucW1mRk5QUGthVkMtVDMyS1M4RU80WTZIXzJOTlNfbmloMmVxbTkxZHVkM3gycV8?oc=5",
-   "source": "Tube & Pipe India",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-12-02T08:00:00Z",
-   "first_seen": "2026-12-02T23:53:10Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "East Pipes",
-   "client": "Aramco",
-   "why": "East Pipes just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=East%20Pipes%20Procurement%20Manager",
-    "website": "https://www.eastpipes.com/",
-    "guessed": true,
-    "phone": "+966 13 8616801",
-    "phone_source": "https://www.eastpipes.com/",
-    "email": "sales@eastpipes.com",
-    "email_source": "https://www.eastpipes.com/"
-   }
-  },
-  {
-   "id": "f8273b8cbbf2",
-   "title": "Welspun Corp Associate EPIC Secures Aramco Contracts Worth Over ₹1,140 Crore",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEphODZFYU51djlGUGEwNmhnT1liQnV1a0RXZlhxdkNrSjVZVmNGY2F2dU9CcnNyZWNVY3VFS3h5bjU2cnh4RU9hUVZkQzJua0tFRlNLZllueXJDdUh1YW9HQ1dNU3hxcGtnenpKc21vSHV4T3hBWE5ValJMeU1rcFBOamVqS3pSNnMzZHBTUDZoR25wN0YxMnRiREZwRnNsdVpJ?oc=5",
-   "source": "Sahi",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-12-02T00:47:11Z",
-   "first_seen": "2026-12-02T23:53:10Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Welspun Corp Associate EPIC",
-   "client": "Aramco",
-   "why": "Welspun Corp Associate EPIC just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Welspun%20Corp%20Associate%20EPIC%20Procurement%20Manager"
-   }
-  },
-  {
-   "id": "71fd3ebd32bd",
-   "title": "Weatherford Wins Multi-Year ADNOC Contract Extensions in UAE - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0c0ZEdKZlJTR2VzdHAyOXJQV05HSnRPSkZjQXhwZThaWmRINkg0aHFJdWVTbW11cEJxTTk2b2NZY29PQ3MtSFlwa2NRejEwT1A4c0o0NmFfb3JZZ1Y4d2wtWE9kNHF3WHZzbHVkTEFaT3JoWkNNN3g5V1REOWdsVElzSzBFbzBvMzBma3MxYWJfVXdyX3Judw?oc=5",
-   "source": "IndexBox",
-   "feed": "GN: UAE oil & gas contracts",
-   "summary": "",
-   "published": "2026-12-01T21:00:52Z",
-   "first_seen": "2026-12-02T23:53:10Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "UAE",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Weatherford",
-   "client": "ADNOC",
-   "why": "Weatherford just won work in UAE: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Weatherford%20Procurement%20Manager",
-    "website": "https://www.weatherford.com",
-    "phone": "9 714 312 5000",
-    "phone_source": "https://www.weatherford.com/about-us/locations/",
-    "contact_page": "https://www.weatherford.com/about-us/contact-us/"
-   }
-  },
-  {
-   "id": "d30ddd898017",
-   "title": "Sofitel to Open World’s Largest Hotel Under Its Brand in Makkah With 1,141 Rooms",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnBEZ0VMYXRHaDV1MW1BdkctbGw3Q29uellINDJJOTVDVEY3a1hsZm54NkF3alFOMmtNU1BHb2FsZG1RZU1rcUdwaGtFMWZwYmVvM2h4UXJ2U1FMTVE1RFAwMjlGdkhidnlEU1ZGRFZ6ZHJ1RVZzUlhubm5qWFRXdzhUcTl4UkNsRnhBNDN0bDlUVHM0RVd4RlI4U2tVX1Y0SmJuRERvN2tKMkdqVDVLSHhVaXVERWRIUUQ3eEVR?oc=5",
-   "source": "Rus Tourism News",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "The 1,141-room Sofitel Jabal Omar Makkah will become the French hospitality brand's largest property worldwide when it opens in Saudi Arabia",
-   "published": "2026-12-01T15:14:41Z",
-   "first_seen": "2026-11-24T07:45:27Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "to open"
-    ]
-   },
-   "compliance": [],
-   "lead": "Sofitel",
-   "client": "",
-   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Sofitel while they are still buying.",
-   "preview": {
-    "excerpt": "Sofitel Jabal Omar Makkah plans a late-2026 opening near the Grand Mosque, becoming the brand's largest hotel with 1,141 planned rooms across four towers.",
-    "image": "https://www.rustourismnews.com/wp-content/uploads/2021/11/mecca.jpeg",
-    "url": "https://www.rustourismnews.com/2026/12/01/sofitel-to-open-worlds-largest-hotel-under-its-brand-in-makkah-with-1141-rooms/"
-   },
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sofitel%20Pre-opening%20General%20Manager",
-    "website": "https://sofitel.accor.com",
-    "contact_page": "https://help.accor.com/s/contact?language=en_US&topicId=0TO7Q000000D8mxWAC&webFormId=a0i3W000001w35jQAA"
-   },
-   "direct_url": "https://www.constructionweekonline.com/projects-tenders/sofitel-to-open-its-largest-hotel-worldwide-in-makkah"
-  },
-  {
-   "id": "a9279a61449a",
-   "title": "Saudi Energy Inks $27.4 Billions of Deals at Localization Forum",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXdHLVczYVRSSkRmNzI4RE9TNkl2RU1CZVR1dFgwWWxqbmplX3Y1QXB3MXcxVjdCR1llWmhxaUpuV3dSNmVnSm5pemV3MG5hcGlmMExSNEFZWFNqemQ1cVpJXzB0M3BmQ1BOWWhRcmdKWTVDSjZZeWtYZ3ZWbkJXalBxWk91dko4NnktOVFjZEZ1MHN6U0RBZm45UTNlTWRNQk9JelktYVZnYkpTbXdvakRZMDBHZFVZNE9Tbg?oc=5",
-   "source": "SaudiGulf Projects",
-   "feed": "GN: Utilities projects",
-   "summary": "",
-   "published": "2026-12-01T14:22:15Z",
-   "first_seen": "2026-12-02T23:53:10Z",
-   "section": "awards",
-   "score": "low",
-   "country": "Saudi Arabia",
-   "sectors": [],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "inks"
-    ]
-   },
-   "compliance": [],
-   "lead": "Energy",
-   "client": "",
-   "why": "Energy just won work in Saudi Arabia: a new contract means new teams to equip. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Energy%20Procurement%20Manager",
-    "website": "https://energy.om/",
-    "guessed": true,
-    "phone": "+968 2 264 6800",
-    "phone_source": "https://energy.om/",
-    "email": "info@energy.om",
-    "email_source": "https://energy.om/",
-    "contact_page": "https://energy.om/contact-us/"
-   }
-  },
-  {
-   "id": "4ac313ad50c1",
-   "title": "Oman signs $443mln Muscat Expressway, mountain road contracts",
-   "link": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534",
-   "source": "ZAWYA",
-   "feed": "Bing: Zawya: contracts",
-   "summary": "Oman's Ministry of Transport, Communications and Information Technology has awarded two road contracts worth a combined RO170.5 million ($443 million) to Sarooj Construction and Ruqn Al Handasa ...",
-   "published": "2026-12-01T14:07:00Z",
-   "first_seen": "2026-12-01T18:37:49Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Oman",
-   "sectors": [
-    "construction",
-    "transport"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "",
-   "client": "",
-   "why": "the company just won work in Oman: site teams need radios, repeaters for coverage and PTP links for site offices/CCTV. Call before they lock in suppliers.",
-   "preview": {
-    "excerpt": "The project is scheduled to take 36 months",
-    "url": "https://www.zawya.com/en/business/construction/oman-signs-443mln-muscat-expressway-mountain-road-contracts-2662534"
-   },
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager"
    }
   }
  ]
