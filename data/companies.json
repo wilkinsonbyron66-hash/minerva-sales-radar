@@ -110,6 +110,11 @@
   "name": "Altec",
   "v": 2
  },
+ "alula reveals opening": {
+  "checked": "2027-01-02T08:47:40Z",
+  "name": "AlUla Reveals Opening",
+  "v": 2
+ },
  "american hospital dubai": {
   "checked": "2027-01-01T09:18:17Z",
   "guessed": true,
@@ -222,6 +227,11 @@
   "name": "Big 5 Global",
   "v": 2,
   "website": "https://www.big5global.com/"
+ },
+ "boutique group": {
+  "checked": "2027-01-02T08:47:40Z",
+  "name": "Boutique Group",
+  "v": 2
  },
  "burtville": {
   "checked": "2026-12-30T08:58:49Z",
@@ -512,7 +522,7 @@
   "website": "https://ennismore.com/"
  },
  "etihad rail": {
-  "checked": "2026-12-02T23:53:10Z",
+  "checked": "2027-01-02T08:47:40Z",
   "name": "Etihad Rail",
   "v": 2,
   "website": "https://www.etihadrail.ae/"
@@ -668,6 +678,11 @@
   "phone_source": "https://www.hytera.com/en/about-hytera/contact-us.html",
   "v": 2,
   "website": "https://www.hytera.com/"
+ },
+ "icon": {
+  "checked": "2027-01-02T08:47:40Z",
+  "name": "Icon",
+  "v": 2
  },
  "icon rooftop lounge sky pool club": {
   "checked": "2026-12-30T08:58:49Z",

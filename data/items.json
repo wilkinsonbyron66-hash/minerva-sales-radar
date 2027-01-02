@@ -1,8 +1,100 @@
 {
- "generated": "2027-01-01T09:18:17Z",
- "count": 112,
+ "generated": "2027-01-02T08:47:40Z",
+ "count": 114,
  "feeds_checked": 42,
  "items": [
+  {
+   "id": "dd44ec8a81a2",
+   "title": "Boutique Group opens the historic Red Palace as luxury hotel in Riyadh",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM29iY0lGYXZLaFZXcFlzRU1neUk2UmJCSURqZ0tHVUdGNDExMGNEck56T3BTRjFXWmc4UE1RTmNLaG5tMmh0XzVCSnd6MnBfOUtjamEwTkstNk90ajNQRWlTamlxUWZKVVZKWkNVelVTOVlLaHRLV1U3YnZrS2trYjZGS1Z1d3pkaEEzR2J2MGN0YjZ2ZjMyR1UwLTN6VDVycUE?oc=5",
+   "source": "Travel Trade Journal",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2027-01-02T03:46:41Z",
+   "first_seen": "2027-01-02T08:47:40Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Boutique Group",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach Boutique Group while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Boutique%20Group%20Pre-opening%20General%20Manager"
+   }
+  },
+  {
+   "id": "a82f890859e0",
+   "title": "The Red Palace Riyadh: Opening, Rooms, Dining and Booking Guide",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHFEN3I3WE5Fbm9FcnVXRjBTUDhUNzJ1ektPRUVmZENVZDhCMnppcDNzVlpVZUs2YWU1QnJqZUdMaW9ZMXBtNlFla0tzNjdlQXVuemtyeWtOMEZvYnU3NEIwa1NjOHlSZ3FIeHJBWWEzZ2Q0OElXYkJERXVlV0R3Zm9tb1lCUEUt?oc=5",
+   "source": "stupidDOPE",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2027-01-01T21:10:52Z",
+   "first_seen": "2027-01-02T08:47:40Z",
+   "section": "awards",
+   "score": "low",
+   "country": "Saudi Arabia",
+   "sectors": [],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "",
+   "client": "",
+   "why": "New project in Saudi Arabia: a new site will need communications. Reach the company while they are still buying.",
+   "contact": {
+    "ask_for": "Procurement Manager or Operations Manager"
+   }
+  },
+  {
+   "id": "29de0b8a14c2",
+   "title": "Icon opens first UAE rooftop lounge at Dubai’s Creekside Hotel",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WV0FRb05FT1ZoQVVyRDA5N1A5dnViMnJ4dGRLb21DOHZGLWh1YUVzTjdxSDBZc1JDVTJFdmNYV0lmQVdoYnY2ZFk5MHl4U29JNXZVUzhiSjhKV01mZjdMUDRiYU45S3R1MHh4VmtJNU10emhuWFE?oc=5",
+   "source": "Caterer Middle East",
+   "feed": "GN: Hotel openings UAE",
+   "summary": "",
+   "published": "2027-01-01T10:00:00Z",
+   "first_seen": "2027-01-02T08:47:40Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "UAE",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opens"
+    ]
+   },
+   "compliance": [],
+   "lead": "Icon",
+   "client": "",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach Icon while they are still buying.",
+   "preview": {
+    "url": "https://www.caterermiddleeast.com/outlets/icon-rooftop-lounge-dubai",
+    "image": "https://www.bing.com/th?id=ONUT.RdQeO-RX66MnP2sBh8p9_g&w=640&h=360&c=7&rs=1&pid=News",
+    "excerpt": "Icon Rooftop Lounge opens in Al Garhoud, Dubai, as United Hospitality Management plans a Paris venue after Lisbon and Kuwait."
+   },
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Icon%20Pre-opening%20General%20Manager"
+   }
+  },
   {
    "id": "b217dba18f7c",
    "title": "Fairmont opens Shura Island’s ninth resort",
@@ -108,9 +200,9 @@
    "client": "",
    "why": "New project in UAE: hospital security, porters and facilities teams use radios. Reach American Hospital Dubai while they are still buying.",
    "preview": {
-    "url": "https://www.khaleejtimes.com/lifestyle/health/american-hospital-dubai-announces-three-new-medical-facilities-at-dubai-science-park",
+    "excerpt": "The new facilities include a dedicated Women & Children’s Hospital, an Outpatient & Day Case Centre, and an Orthopedic & Sports Medicine Hospital to be built near American Hospital at Dubai Science…",
     "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-16/a72ihv5m/LEAD.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1004,669",
-    "excerpt": "The new facilities include a dedicated Women & Children’s Hospital, an Outpatient & Day Case Centre, and an Orthopedic & Sports Medicine Hospital to be built near American Hospital at Dubai Science…"
+    "url": "https://www.khaleejtimes.com/lifestyle/health/american-hospital-dubai-announces-three-new-medical-facilities-at-dubai-science-park"
    },
    "contact": {
     "ask_for": "Facilities Manager or Security Manager",
@@ -346,9 +438,9 @@
    "why": "Teltronic just won work in Oman: a new contract means new teams to equip. Call before they lock in suppliers.",
    "also": 1,
    "preview": {
-    "url": "https://www.telecompaper.com/news/amper-unit-teltronic-wins-contract-to-modernise-omani-government-communications-network--1593194",
+    "excerpt": "Amper has announced a EUR 6 million contract to modernise Oman's national communications network through its Teltronic subsidiary. It will replace the existing infrastructure with a new nationwide…",
     "image": "https://ik.imagekit.io/tp/20220930-office-work.png",
-    "excerpt": "Amper has announced a EUR 6 million contract to modernise Oman's national communications network through its Teltronic subsidiary. It will replace the existing infrastructure with a new nationwide…"
+    "url": "https://www.telecompaper.com/news/amper-unit-teltronic-wins-contract-to-modernise-omani-government-communications-network--1593194"
    },
    "contact": {
     "ask_for": "Procurement Manager or Operations Manager",
@@ -488,7 +580,7 @@
    "id": "ab103400e0e8",
    "title": "India’s iconic palace hotel brand The Leela is opening in Dubai",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFd4VkJTZ3p0eEFGVE5OS25XWklMZ0kyZ1lqU08zNDdGMDBVVHZCNjRHV1ZubmlVTmpHa2xnSVBROHYxTW0zcHVKWWlhaDc3Z2hVU0ZtN2h1ZXZrbTdzaFQ0SDJsY0NmVHF1V01xcmZ1ZUE3Z3RxV2NudEJDUWlZV0RmVmNSWkMteHFuR2F0VXdraXN6?oc=5",
-   "source": "What's On",
+   "source": "whatson.ae",
    "feed": "GN: Hotel openings UAE",
    "summary": "",
    "published": "2026-12-29T09:24:45Z",
@@ -1270,6 +1362,36 @@
     "email": "mechanical@target.ae",
     "email_source": "https://www.target.ae/contact-us",
     "contact_page": "https://www.target.ae/contact-us"
+   }
+  },
+  {
+   "id": "9e37100d082d",
+   "title": "Saudi Arabia: Royal Commission for AlUla Reveals Opening of Chedi Hegra Hotel - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TcklsRF9RdGlNdWJBZDVpVlhJaVpnSUZCVTR2ZGYtdnBFUl9kdDZfeXRxX1FiSnNfMHlrTUVtbnRpZUxqcTJiQTlReWpGYU9JWEc2T0NGQ0dnN01pWXM5RDFLLWJKZEsyNWFz?oc=5",
+   "source": "ASHARQ AL-AWSAT English",
+   "feed": "GN: Hotel openings Saudi & Oman",
+   "summary": "",
+   "published": "2026-12-21T12:15:08Z",
+   "first_seen": "2027-01-02T08:47:40Z",
+   "section": "awards",
+   "score": "medium",
+   "country": "Saudi Arabia",
+   "sectors": [
+    "hospitality"
+   ],
+   "matched": {
+    "product": [],
+    "trigger": [
+     "opening"
+    ]
+   },
+   "compliance": [],
+   "lead": "AlUla Reveals Opening",
+   "client": "",
+   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach AlUla Reveals Opening while they are still buying.",
+   "contact": {
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=AlUla%20Reveals%20Opening%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -2443,7 +2565,7 @@
    "source": "Time Out Dubai",
    "feed": "GN: Hotel openings UAE",
    "summary": "",
-   "published": "2026-12-12T20:05:27Z",
+   "published": "2026-12-13T08:00:00Z",
    "first_seen": "2026-12-19T07:27:39Z",
    "section": "awards",
    "score": "low",
@@ -2889,8 +3011,7 @@
     "email": "customersupport@meraas.ae",
     "email_source": "https://meraas.com/en/contact-us",
     "contact_page": "https://meraas.com/en/contact-us"
-   },
-   "also": 1
+   }
   },
   {
    "id": "dc740c07f5fc",
@@ -3697,9 +3818,11 @@
    "published": "2026-12-04T08:00:00Z",
    "first_seen": "2026-12-05T10:11:37Z",
    "section": "awards",
-   "score": "low",
+   "score": "medium",
    "country": "UAE",
-   "sectors": [],
+   "sectors": [
+    "hospitality"
+   ],
    "matched": {
     "product": [],
     "trigger": [
@@ -3709,15 +3832,15 @@
    "compliance": [],
    "lead": "MYSTIC MIST – HOUSE OF RITUALS",
    "client": "",
-   "why": "New project in UAE: a new site will need communications. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
+   "why": "New project in UAE: hotel ops, security and housekeeping teams run on two-way radios. Reach MYSTIC MIST – HOUSE OF RITUALS while they are still buying.",
    "preview": {
     "excerpt": "There is a new address in Downtown Dubai for mornings that turn into afternoons, dinners that linger a little longer",
     "image": "https://hotelandcatering.com/wp-content/uploads/2026/12/1VKP4798-HDR-1-1024x682-1.jpg",
     "url": "https://hotelandcatering.com/news/mystic-mist-house-of-rituals-opens-in-downtown-dubai-bringing-a-new-rhythm-to-the-citys-dining-scene"
    },
    "contact": {
-    "ask_for": "Procurement Manager or Operations Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Procurement%20Manager"
+    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MYSTIC%20MIST%20%E2%80%93%20HOUSE%20OF%20RITUALS%20Pre-opening%20General%20Manager"
    }
   },
   {
@@ -3822,76 +3945,6 @@
     "email": "info@energy.om",
     "email_source": "https://energy.om/",
     "contact_page": "https://energy.om/contact-us/"
-   }
-  },
-  {
-   "id": "a0ef6a2bd2da",
-   "title": "Saipem Wins $650 Million Offshore EPCI Contracts from Aramco in Saudi Arabia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDluSmJ5cTZJWm9fMFZKcEk1S3FqcFpqQm9vZ2xvU3JzTWlZS0phQmRnVnBGMVdQSlpUeHEwS3AyY1pLMzJ6M3Z5eTVNR1BUdW4wY2JaOERjZEhaY1Q4MnNnZmExODE4V0tBNEloSVdxM0dyT2QzQkRJN3Z4S3dEVzB6RFN5Z3Z2RUh5dm1ER1V2c01EeUgwNkNOU2dxZ01NbDFKS2tWYmNyeER5azZlMnQ3VXg?oc=5",
-   "source": "https://megaproject.com/",
-   "feed": "GN: Saudi EPC contracts",
-   "summary": "",
-   "published": "2026-12-03T08:00:00Z",
-   "first_seen": "2026-11-25T10:51:58Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "oil & gas"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "contract win"
-    ]
-   },
-   "compliance": [],
-   "lead": "Saipem",
-   "client": "Aramco",
-   "why": "Saipem just won work in Saudi Arabia: site crews need ATEX/intrinsically safe radios and PTP links for remote sites. Call before they lock in suppliers.",
-   "contact": {
-    "ask_for": "Procurement Manager or Project Manager (site communications)",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saipem%20Procurement%20Manager",
-    "website": "http://www.saipem.com",
-    "phone": "+966 )13 668 8617",
-    "phone_source": "https://www.saipem.com/en/offices-contacts",
-    "email": "organismodivigilanza@saipem.com",
-    "email_source": "https://www.saipem.com/en/offices-contacts",
-    "contact_page": "https://www.saipem.com/en/offices-contacts"
-   }
-  },
-  {
-   "id": "3698bba8ed4a",
-   "title": "IHG Signs 236-Key voco Madinah East Hotel for 2029 Opening",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3Z1TllSLUxJa0VDU0ZCWTN5ZENrbHgxOERUVExMZFRxcHd0QjIzSWRzbC1xRXlya3hOeDVYcmFodG5JSDZETUZ0eUdSRXFQUWZ3UjJ2bWllcG4wN3BRbWVMNUFkWk5yMHZxc29wRjlSd0JkS3dsakpRQzZsclEyQVBrZ0g2RnplUHFaZTFHOWtGazdJN3JB?oc=5",
-   "source": "Hotel Online",
-   "feed": "GN: Hotel openings Saudi & Oman",
-   "summary": "",
-   "published": "2026-12-02T22:44:36Z",
-   "first_seen": "2026-12-08T12:49:15Z",
-   "section": "awards",
-   "score": "medium",
-   "country": "Saudi Arabia",
-   "sectors": [
-    "hospitality"
-   ],
-   "matched": {
-    "product": [],
-    "trigger": [
-     "opening"
-    ]
-   },
-   "compliance": [],
-   "lead": "IHG",
-   "client": "",
-   "why": "New project in Saudi Arabia: hotel ops, security and housekeeping teams run on two-way radios. Reach IHG while they are still buying.",
-   "contact": {
-    "ask_for": "Pre-opening General Manager, Director of Engineering or IT Manager",
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=IHG%20Pre-opening%20General%20Manager",
-    "website": "https://www.ihgplc.com/en/",
-    "phone": "+44 (0) 1753 972 000",
-    "phone_source": "https://www.ihgplc.com/en/contact-us/regional-headquarters",
-    "contact_page": "https://www.ihgplc.com/en/contact-us/regional-headquarters"
    }
   }
  ]

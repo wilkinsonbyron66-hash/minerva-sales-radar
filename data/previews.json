@@ -134,6 +134,14 @@
   "url": "https://www.hoteliermiddleeast.com/news/oman-eyes-3800-new-hotel-rooms-by-2028-as-hospitality-sector-navigates-staggered-recovery",
   "v": 2
  },
+ "29de0b8a14c2": {
+  "b": 1,
+  "d": 1,
+  "snippet": "Icon Rooftop Lounge opens in Al Garhoud, Dubai, as United Hospitality Management plans a Paris venue after Lisbon and Kuwait.",
+  "thumb": "https://www.bing.com/th?id=ONUT.RdQeO-RX66MnP2sBh8p9_g&w=640&h=360&c=7&rs=1&pid=News",
+  "url": "https://www.caterermiddleeast.com/outlets/icon-rooftop-lounge-dubai",
+  "v": 2
+ },
  "2a8d4315f2ab": {
   "d": 1,
   "tries": 1,
@@ -178,11 +186,6 @@
   "excerpt": "The project comprises three residential buildings featuring one- to four-bedroom apartments",
   "image": "https://media.zawya.com/prod/images/gm_preview/cea7b0846ba6-orw0608d1ka1hdxpn.jpeg",
   "url": "https://www.zawya.com/en/business/uae-realty-market/meraas-awards-139mln-contract-for-nourelle-residential-project-2908891",
-  "v": 2
- },
- "3698bba8ed4a": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "3727cba9c557": {
@@ -438,6 +441,11 @@
   "tries": 2,
   "v": 2
  },
+ "9e37100d082d": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "a08cb24bf560": {
   "b": 1,
   "d": 1,
@@ -446,11 +454,6 @@
   "snippet": "In a significant expansion for the engineering, procurement, and construction (EPC) sector in the UAE, the Abu Dhabi National Oil Company (ADNOC) has allocated substantial contracts for offshore ...",
   "thumb": "https://www.bing.com/th?id=ONUT.Tr40l3ccet2VWcpqAfTmOg&w=640&h=360&c=7&rs=1&pid=News",
   "url": "https://news.uppersetup.com/major-boost-in-uae-epc-activity-driven-by-adnoc-offshore-awards/",
-  "v": 2
- },
- "a0ef6a2bd2da": {
-  "b": 1,
-  "tries": 2,
   "v": 2
  },
  "a1d9b08d0ace": {
@@ -489,6 +492,11 @@
   "d": 1,
   "tries": 1,
   "url": "https://www.oilandgasmiddleeast.com/news/epc-contractors-in-saudi-arabia",
+  "v": 2
+ },
+ "a82f890859e0": {
+  "b": 1,
+  "tries": 1,
   "v": 2
  },
  "a9a2eb839d44": {
@@ -676,6 +684,11 @@
   "url": "https://www.constructionweekonline.com/news/dubai-real-estate-meraas-awards-139mn-construction-contract-to-al-ashram",
   "v": 2
  },
+ "dd44ec8a81a2": {
+  "b": 1,
+  "tries": 1,
+  "v": 2
+ },
  "e21b0bc3ed0d": {
   "d": 1,
   "tries": 1,
@@ -746,7 +759,7 @@
  },
  "fc275f0fa475": {
   "b": 1,
-  "tries": 1,
+  "tries": 2,
   "v": 2
  },
  "fc8f6d48d372": {
